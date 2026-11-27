@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAT = path.join(ROOT, "server/data/smiski-catalog.json");
 const MEDIA = path.join(ROOT, "server/media/figures");
-const PUBLIC = "http://85.17.145.134:8787/media/figures";
+const PUBLIC = "http://83.149.90.247:8787/media/figures";
 const UA = "BlindBoxCloset/1.1";
 const BASE = "https://www.blindboxtracker.com/assets/collections/smiskis";
 fs.mkdirSync(MEDIA, { recursive: true });

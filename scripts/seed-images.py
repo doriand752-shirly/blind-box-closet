@@ -106,7 +106,7 @@ def main():
     password = os.environ.get("VPS_PASSWORD")
     if not password:
         raise SystemExit("Set VPS_PASSWORD env var")
-    client.connect("85.17.145.134", username="root", password=password, timeout=30)
+    client.connect("83.149.90.247", username="root", password=password, timeout=30)
     sftp = client.open_sftp()
     remote_media = "/opt/blind-box-closet/media/figures"
     stdin, stdout, stderr = client.exec_command(f"mkdir -p {remote_media}")
@@ -115,7 +115,7 @@ def main():
     for slug, name_en, dest in local_files:
         remote = f"{remote_media}/{dest.name}"
         sftp.put(str(dest), remote)
-        url = f"http://85.17.145.134:8787/media/figures/{dest.name}"
+        url = f"http://83.149.90.247:8787/media/figures/{dest.name}"
         # escape single quotes in name
         safe = name_en.replace("'", "''")
         sql = (
@@ -138,7 +138,7 @@ def main():
         first = next((p for s, n, p in local_files if s == slug), None)
         if not first:
             continue
-        url = f"http://85.17.145.134:8787/media/figures/{first.name}"
+        url = f"http://83.149.90.247:8787/media/figures/{first.name}"
         sql = "UPDATE series SET cover_image_url = '%s' WHERE slug = '%s'" % (url, slug)
         cmd = f"cd /opt/blind-box-closet/server && docker compose exec -T db psql -U bbc -d blindboxcloset -c \"{sql}\""
         stdin, stdout, stderr = client.exec_command(cmd, timeout=60)

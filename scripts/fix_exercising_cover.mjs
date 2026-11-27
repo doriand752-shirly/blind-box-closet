@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MEDIA = path.join(ROOT, "server", "media", "series");
-const PUBLIC = "http://85.17.145.134:8787/media/series";
+const PUBLIC = "http://83.149.90.247:8787/media/series";
 const page = "https://smiski.com/e/products/exercising-series/";
 const html = await (await fetch(page, { headers: { "User-Agent": "Mozilla/5.0" } })).text();
 const urls = [...html.matchAll(/https?:\/\/[^"'\\\s>]+\.(?:png|jpe?g|webp)/gi)].map((m) => m[0]);

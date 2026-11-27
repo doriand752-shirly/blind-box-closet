@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const MEDIA = path.join(ROOT, "server", "media", "series");
-const PUBLIC = "http://85.17.145.134:8787/media/series";
+const PUBLIC = "http://83.149.90.247:8787/media/series";
 fs.mkdirSync(MEDIA, { recursive: true });
 const UA = "Mozilla/5.0 BlindBoxCloset/1.1";
 
@@ -138,7 +138,7 @@ function setOtherBrandCovers(catalog, brandKey) {
       .readdirSync(figuresDir)
       .find((f) => f.startsWith(prefix) && /\.(png|jpe?g|webp)$/i.test(f));
     if (hit) {
-      series.cover_image_url = `http://85.17.145.134:8787/media/figures/${hit}`;
+      series.cover_image_url = `http://83.149.90.247:8787/media/figures/${hit}`;
       console.log("cover", brandKey, series.slug, "<-", hit);
     } else if (series.figures?.[0]?.image_source) {
       series.cover_image_url = series.figures[0].image_source;

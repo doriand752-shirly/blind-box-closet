@@ -5,7 +5,7 @@
     "name_ja": null,
     "accent_color": "#F0D9C8",
     "status": "live",
-    "hero_image_url": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-panda.webp"
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-panda.webp"
   },
   "series": [
     {
@@ -25,7 +25,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-panda.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-panda.webp"
         },
         {
           "name_en": "Sheep",
@@ -35,7 +35,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-sheep.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-sheep.webp"
         },
         {
           "name_en": "Elephant",
@@ -45,7 +45,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-elephant.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-elephant.webp"
         },
         {
           "name_en": "Cat",
@@ -55,7 +55,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-cat.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-cat.webp"
         },
         {
           "name_en": "Dog",
@@ -65,7 +65,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-dog.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-dog.webp"
         },
         {
           "name_en": "Rabbit",
@@ -75,7 +75,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-rabbit.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-rabbit.webp"
         },
         {
           "name_en": "Secret Panda",
@@ -85,7 +85,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-1-secret-panda.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-1-secret-panda.webp"
         }
       ]
     },
@@ -106,7 +106,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-crocodile.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-crocodile.webp"
         },
         {
           "name_en": "Lion",
@@ -116,7 +116,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-lion.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-lion.webp"
         },
         {
           "name_en": "Rhinoceros",
@@ -126,7 +126,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-rhinoceros.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-rhinoceros.webp"
         },
         {
           "name_en": "Seal",
@@ -136,7 +136,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-seal.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-seal.webp"
         },
         {
           "name_en": "Penguin",
@@ -146,7 +146,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-penguin.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-penguin.webp"
         },
         {
           "name_en": "Squirrel",
@@ -156,7 +156,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-2-squirrel.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-2-squirrel.webp"
         }
       ]
     },
@@ -177,7 +177,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-camel.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-camel.webp"
         },
         {
           "name_en": "Lobster",
@@ -187,7 +187,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-lobster.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-lobster.webp"
         },
         {
           "name_en": "Gorilla",
@@ -197,7 +197,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-gorilla.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-gorilla.webp"
         },
         {
           "name_en": "Shark",
@@ -207,7 +207,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-shark.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-shark.webp"
         },
         {
           "name_en": "Chicken",
@@ -217,7 +217,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-chicken.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-chicken.webp"
         },
         {
           "name_en": "Cow",
@@ -227,7 +227,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/animalbakery-series-3-cow.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/animalbakery-series-3-cow.webp"
         }
       ]
     }

@@ -11,7 +11,7 @@ import paramiko
 ROOT = Path(__file__).resolve().parents[1]
 SERVER = ROOT / "server"
 
-HOST = os.environ.get("VPS_IP", "85.17.145.134")
+HOST = os.environ.get("VPS_IP", "83.149.90.247")
 USER = os.environ.get("VPS_USER", "root")
 PASS = os.environ.get("VPS_PASSWORD")
 if not PASS:

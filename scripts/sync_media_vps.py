@@ -11,7 +11,7 @@ import paramiko
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ROOT / "server" / "media" / "figures"
 REMOTE_DIR = "/opt/blind-box-closet/media/figures"
-PUBLIC = "http://85.17.145.134:8787/media/figures"
+PUBLIC = "http://83.149.90.247:8787/media/figures"
 PASSWORD = os.environ.get("VPS_PASSWORD")
 if not PASSWORD:
     raise SystemExit("Set VPS_PASSWORD")
@@ -34,7 +34,7 @@ def run_sql(client: paramiko.SSHClient, sql: str) -> int:
 def main():
     client = paramiko.SSHClient()
     client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    client.connect("85.17.145.134", username="root", password=PASSWORD, timeout=30)
+    client.connect("83.149.90.247", username="root", password=PASSWORD, timeout=30)
     sftp = client.open_sftp()
     client.exec_command(f"mkdir -p {REMOTE_DIR}")[1].channel.recv_exit_status()
 

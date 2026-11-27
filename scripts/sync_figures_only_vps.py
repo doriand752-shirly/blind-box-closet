@@ -32,7 +32,7 @@ def run_sql(client: paramiko.SSHClient, sql: str) -> int:
 def main() -> None:
     client = paramiko.SSHClient()
     client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    client.connect("85.17.145.134", username="root", password=PASSWORD, timeout=30)
+    client.connect("83.149.90.247", username="root", password=PASSWORD, timeout=30)
     sftp = client.open_sftp()
     client.exec_command(f"mkdir -p {REMOTE_DIR}")[1].channel.recv_exit_status()
 

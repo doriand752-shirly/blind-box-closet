@@ -5,7 +5,7 @@ App Expo iOS pour suivre une collection Smiski / blind boxes.
 ## Stack
 
 - **App :** Expo SDK 58 · Sign in with Apple · React Navigation
-- **API :** Fastify + PostgreSQL sur VPS `85.17.145.134:8787`
+- **API :** Fastify + PostgreSQL sur VPS `83.149.90.247:8787`
 - **Catalogue seed :** Smiski (41 séries / 220 figurines), Sonny Angel (133 séries / 1022 figurines), Labubu (15 séries / 154 figurines)
 - **Admin :** rôle `is_admin` (emails dans `ADMIN_EMAILS`)
 
@@ -23,7 +23,7 @@ Connexion : Sign in with Apple (device) ou bouton **dev / admin** (API avec `APP
 ```bash
 npm run deploy:vps
 # health
-curl http://85.17.145.134:8787/health
+curl http://83.149.90.247:8787/health
 ```
 
 Service systemd : `blind-box-closet.service`  

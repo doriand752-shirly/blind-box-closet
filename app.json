@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "28",
+      "buildNumber": "29",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
@@ -24,6 +24,10 @@
         "NSAppTransportSecurity": {
           "NSAllowsArbitraryLoads": true,
           "NSExceptionDomains": {
+            "83.149.90.247": {
+              "NSExceptionAllowsInsecureHTTPLoads": true,
+              "NSIncludesSubdomains": true
+            },
             "85.17.145.134": {
               "NSExceptionAllowsInsecureHTTPLoads": true,
               "NSIncludesSubdomains": true
@@ -37,7 +41,7 @@
     },
     "android": {
       "package": "com.blindboxcloset.app",
-      "versionCode": 28,
+      "versionCode": 29,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#F6EFE1"
@@ -71,7 +75,7 @@
       "expo-document-picker"
     ],
     "extra": {
-      "apiUrl": "http://85.17.145.134:8787",
+      "apiUrl": "http://83.149.90.247:8787",
       "eas": {
         "projectId": "5d07c67d-ecf3-49d1-9081-d91e72c296d0"
       }

@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const MEDIA = path.join(ROOT, "server", "media", "series");
-const PUBLIC = "http://85.17.145.134:8787/media/series";
+const PUBLIC = "http://83.149.90.247:8787/media/series";
 fs.mkdirSync(MEDIA, { recursive: true });
 
 const COVERS = {

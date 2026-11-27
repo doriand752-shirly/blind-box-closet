@@ -148,7 +148,7 @@ def main():
     password = os.environ.get("VPS_PASSWORD")
     if not password:
         raise SystemExit("Set VPS_PASSWORD env var")
-    client.connect("85.17.145.134", username="root", password=password, timeout=30)
+    client.connect("83.149.90.247", username="root", password=password, timeout=30)
     sftp = client.open_sftp()
     remote_dir = "/opt/blind-box-closet/media/figures"
     client.exec_command(f"mkdir -p {remote_dir}")[1].channel.recv_exit_status()
@@ -158,7 +158,7 @@ def main():
     for slug, name_en, dest, _url in assignments:
         remote = f"{remote_dir}/{dest.name}"
         sftp.put(str(dest), remote)
-        url = f"http://85.17.145.134:8787/media/figures/{dest.name}"
+        url = f"http://83.149.90.247:8787/media/figures/{dest.name}"
         covers.setdefault(slug, dest.name)
         safe = name_en.replace("'", "''")
         sql = (
@@ -174,7 +174,7 @@ def main():
             updated += 1
 
     for slug, fname in covers.items():
-        url = f"http://85.17.145.134:8787/media/figures/{fname}"
+        url = f"http://83.149.90.247:8787/media/figures/{fname}"
         sql = "UPDATE series SET cover_image_url = '%s' WHERE slug = '%s';" % (url, slug)
         cmd = (
             "cd /opt/blind-box-closet/server && "

@@ -5,7 +5,7 @@ import paramiko
 
 import os
 
-HOST = os.environ.get("VPS_IP", "85.17.145.134")
+HOST = os.environ.get("VPS_IP", "83.149.90.247")
 USER = os.environ.get("VPS_USER", "root")
 PASS = os.environ.get("VPS_PASSWORD")
 if not PASS:
@@ -29,7 +29,7 @@ client.close()
 
 detail = json.load(
     urllib.request.urlopen(
-        "http://85.17.145.134:8787/catalog/series/e31863b2-fc58-4993-8f7a-a7535ceb14fa"
+        "http://83.149.90.247:8787/catalog/series/e31863b2-fc58-4993-8f7a-a7535ceb14fa"
     )
 )
 print(detail["series"]["name_en"], "figures=", len(detail["figures"]))

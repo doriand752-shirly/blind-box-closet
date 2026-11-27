@@ -2,8 +2,6 @@
  * Rebuild Smiski figure lists + images from the Blind Box Tracker cache (data source only).
  * Figure names and images come together from the same figure card, so images always match names.
  * Series metadata (names, product_form, official cover icons) stays as in smiski-catalog.json.
- * Series that BBT does not list (e.g. hanging-christmas) are left untouched.
- *
  * Usage: node scripts/bbt_crawl.mjs smiskis && node scripts/import_bbt_smiski.mjs
  */
 import fs from "node:fs";
@@ -13,7 +11,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAT = path.join(ROOT, "server/data/smiski-catalog.json");
 const MEDIA = path.join(ROOT, "server/media/figures");
-const PUBLIC = "http://85.17.145.134:8787/media/figures";
+const PUBLIC = "http://83.149.90.247:8787/media/figures";
 const BBT = "https://www.blindboxtracker.com";
 const UA = "BlindBoxCloset/1.1 (data import)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -59,6 +57,7 @@ const BBT_TO_SLUG = {
   "smiski-key-chain": "key-chain",
   "smiski-toothbrush-stand": "toothbrush-stand",
   "smiski-sensor-light": "sensor-light",
+  "smiski-hanging-figure-christmas": "hanging-christmas",
 };
 
 const slugify = (s) =>

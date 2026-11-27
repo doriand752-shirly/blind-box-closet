@@ -8,7 +8,7 @@ import urllib.request
 
 import paramiko
 
-HOST = os.environ.get("VPS_IP", "85.17.145.134")
+HOST = os.environ.get("VPS_IP", "83.149.90.247")
 USER = os.environ.get("VPS_USER", "root")
 PASS = os.environ.get("VPS_PASSWORD")
 if not PASS:

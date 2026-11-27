@@ -22,7 +22,7 @@ PREFIX = {
     "mofusand": "mofusand",
     "animal-bakery": "animalbakery",
 }
-HOST = os.environ.get("VPS_IP", "85.17.145.134")
+HOST = os.environ.get("VPS_IP", "83.149.90.247")
 PASSWORD = os.environ.get("VPS_PASSWORD")
 if not PASSWORD:
     raise SystemExit("Set VPS_PASSWORD")

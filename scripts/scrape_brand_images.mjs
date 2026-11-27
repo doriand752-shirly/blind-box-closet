@@ -68,7 +68,7 @@ async function scrapeLabubu(catalog) {
       const dest = path.join(MEDIA, fname);
       const ok = await download(url, dest);
       if (ok) {
-        fig.image_source = `http://85.17.145.134:8787/media/figures/${fname}`;
+        fig.image_source = `http://83.149.90.247:8787/media/figures/${fname}`;
         console.log("labubu", fig.name_en, "->", fname);
       }
       i += 1;
@@ -123,7 +123,7 @@ async function scrapeSonny(catalog) {
       const dest = path.join(MEDIA, fname);
       const ok = await download(url, dest);
       if (ok) {
-        fig.image_source = `http://85.17.145.134:8787/media/figures/${fname}`;
+        fig.image_source = `http://83.149.90.247:8787/media/figures/${fname}`;
         console.log("sonny", fig.name_en, "->", fname);
       }
       i += 1;

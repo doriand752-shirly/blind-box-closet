@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MEDIA = path.join(ROOT, "server", "media", "series");
-const PUBLIC = "http://85.17.145.134:8787/media/series";
+const PUBLIC = "http://83.149.90.247:8787/media/series";
 const CAT = path.join(ROOT, "server/data/smiski-catalog.json");
 fs.mkdirSync(MEDIA, { recursive: true });
 

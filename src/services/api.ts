@@ -15,7 +15,7 @@ const extra = Constants.expoConfig?.extra as { apiUrl?: string } | undefined;
 export const API_URL =
   process.env.EXPO_PUBLIC_API_URL ||
   extra?.apiUrl ||
-  "http://85.17.145.134:8787";
+  "http://83.149.90.247:8787";
 
 type RequestOptions = {
   method?: string;

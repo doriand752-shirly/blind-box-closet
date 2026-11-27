@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MEDIA_SERIES = path.join(ROOT, "server", "media", "series");
 const MEDIA_FIG = path.join(ROOT, "server", "media", "figures");
-const PUBLIC_SERIES = "http://85.17.145.134:8787/media/series";
-const PUBLIC_FIG = "http://85.17.145.134:8787/media/figures";
+const PUBLIC_SERIES = "http://83.149.90.247:8787/media/series";
+const PUBLIC_FIG = "http://83.149.90.247:8787/media/figures";
 
 async function tryUrl(url) {
   try {

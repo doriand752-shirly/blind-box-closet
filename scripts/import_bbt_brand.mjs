@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MEDIA = path.join(ROOT, "server/media/figures");
-const PUBLIC = "http://85.17.145.134:8787/media/figures";
+const PUBLIC = "http://83.149.90.247:8787/media/figures";
 const BBT = "https://www.blindboxtracker.com";
 const UA = "BlindBoxCloset/1.1 (data import)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

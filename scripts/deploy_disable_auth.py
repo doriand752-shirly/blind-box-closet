@@ -9,7 +9,7 @@ if not PASS:
 
 client = paramiko.SSHClient()
 client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-client.connect("85.17.145.134", username="root", password=PASS, timeout=30)
+client.connect("83.149.90.247", username="root", password=PASS, timeout=30)
 sftp = client.open_sftp()
 sftp.put(
     os.path.join(os.path.dirname(__file__), "..", "server", "src", "index.ts"),
@@ -29,7 +29,7 @@ print(stderr.read().decode("utf-8", "replace"))
 client.close()
 
 req = urllib.request.Request(
-    "http://85.17.145.134:8787/auth/apple",
+    "http://83.149.90.247:8787/auth/apple",
     data=b'{"identityToken":"x"}',
     headers={"Content-Type": "application/json"},
     method="POST",

@@ -5,7 +5,7 @@
     "name_ja": "スミスキー",
     "accent_color": "#D8F0C8",
     "status": "live",
-    "hero_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-series-1.png"
+    "hero_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-series-1.png"
   },
   "series": [
     {
@@ -25,7 +25,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-little-smiski-hugging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-little-smiski-hugging.webp"
         },
         {
           "name_en": "Little Smiski Lifting",
@@ -35,7 +35,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-little-smiski-lifting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-little-smiski-lifting.webp"
         },
         {
           "name_en": "Little Smiski Peeking",
@@ -45,7 +45,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-little-smiski-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-little-smiski-peeking.webp"
         },
         {
           "name_en": "Hiding",
@@ -55,7 +55,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-hiding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-hiding.webp"
         },
         {
           "name_en": "Hugging Knees",
@@ -65,7 +65,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-hugging-knees.webp"
         },
         {
           "name_en": "Looking Back",
@@ -75,7 +75,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-looking-back.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-looking-back.webp"
         },
         {
           "name_en": "Lounging",
@@ -85,7 +85,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-lounging.webp"
         },
         {
           "name_en": "Peeking",
@@ -95,7 +95,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 8,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-peeking.webp"
         },
         {
           "name_en": "Sitting",
@@ -105,7 +105,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 9,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-sitting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-sitting.webp"
         },
         {
           "name_en": "Reindeer",
@@ -115,7 +115,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 10,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-reindeer.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-reindeer.webp"
         },
         {
           "name_en": "The Scream",
@@ -125,10 +125,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 11,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-1-the-scream.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-1-the-scream.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-series-1.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-series-1.png"
     },
     {
       "slug": "series-2",
@@ -147,7 +147,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-climbing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-climbing.webp"
         },
         {
           "name_en": "Daydreaming",
@@ -157,7 +157,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-daydreaming.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-daydreaming.webp"
         },
         {
           "name_en": "Kneeling",
@@ -167,7 +167,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-kneeling.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-kneeling.webp"
         },
         {
           "name_en": "Listening",
@@ -177,7 +177,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-listening.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-listening.webp"
         },
         {
           "name_en": "Peeking",
@@ -187,7 +187,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-peeking.webp"
         },
         {
           "name_en": "Pushing",
@@ -197,7 +197,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-pushing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-pushing.webp"
         },
         {
           "name_en": "Birth of Venus",
@@ -207,7 +207,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-birth-of-venus.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-birth-of-venus.webp"
         },
         {
           "name_en": "Snowman",
@@ -217,10 +217,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 8,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-2-snowman.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-2-snowman.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-series-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-series-2.png"
     },
     {
       "slug": "series-3",
@@ -239,7 +239,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-bridge.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-bridge.webp"
         },
         {
           "name_en": "Climbing",
@@ -249,7 +249,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-climbing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-climbing.webp"
         },
         {
           "name_en": "Handstand",
@@ -259,7 +259,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-handstand.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-handstand.webp"
         },
         {
           "name_en": "Hiding",
@@ -269,7 +269,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-hiding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-hiding.webp"
         },
         {
           "name_en": "Little",
@@ -279,7 +279,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-little.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-little.webp"
         },
         {
           "name_en": "Peeking",
@@ -289,7 +289,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-peeking.webp"
         },
         {
           "name_en": "Thinker",
@@ -299,10 +299,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-3-thinker.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-3-thinker.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-series-3.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-series-3.png"
     },
     {
       "slug": "series-4",
@@ -321,7 +321,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-defeated.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-defeated.webp"
         },
         {
           "name_en": "Lazy",
@@ -331,7 +331,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-lazy.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-lazy.webp"
         },
         {
           "name_en": "Relaxing",
@@ -341,7 +341,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-relaxing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-relaxing.webp"
         },
         {
           "name_en": "Scared",
@@ -351,7 +351,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-scared.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-scared.webp"
         },
         {
           "name_en": "Sneaking",
@@ -361,7 +361,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-sneaking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-sneaking.webp"
         },
         {
           "name_en": "Stuck",
@@ -371,7 +371,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-stuck.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-stuck.webp"
         },
         {
           "name_en": "Twin Angels",
@@ -381,10 +381,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-series-4-twin-angels.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-series-4-twin-angels.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-series-4.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-series-4.png"
     },
     {
       "slug": "bath",
@@ -403,7 +403,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-dazed.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-dazed.webp"
         },
         {
           "name_en": "Looking",
@@ -413,7 +413,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-looking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-looking.webp"
         },
         {
           "name_en": "Not Looking",
@@ -423,7 +423,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-not-looking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-not-looking.webp"
         },
         {
           "name_en": "Scrubbing",
@@ -433,7 +433,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-scrubbing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-scrubbing.webp"
         },
         {
           "name_en": "Shampooing",
@@ -443,7 +443,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-shampooing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-shampooing.webp"
         },
         {
           "name_en": "With Duck",
@@ -453,7 +453,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-with-duck.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-with-duck.webp"
         },
         {
           "name_en": "Water Droplet",
@@ -463,10 +463,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-water-droplet.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-water-droplet.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-bath.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-bath.png"
     },
     {
       "slug": "toilet",
@@ -485,7 +485,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-helping-out.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-helping-out.webp"
         },
         {
           "name_en": "Holding In",
@@ -495,7 +495,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-holding-in.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-holding-in.webp"
         },
         {
           "name_en": "Little (Smelly)",
@@ -505,7 +505,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-little-smelly.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-little-smelly.webp"
         },
         {
           "name_en": "Peek-A-Boo",
@@ -515,7 +515,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-peek-a-boo.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-peek-a-boo.webp"
         },
         {
           "name_en": "Resting",
@@ -525,7 +525,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-resting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-resting.webp"
         },
         {
           "name_en": "Squatting",
@@ -535,7 +535,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-squatting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-squatting.webp"
         },
         {
           "name_en": "Water Fountain",
@@ -545,10 +545,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toilet-water-fountain.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toilet-water-fountain.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-toilet.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-toilet.png"
     },
     {
       "slug": "living",
@@ -567,7 +567,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-daydreaming.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-daydreaming.webp"
         },
         {
           "name_en": "Hiding",
@@ -577,7 +577,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-hiding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-hiding.webp"
         },
         {
           "name_en": "Lifting",
@@ -587,7 +587,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-lifting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-lifting.webp"
         },
         {
           "name_en": "Nap Time",
@@ -597,7 +597,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-nap-time.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-nap-time.webp"
         },
         {
           "name_en": "Playing",
@@ -607,7 +607,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-playing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-playing.webp"
         },
         {
           "name_en": "Thinking",
@@ -617,7 +617,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-thinking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-thinking.webp"
         },
         {
           "name_en": "Sunflower",
@@ -627,10 +627,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-living-sunflower.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-living-sunflower.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-living.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-living.png"
     },
     {
       "slug": "bed",
@@ -649,7 +649,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-at-sleep.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-at-sleep.webp"
         },
         {
           "name_en": "Before Rest",
@@ -659,7 +659,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-before-rest.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-before-rest.webp"
         },
         {
           "name_en": "Co-sleeping",
@@ -669,7 +669,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-co-sleeping.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-co-sleeping.webp"
         },
         {
           "name_en": "Fussing",
@@ -679,7 +679,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-fussing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-fussing.webp"
         },
         {
           "name_en": "Reading",
@@ -689,7 +689,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-reading.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-reading.webp"
         },
         {
           "name_en": "Sleepy",
@@ -699,7 +699,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-sleepy.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-sleepy.webp"
         },
         {
           "name_en": "Crescent Moon",
@@ -709,10 +709,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bed-crescent-moon.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bed-crescent-moon.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-bed.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-bed.png"
     },
     {
       "slug": "yoga",
@@ -731,7 +731,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-lotus-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-lotus-pose.webp"
         },
         {
           "name_en": "Ship Pose",
@@ -741,7 +741,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-ship-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-ship-pose.webp"
         },
         {
           "name_en": "Shoulder Stand Pose",
@@ -751,7 +751,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-shoulder-stand-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-shoulder-stand-pose.webp"
         },
         {
           "name_en": "Tree Pose",
@@ -761,7 +761,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-tree-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-tree-pose.webp"
         },
         {
           "name_en": "Triangle Pose",
@@ -771,7 +771,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-triangle-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-triangle-pose.webp"
         },
         {
           "name_en": "Twist Pose",
@@ -781,7 +781,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-twist-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-twist-pose.webp"
         },
         {
           "name_en": "Twin Hearts",
@@ -791,10 +791,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-yoga-twin-hearts.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-yoga-twin-hearts.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-yoga.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-yoga.png"
     },
     {
       "slug": "cheer",
@@ -813,7 +813,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-little-smiski-cheerleading.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-little-smiski-cheerleading.webp"
         },
         {
           "name_en": "Cheering",
@@ -823,7 +823,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-cheering.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-cheering.webp"
         },
         {
           "name_en": "Dancing",
@@ -833,7 +833,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-dancing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-dancing.webp"
         },
         {
           "name_en": "Marching",
@@ -843,7 +843,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-marching.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-marching.webp"
         },
         {
           "name_en": "On Drums",
@@ -853,7 +853,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-on-drums.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-on-drums.webp"
         },
         {
           "name_en": "On Your Side",
@@ -863,7 +863,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-on-your-side.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-on-your-side.webp"
         },
         {
           "name_en": "Trophy Angel",
@@ -873,10 +873,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cheer-trophy-angel.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cheer-trophy-angel.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-cheer.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-cheer.png"
     },
     {
       "slug": "museum",
@@ -895,7 +895,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-dali.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-dali.webp"
         },
         {
           "name_en": "Bacchus",
@@ -905,7 +905,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-bacchus.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-bacchus.webp"
         },
         {
           "name_en": "Fuzin & Raijin",
@@ -915,7 +915,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-fuzin-raijin.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-fuzin-raijin.webp"
         },
         {
           "name_en": "Pearl Earring",
@@ -925,7 +925,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-pearl-earring.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-pearl-earring.webp"
         },
         {
           "name_en": "The Source",
@@ -935,7 +935,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-the-source.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-the-source.webp"
         },
         {
           "name_en": "Velázquez",
@@ -945,7 +945,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-velazquez.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-velazquez.webp"
         },
         {
           "name_en": "King Tut",
@@ -955,10 +955,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-museum-king-tut.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-museum-king-tut.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-museum.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-museum.png"
     },
     {
       "slug": "work",
@@ -977,7 +977,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-little-smiski-group-think.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-little-smiski-group-think.webp"
         },
         {
           "name_en": "Approving",
@@ -987,7 +987,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-approving.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-approving.webp"
         },
         {
           "name_en": "Good Idea",
@@ -997,7 +997,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-good-idea.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-good-idea.webp"
         },
         {
           "name_en": "On The Road",
@@ -1007,7 +1007,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-on-the-road.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-on-the-road.webp"
         },
         {
           "name_en": "Presenting",
@@ -1017,7 +1017,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-presenting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-presenting.webp"
         },
         {
           "name_en": "Researching",
@@ -1027,7 +1027,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-researching.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-researching.webp"
         },
         {
           "name_en": "Lucky Cat",
@@ -1037,10 +1037,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-work-lucky-cat.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-work-lucky-cat.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-work.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-work.png"
     },
     {
       "slug": "dressing",
@@ -1059,7 +1059,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-loose-pants.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-loose-pants.webp"
         },
         {
           "name_en": "Putting On Socks",
@@ -1069,7 +1069,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-putting-on-socks.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-putting-on-socks.webp"
         },
         {
           "name_en": "Struggling",
@@ -1079,7 +1079,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-struggling.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-struggling.webp"
         },
         {
           "name_en": "Sweater",
@@ -1089,7 +1089,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-sweater.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-sweater.webp"
         },
         {
           "name_en": "Tight Pants",
@@ -1099,7 +1099,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-tight-pants.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-tight-pants.webp"
         },
         {
           "name_en": "Underpants",
@@ -1109,7 +1109,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-underpants.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-underpants.webp"
         },
         {
           "name_en": "Costume Bunny",
@@ -1119,10 +1119,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-dressing-costume-bunny.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-dressing-costume-bunny.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-dressing.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-dressing.png"
     },
     {
       "slug": "exercising",
@@ -1141,7 +1141,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-little-smiski-balance.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-little-smiski-balance.webp"
         },
         {
           "name_en": "Aerobics",
@@ -1151,7 +1151,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-aerobics.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-aerobics.webp"
         },
         {
           "name_en": "Doing Crunches",
@@ -1161,7 +1161,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-doing-crunches.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-doing-crunches.webp"
         },
         {
           "name_en": "Dumbbell",
@@ -1171,7 +1171,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-dumbbell.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-dumbbell.webp"
         },
         {
           "name_en": "Hoop",
@@ -1181,7 +1181,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-hoop.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-hoop.webp"
         },
         {
           "name_en": "Stretch",
@@ -1191,7 +1191,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-stretch.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-stretch.webp"
         },
         {
           "name_en": "Flexing",
@@ -1201,10 +1201,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-exercising-flexing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-exercising-flexing.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-exercising.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-exercising.png"
     },
     {
       "slug": "moving",
@@ -1223,7 +1223,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-green-thumb.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-green-thumb.webp"
         },
         {
           "name_en": "Little Smiski Teamwork",
@@ -1233,7 +1233,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-little-smiski-teamwork.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-little-smiski-teamwork.webp"
         },
         {
           "name_en": "Balancing Boxes",
@@ -1243,7 +1243,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-balancing-boxes.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-balancing-boxes.webp"
         },
         {
           "name_en": "Carrying Ladder",
@@ -1253,7 +1253,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-carrying-ladder.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-carrying-ladder.webp"
         },
         {
           "name_en": "Decorating",
@@ -1263,7 +1263,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-decorating.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-decorating.webp"
         },
         {
           "name_en": "Falling Down",
@@ -1273,7 +1273,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-falling-down.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-falling-down.webp"
         },
         {
           "name_en": "Teddy",
@@ -1283,10 +1283,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-moving-teddy.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-moving-teddy.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-moving.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-moving.png"
     },
     {
       "slug": "hippers",
@@ -1305,7 +1305,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-dozing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-dozing.webp"
         },
         {
           "name_en": "Looking Out",
@@ -1315,7 +1315,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-looking-out.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-looking-out.webp"
         },
         {
           "name_en": "On His Phone",
@@ -1325,7 +1325,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-on-his-phone.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-on-his-phone.webp"
         },
         {
           "name_en": "Sticking",
@@ -1335,7 +1335,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-sticking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-sticking.webp"
         },
         {
           "name_en": "Trying To Climb",
@@ -1345,7 +1345,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-trying-to-climb.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-trying-to-climb.webp"
         },
         {
           "name_en": "Upside Down",
@@ -1355,7 +1355,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-upside-down.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-upside-down.webp"
         },
         {
           "name_en": "Headphone",
@@ -1365,10 +1365,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-hippers-headphone.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hippers-headphone.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-hippers.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-hippers.png"
     },
     {
       "slug": "sunday",
@@ -1387,7 +1387,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-blowing-bubbles.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-blowing-bubbles.webp"
         },
         {
           "name_en": "Gardening",
@@ -1397,7 +1397,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-gardening.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-gardening.webp"
         },
         {
           "name_en": "Paper Airplane",
@@ -1407,7 +1407,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-paper-airplane.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-paper-airplane.webp"
         },
         {
           "name_en": "Sing-Along",
@@ -1417,7 +1417,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-sing-along.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-sing-along.webp"
         },
         {
           "name_en": "Skateboarding",
@@ -1427,7 +1427,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-skateboarding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-skateboarding.webp"
         },
         {
           "name_en": "Sunbathing",
@@ -1437,7 +1437,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-sunbathing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-sunbathing.webp"
         },
         {
           "name_en": "Walking Dog",
@@ -1447,10 +1447,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sunday-walking-dog.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sunday-walking-dog.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-sunday.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-sunday.png"
     },
     {
       "slug": "birthday",
@@ -1469,7 +1469,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-birthday-message.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-birthday-message.webp"
         },
         {
           "name_en": "Popping Confetti",
@@ -1479,7 +1479,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-popping-confetti.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-popping-confetti.webp"
         },
         {
           "name_en": "Little Smiski Decorating",
@@ -1489,7 +1489,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-little-smiski-decorating.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-little-smiski-decorating.webp"
         },
         {
           "name_en": "Tasting",
@@ -1499,7 +1499,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-tasting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-tasting.webp"
         },
         {
           "name_en": "Giving a Bouquet",
@@ -1509,7 +1509,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-giving-a-bouquet.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-giving-a-bouquet.webp"
         },
         {
           "name_en": "Wrapped Up",
@@ -1519,7 +1519,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-wrapped-up.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-wrapped-up.webp"
         },
         {
           "name_en": "Candle",
@@ -1529,10 +1529,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-birthday-candle.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-birthday-candle.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-birthday.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-birthday.png"
     },
     {
       "slug": "construction",
@@ -1551,7 +1551,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-digging-a-hole.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-digging-a-hole.webp"
         },
         {
           "name_en": "Crushing Rock",
@@ -1561,7 +1561,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-crushing-rock.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-crushing-rock.webp"
         },
         {
           "name_en": "Tightening Bolt",
@@ -1571,7 +1571,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-tightening-bolt.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-tightening-bolt.webp"
         },
         {
           "name_en": "Measuring",
@@ -1581,7 +1581,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-measuring.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-measuring.webp"
         },
         {
           "name_en": "Directing Traffic",
@@ -1591,7 +1591,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-directing-traffic.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-directing-traffic.webp"
         },
         {
           "name_en": "Loosening Bolt",
@@ -1601,7 +1601,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-loosening-bolt.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-loosening-bolt.webp"
         },
         {
           "name_en": "Secret",
@@ -1611,10 +1611,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-construction-secret.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-secret.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-construction.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-construction.png"
     },
     {
       "slug": "strap-accessory-1",
@@ -1633,7 +1633,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-hiding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-hiding.webp"
         },
         {
           "name_en": "Hugging Knees",
@@ -1643,7 +1643,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-hugging-knees.webp"
         },
         {
           "name_en": "Looking Back",
@@ -1653,7 +1653,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-looking-back.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-looking-back.webp"
         },
         {
           "name_en": "Lounging",
@@ -1663,7 +1663,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-lounging.webp"
         },
         {
           "name_en": "Peeking",
@@ -1673,7 +1673,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-peeking.webp"
         },
         {
           "name_en": "Sitting",
@@ -1683,7 +1683,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-sitting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-sitting.webp"
         },
         {
           "name_en": "Scream",
@@ -1693,10 +1693,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-1-scream.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-1-scream.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-strap-accessory-1.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-strap-accessory-1.png"
     },
     {
       "slug": "strap-accessory-2",
@@ -1715,7 +1715,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-kneeling.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-kneeling.webp"
         },
         {
           "name_en": "Pushing",
@@ -1725,7 +1725,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-pushing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-pushing.webp"
         },
         {
           "name_en": "Listening",
@@ -1735,7 +1735,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-listening.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-listening.webp"
         },
         {
           "name_en": "Climbing",
@@ -1745,7 +1745,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-climbing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-climbing.webp"
         },
         {
           "name_en": "Peeking",
@@ -1755,7 +1755,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-peeking.webp"
         },
         {
           "name_en": "Daydreaming",
@@ -1765,7 +1765,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-daydreaming.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-daydreaming.webp"
         },
         {
           "name_en": "Secret",
@@ -1775,10 +1775,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-2-secret.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-2-secret.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-strap-accessory-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-strap-accessory-2.png"
     },
     {
       "slug": "strap-accessory-3",
@@ -1797,7 +1797,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-bridge.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-bridge.webp"
         },
         {
           "name_en": "Peeking",
@@ -1807,7 +1807,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-peeking.webp"
         },
         {
           "name_en": "Handstand",
@@ -1817,7 +1817,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-handstand.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-handstand.webp"
         },
         {
           "name_en": "Climbing",
@@ -1827,7 +1827,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-climbing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-climbing.webp"
         },
         {
           "name_en": "Little",
@@ -1837,7 +1837,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-little.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-little.webp"
         },
         {
           "name_en": "Hiding",
@@ -1847,7 +1847,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-hiding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-hiding.webp"
         },
         {
           "name_en": "Secret",
@@ -1857,10 +1857,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-3-secret.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-3-secret.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-strap-accessory-3.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-strap-accessory-3.png"
     },
     {
       "slug": "strap-accessory-4",
@@ -1879,7 +1879,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-defeated.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-defeated.webp"
         },
         {
           "name_en": "Lazy",
@@ -1889,7 +1889,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-lazy.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-lazy.webp"
         },
         {
           "name_en": "Relaxing",
@@ -1899,7 +1899,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-relaxing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-relaxing.webp"
         },
         {
           "name_en": "Scared",
@@ -1909,7 +1909,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-scared.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-scared.webp"
         },
         {
           "name_en": "Sneaking",
@@ -1919,7 +1919,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-sneaking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-sneaking.webp"
         },
         {
           "name_en": "Stuck",
@@ -1929,7 +1929,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-stuck.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-stuck.webp"
         },
         {
           "name_en": "Twin Angels",
@@ -1939,10 +1939,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-strap-accessory-4-twin-angels.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-strap-accessory-4-twin-angels.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-strap-accessory-4.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-strap-accessory-4.png"
     },
     {
       "slug": "bath-ball",
@@ -1961,7 +1961,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-afraid-of-water.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-afraid-of-water.webp"
         },
         {
           "name_en": "Little Smiski Like Sea Otter",
@@ -1971,7 +1971,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-like-sea-otter.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-like-sea-otter.webp"
         },
         {
           "name_en": "Little Smiski Hesitating",
@@ -1981,7 +1981,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-hesitating.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-hesitating.webp"
         },
         {
           "name_en": "Little Smiski Swimming",
@@ -1991,7 +1991,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-swimming.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-swimming.webp"
         },
         {
           "name_en": "Little Smiski Having Swim Ring",
@@ -2001,7 +2001,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-having-swim-ring.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-having-swim-ring.webp"
         },
         {
           "name_en": "Little Smiski Curled Up",
@@ -2011,10 +2011,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-little-smiski-curled-up.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-little-smiski-curled-up.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-bath-ball.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-bath-ball.png"
     },
     {
       "slug": "bath-ball-2",
@@ -2033,7 +2033,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-diving.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-diving.webp"
         },
         {
           "name_en": "Little Smiski Duck-ing",
@@ -2043,7 +2043,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-duck-ing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-duck-ing.webp"
         },
         {
           "name_en": "Little Smiski Floating",
@@ -2053,7 +2053,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-floating.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-floating.webp"
         },
         {
           "name_en": "Little Smiski Washing",
@@ -2063,7 +2063,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-washing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-washing.webp"
         },
         {
           "name_en": "Little Smiski Stretching",
@@ -2073,7 +2073,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-stretching.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-stretching.webp"
         },
         {
           "name_en": "Little Smiski Laid Back",
@@ -2083,10 +2083,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bath-ball-2-little-smiski-laid-back.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bath-ball-2-little-smiski-laid-back.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-bath-ball-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-bath-ball-2.png"
     },
     {
       "slug": "hanging-christmas",
@@ -2105,7 +2105,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-santaclaus.webp"
         },
         {
           "name_en": "Present",
@@ -2115,7 +2115,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-present.webp"
         },
         {
           "name_en": "Snowman",
@@ -2125,7 +2125,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-snowman.webp"
         },
         {
           "name_en": "Candy Cane",
@@ -2135,7 +2135,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-candycane.webp"
         },
         {
           "name_en": "Stocking",
@@ -2145,7 +2145,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-stocking.webp"
         },
         {
           "name_en": "Star",
@@ -2155,7 +2155,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 6,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-star.webp"
         },
         {
           "name_en": "Reindeer",
@@ -2165,10 +2165,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": null
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-hanging-christmas-reindeer.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-hanging-christmas.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-hanging-christmas.png"
     },
     {
       "slug": "key-chain",
@@ -2187,7 +2187,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-key-chain-pulling-key.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-key-chain-pulling-key.webp"
         },
         {
           "name_en": "Walking Key",
@@ -2197,7 +2197,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-key-chain-walking-key.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-key-chain-walking-key.webp"
         },
         {
           "name_en": "Grabbing Key",
@@ -2207,10 +2207,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-key-chain-grabbing-key.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-key-chain-grabbing-key.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-key-chain.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-key-chain.png"
     },
     {
       "slug": "toothbrush-stand",
@@ -2229,7 +2229,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toothbrush-stand-protecting.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toothbrush-stand-protecting.webp"
         },
         {
           "name_en": "Holding",
@@ -2239,7 +2239,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toothbrush-stand-holding.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toothbrush-stand-holding.webp"
         },
         {
           "name_en": "Hugging",
@@ -2249,7 +2249,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toothbrush-stand-hugging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toothbrush-stand-hugging.webp"
         },
         {
           "name_en": "Carrying",
@@ -2259,10 +2259,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-toothbrush-stand-carrying.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-toothbrush-stand-carrying.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-toothbrush-stand.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-toothbrush-stand.png"
     },
     {
       "slug": "zipperbite",
@@ -2281,7 +2281,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-zipperbite-hanging-on.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-zipperbite-hanging-on.webp"
         },
         {
           "name_en": "Hugging Knees",
@@ -2291,10 +2291,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-zipperbite-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-zipperbite-hugging-knees.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-zipperbite.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-zipperbite.png"
     },
     {
       "slug": "zipperbite-2",
@@ -2313,7 +2313,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-zipperbite-2-lotus-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-zipperbite-2-lotus-pose.webp"
         },
         {
           "name_en": "Falling Down",
@@ -2323,10 +2323,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-zipperbite-2-falling-down.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-zipperbite-2-falling-down.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-zipperbite-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-zipperbite-2.png"
     },
     {
       "slug": "touch-light",
@@ -2345,10 +2345,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-touch-light-daydreaming-light.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-touch-light-daydreaming-light.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-touch-light.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-touch-light.png"
     },
     {
       "slug": "touch-light-2",
@@ -2367,10 +2367,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-touch-light-2-lounging-light.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-touch-light-2-lounging-light.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-touch-light-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-touch-light-2.png"
     },
     {
       "slug": "sensor-light",
@@ -2389,10 +2389,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-sensor-light-sensor-light.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-sensor-light-sensor-light.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-sensor-light.jpg"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-sensor-light.jpg"
     },
     {
       "slug": "plush",
@@ -2411,7 +2411,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-plush-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-plush-hugging-knees.webp"
         },
         {
           "name_en": "Lounging",
@@ -2421,10 +2421,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-plush-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-plush-lounging.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-plush.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-plush.png"
     },
     {
       "slug": "plush-key-chain",
@@ -2443,7 +2443,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-plush-key-chain-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-plush-key-chain-hugging-knees.webp"
         },
         {
           "name_en": "Hanging On!",
@@ -2453,10 +2453,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-plush-key-chain-hanging-on.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-plush-key-chain-hanging-on.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-plush-key-chain.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-plush-key-chain.png"
     },
     {
       "slug": "embroidery-sticker",
@@ -2475,7 +2475,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-hugging-knees.webp"
         },
         {
           "name_en": "Lounging",
@@ -2485,7 +2485,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-lounging.webp"
         },
         {
           "name_en": "Peeking",
@@ -2495,10 +2495,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-peeking.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-embroidery-sticker.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-embroidery-sticker.png"
     },
     {
       "slug": "embroidery-sticker-2",
@@ -2517,7 +2517,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-2-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-2-peeking.webp"
         },
         {
           "name_en": "Pushing",
@@ -2527,7 +2527,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-2-pushing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-2-pushing.webp"
         },
         {
           "name_en": "Little",
@@ -2537,10 +2537,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-embroidery-sticker-2-little.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-embroidery-sticker-2-little.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-embroidery-sticker-2.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-embroidery-sticker-2.png"
     },
     {
       "slug": "rainbomb",
@@ -2559,7 +2559,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-rainbomb-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-rainbomb-lounging.webp"
         },
         {
           "name_en": "Having Swim Ring",
@@ -2569,10 +2569,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-rainbomb-having-swim-ring.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-rainbomb-having-swim-ring.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-rainbomb.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-rainbomb.png"
     },
     {
       "slug": "bobbing-head",
@@ -2591,7 +2591,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bobbing-head-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bobbing-head-hugging-knees.webp"
         },
         {
           "name_en": "Looking Back",
@@ -2601,7 +2601,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bobbing-head-looking-back.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bobbing-head-looking-back.webp"
         },
         {
           "name_en": "Lotus Pose",
@@ -2611,10 +2611,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-bobbing-head-lotus-pose.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-bobbing-head-lotus-pose.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-bobbing-head.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-bobbing-head.png"
     },
     {
       "slug": "ringcolle",
@@ -2633,7 +2633,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-ringcolle-relaxing.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-ringcolle-relaxing.webp"
         },
         {
           "name_en": "Little",
@@ -2643,7 +2643,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 2,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-ringcolle-little.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-ringcolle-little.webp"
         },
         {
           "name_en": "Peeking",
@@ -2653,7 +2653,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 3,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-ringcolle-peeking.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-ringcolle-peeking.webp"
         },
         {
           "name_en": "Lounging",
@@ -2663,7 +2663,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 4,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-ringcolle-lounging.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-ringcolle-lounging.webp"
         },
         {
           "name_en": "Hugging Knees",
@@ -2673,10 +2673,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 5,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-ringcolle-hugging-knees.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-ringcolle-hugging-knees.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-ringcolle.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-ringcolle.png"
     },
     {
       "slug": "cushion-pouch",
@@ -2695,10 +2695,10 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 1,
-          "image_source": "http://85.17.145.134:8787/media/figures/smiski-cushion-pouch-cushion-pouch.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-cushion-pouch-cushion-pouch.webp"
         }
       ],
-      "cover_image_url": "http://85.17.145.134:8787/media/series/cover-smiski-cushion-pouch.png"
+      "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-cushion-pouch.png"
     }
   ]
 }
