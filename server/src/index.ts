@@ -31,6 +31,15 @@ function mediaUrl(rel: string) {
   return `${PUBLIC_BASE}/media/${rel.replace(/^\/+/, "")}`;
 }
 
+function errorStatus(e: { statusCode?: number; code?: string }) {
+  if (typeof e?.statusCode === "number") return e.statusCode;
+  if (e?.code === "23503" || e?.code === "22P02") return 400;
+  return 500;
+}
+
+const FIGURE_UUID =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 async function main() {
   await migrate();
   await app.register(cors, { origin: true });
@@ -362,7 +371,91 @@ async function main() {
       );
       return { item: result.rows[0] };
     } catch (e: any) {
-      return reply.code(e.statusCode || 401).send({ error: e.message });
+      return reply.code(errorStatus(e)).send({ error: e.message });
+    }
+  });
+
+  app.put<{
+    Body: {
+      entries?: Array<{
+        figureId?: string;
+        owned_qty?: number;
+        wishlist?: boolean;
+        trade_qty?: number;
+        notes?: string | null;
+      }>;
+    };
+  }>("/me/collection/bulk", async (request, reply) => {
+    try {
+      const user = await requireUser(request);
+      const raw = Array.isArray(request.body?.entries) ? request.body.entries : null;
+      if (!raw) return reply.code(400).send({ error: "entries required" });
+      if (raw.length > 5000) return reply.code(400).send({ error: "too many entries" });
+
+      const byId = new Map<
+        string,
+        {
+          figure_id: string;
+          owned_qty: number;
+          wishlist: boolean;
+          trade_qty: number;
+          notes: string | null;
+        }
+      >();
+      for (const entry of raw) {
+        const figureId = String(entry?.figureId || "").trim();
+        if (!FIGURE_UUID.test(figureId)) continue;
+        const owned_qty = Math.max(0, Number(entry.owned_qty) || 0);
+        const wishlist = !!entry.wishlist;
+        const trade_qty = Math.max(0, Number(entry.trade_qty) || 0);
+        const notes = entry?.notes ?? null;
+        if (owned_qty <= 0 && !wishlist && trade_qty <= 0 && !notes) continue;
+        const key = figureId.toLowerCase();
+        const prev = byId.get(key);
+        if (!prev) {
+          byId.set(key, { figure_id: figureId, owned_qty, wishlist, trade_qty, notes });
+        } else {
+          byId.set(key, {
+            figure_id: figureId,
+            owned_qty: Math.max(prev.owned_qty, owned_qty),
+            wishlist: prev.wishlist || wishlist,
+            trade_qty: Math.max(prev.trade_qty, trade_qty),
+            notes: notes ?? prev.notes,
+          });
+        }
+      }
+
+      const rows = [...byId.values()];
+      if (!rows.length) return { ok: true, received: 0, written: 0 };
+
+      const result = await query(
+        `INSERT INTO user_figures (user_id, figure_id, owned_qty, wishlist, trade_qty, notes, updated_at)
+         SELECT $1, x.figure_id, x.owned_qty, x.wishlist, x.trade_qty, x.notes, now()
+         FROM jsonb_to_recordset($2::jsonb) AS x(
+           figure_id uuid,
+           owned_qty int,
+           wishlist boolean,
+           trade_qty int,
+           notes text
+         )
+         JOIN figures f ON f.id = x.figure_id
+         ON CONFLICT (user_id, figure_id) DO UPDATE SET
+           owned_qty = GREATEST(user_figures.owned_qty, EXCLUDED.owned_qty),
+           wishlist = user_figures.wishlist OR EXCLUDED.wishlist,
+           trade_qty = GREATEST(user_figures.trade_qty, EXCLUDED.trade_qty),
+           notes = COALESCE(EXCLUDED.notes, user_figures.notes),
+           updated_at = now()
+         WHERE user_figures.owned_qty < EXCLUDED.owned_qty
+            OR (EXCLUDED.wishlist AND NOT user_figures.wishlist)
+            OR user_figures.trade_qty < EXCLUDED.trade_qty
+            OR (EXCLUDED.notes IS NOT NULL AND user_figures.notes IS DISTINCT FROM EXCLUDED.notes)
+         RETURNING figure_id`,
+        [user.id, JSON.stringify(rows)],
+      );
+
+      return { ok: true, received: rows.length, written: result.rowCount ?? 0 };
+    } catch (e: any) {
+      return reply.code(errorStatus(e)).send({ error: e.message });
     }
   });
 

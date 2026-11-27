@@ -2,6 +2,10 @@ import { useCallback } from "react";
 import { useAuth } from "../context/AuthContext";
 import { api } from "../services/api";
 import {
+  ensureCollectionSynced,
+  markCollectionDirty,
+} from "../services/collectionSync";
+import {
   localCollectionBundle,
   localGetEntry,
   localGetMap,
@@ -14,6 +18,7 @@ export function useCollectionApi() {
 
   const loadCollection = useCallback(async () => {
     if (useServer && token) {
+      void ensureCollectionSynced(token);
       return api.collection(token);
     }
     return localCollectionBundle();
@@ -30,7 +35,11 @@ export function useCollectionApi() {
       // Always keep a local cache so guests and offline edits stay available.
       await localUpsert(input);
       if (useServer && token) {
-        await api.upsertCollection(token, input);
+        try {
+          await api.upsertCollection(token, input);
+        } catch {
+          markCollectionDirty();
+        }
       }
     },
     [token, useServer],

@@ -18,7 +18,7 @@ const doSubmit = args.has("--submit");
 const buildArgIdx = process.argv.indexOf("--build");
 const wantedBuild = buildArgIdx >= 0 ? process.argv[buildArgIdx + 1] : null;
 
-const VERSION_STRING = "1.1.5";
+const VERSION_STRING = "1.1.6";
 const COPYRIGHT = "2026 Dorian Dood";
 const PRIVACY = "https://doriand752-shirly.github.io/blindboxcloset/privacy.html";
 const MARKETING = "https://doriand752-shirly.github.io/blindboxcloset/";

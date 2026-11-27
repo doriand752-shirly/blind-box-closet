@@ -6,10 +6,14 @@ import React, {
   useMemo,
   useState,
 } from "react";
+import { AppState } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { User } from "../types/models";
 import { api } from "../services/api";
-import { localGetMap } from "../services/localCollection";
+import {
+  ensureCollectionSynced,
+  markCollectionDirty,
+} from "../services/collectionSync";
 
 const GUEST_KEY = "bbc_guest";
 const TOKEN_KEY = "bbc_token";
@@ -73,21 +77,6 @@ async function readToken() {
   return AsyncStorage.getItem(TOKEN_KEY);
 }
 
-async function pushLocalCollection(token: string) {
-  const map = await localGetMap();
-  const entries = Object.values(map);
-  for (const entry of entries) {
-    if (entry.owned_qty <= 0 && !entry.wishlist && entry.trade_qty <= 0) continue;
-    await api.upsertCollection(token, {
-      figureId: entry.figure_id,
-      owned_qty: entry.owned_qty,
-      wishlist: entry.wishlist,
-      trade_qty: entry.trade_qty,
-      notes: entry.notes,
-    });
-  }
-}
-
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [token, setToken] = useState<string | null>(null);
@@ -99,9 +88,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setToken(nextToken);
     setUser(nextUser);
     try {
-      await pushLocalCollection(nextToken);
+      await ensureCollectionSynced(nextToken, true);
     } catch {
-      // Sync best-effort; collection still usable from server.
+      // Sync best-effort; the checklist stays on the device and retries later.
     }
   }, []);
 
@@ -128,6 +117,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     })();
   }, []);
 
+  useEffect(() => {
+    if (!token) return;
+    void ensureCollectionSynced(token);
+    const sub = AppState.addEventListener("change", (state) => {
+      if (state === "active") void ensureCollectionSynced(token);
+    });
+    return () => sub.remove();
+  }, [token]);
+
   const startLocal = useCallback(async () => {
     await persistToken(null);
     await AsyncStorage.setItem(GUEST_KEY, "1");
@@ -152,6 +150,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   );
 
   const signOut = useCallback(async () => {
+    markCollectionDirty();
     await persistToken(null);
     await AsyncStorage.removeItem(GUEST_KEY);
     setToken(null);

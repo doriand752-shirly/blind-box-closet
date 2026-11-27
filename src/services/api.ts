@@ -122,6 +122,22 @@ export const api = {
       body,
     }),
 
+  syncCollection: (
+    token: string,
+    entries: {
+      figureId: string;
+      owned_qty?: number;
+      wishlist?: boolean;
+      trade_qty?: number;
+      notes?: string | null;
+    }[],
+  ) =>
+    request<{ ok: boolean; received: number; written: number }>("/me/collection/bulk", {
+      method: "PUT",
+      token,
+      body: { entries },
+    }),
+
   friends: (token: string) =>
     request<{ friends: Friendship[] }>("/friends", { token }),
 

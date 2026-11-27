@@ -8,6 +8,7 @@ import { LogoMark } from "../components/LogoMark";
 import { Screen } from "../components/ui/Screen";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
+import { ensureCollectionSynced } from "../services/collectionSync";
 import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
 import { useLocale } from "../i18n/LocaleContext";
 import {
@@ -43,7 +44,7 @@ function SettingsRow({
 
 export function SettingsScreen() {
   const navigation = useNavigation<any>();
-  const { clearLocalData, user, isGuest, signOut } = useAuth();
+  const { clearLocalData, user, isGuest, signOut, token } = useAuth();
   const { t, setLocale } = useLocale();
 
   const pickLanguage = () => {
@@ -105,7 +106,8 @@ export function SettingsScreen() {
             icon="download-outline"
             onPress={() =>
               importCollectionFile()
-                .then((r) => {
+                .then(async (r) => {
+                  if (token) await ensureCollectionSynced(token, true);
                   if (r.count > 0) Alert.alert(t("ok"), t("importOk", { count: r.count }));
                 })
                 .catch((e) => Alert.alert(t("importFail"), e?.message || t("importFail")))

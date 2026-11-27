@@ -14,7 +14,7 @@
     "eas:build:ios": "npx eas-cli build --platform ios --profile production",
     "eas:submit:ios": "npx eas-cli submit --platform ios --profile production --latest",
     "lint": "expo lint",
-    "test": "npx --yes tsx src/utils/productForm.test.ts",
+    "test": "npx --yes tsx src/utils/productForm.test.ts && npx --yes tsx src/services/syncEntries.test.ts",
     "typecheck": "npx tsc --noEmit"
   },
   "dependencies": {

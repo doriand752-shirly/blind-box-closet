@@ -66,7 +66,9 @@ export function FriendCollectionScreen() {
       { owned_qty: number; wishlist: boolean; trade_qty: number }
     > = {};
     for (const item of items) {
-      map[item.figure_id] = {
+      const id = String(item.figure_id || "").toLowerCase();
+      if (!id) continue;
+      map[id] = {
         owned_qty: item.owned_qty || 0,
         wishlist: !!item.wishlist,
         trade_qty: item.trade_qty || 0,
@@ -134,7 +136,9 @@ export function FriendCollectionScreen() {
   }, [series, figures]);
 
   const theme = getBrandTheme(brandSlug || "smiski");
-  const ownedCount = figures.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0).length;
+  const ownedCount = figures.filter(
+    (f) => (entryMap[f.id.toLowerCase()]?.owned_qty || 0) > 0,
+  ).length;
 
   return (
     <Screen>
@@ -206,9 +210,9 @@ export function FriendCollectionScreen() {
                   <ChecklistFigureCard
                     figure={fig}
                     brandSlug={brandSlug || undefined}
-                    ownedQty={entryMap[fig.id]?.owned_qty || 0}
-                    wishlist={entryMap[fig.id]?.wishlist || false}
-                    tradeQty={entryMap[fig.id]?.trade_qty || 0}
+                    ownedQty={entryMap[fig.id.toLowerCase()]?.owned_qty || 0}
+                    wishlist={entryMap[fig.id.toLowerCase()]?.wishlist || false}
+                    tradeQty={entryMap[fig.id.toLowerCase()]?.trade_qty || 0}
                   />
                 </View>
               ))}

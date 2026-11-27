@@ -17,6 +17,7 @@ import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
+import { ensureCollectionSynced } from "../services/collectionSync";
 import { colors, fonts, radius, space, type } from "../theme";
 import type { Friendship } from "../types/models";
 
@@ -43,6 +44,7 @@ export function FriendsScreen() {
       else setLoading(true);
       setError(null);
       try {
+        void ensureCollectionSynced(token);
         const res = await api.friends(token);
         setFriends(res.friends);
       } catch (e: any) {
