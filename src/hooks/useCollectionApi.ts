@@ -36,7 +36,7 @@ export function useCollectionApi() {
       await localUpsert(input);
       if (useServer && token) {
         try {
-          await api.upsertCollection(token, input);
+          await api.upsertCollection(token, { ...input, emitActivity: true });
         } catch {
           markCollectionDirty();
         }

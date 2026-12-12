@@ -1,4 +1,4 @@
-import React, { useCallback, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ActivityIndicator,
   LayoutAnimation,
@@ -16,23 +16,26 @@ import {
   useRoute,
   type RouteProp,
 } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
+import { AppIcon } from "../components/icons/AppIcon";
 import { ChecklistFigureCard } from "../components/ChecklistFigureCard";
 import { FigureEditSheet } from "../components/FigureEditSheet";
 import { FigureImage } from "../components/FigureImage";
+import { BackButton } from "../components/ui/BackButton";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ProgressBar } from "../components/ui/ProgressBar";
 import { Screen } from "../components/ui/Screen";
 import { SearchField } from "../components/ui/SearchField";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
+import { ToggleChip } from "../components/ui/ToggleChip";
 import { useCollectionApi } from "../hooks/useCollectionApi";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
-import { colors, fonts, getBrandTheme, radius, space, type } from "../theme";
+import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 import type { Figure, Series } from "../types/models";
 import type { LocalEntry } from "../services/localCollection";
+import { seriesBucket } from "../utils/productForm";
 
 if (Platform.OS === "android" && UIManager.setLayoutAnimationEnabledExperimental) {
   UIManager.setLayoutAnimationEnabledExperimental(true);
@@ -59,6 +62,13 @@ type SeriesSection = {
   data: FigureRow[];
 };
 
+function isHippersSeries(series: Series): boolean {
+  return (
+    (series.product_form || "").toLowerCase() === "hippers" ||
+    /hippers/i.test(series.name_en || "")
+  );
+}
+
 function chunkFigures(figures: Figure[], size = 3): FigureRow[] {
   const rows: FigureRow[] = [];
   for (let i = 0; i < figures.length; i += size) {
@@ -71,8 +81,16 @@ function chunkFigures(figures: Figure[], size = 3): FigureRow[] {
 export function BrandCollectionScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
-  const route = useRoute<RouteProp<Record<string, { brandSlug?: string }>, string>>();
+  const route =
+    useRoute<
+      RouteProp<
+        Record<string, { brandSlug?: string; focusSeriesId?: string; initialQuery?: string }>,
+        string
+      >
+    >();
   const brandSlug = route.params?.brandSlug || "smiski";
+  const focusSeriesId = route.params?.focusSeriesId;
+  const initialQuery = route.params?.initialQuery || "";
   const theme = getBrandTheme(brandSlug);
 
   const formLabel = (form: string | null | undefined) => {
@@ -106,15 +124,35 @@ export function BrandCollectionScreen() {
   const [filter, setFilter] = useState<Filter>("all");
   const [bucket, setBucket] = useState<Bucket>("main");
   const [q, setQ] = useState("");
+  const [hippersOnly, setHippersOnly] = useState(false);
   const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
   const [loading, setLoading] = useState(true);
   const [selected, setSelected] = useState<Figure | null>(null);
   const hydrated = useRef<string | null>(null);
+  const listRef = useRef<SectionList<FigureRow, SeriesSection>>(null);
+  const scrolledFocus = useRef<string | null>(null);
+  const [appliedFocus, setAppliedFocus] = useState<string | null>(null);
+  const focusToken = focusSeriesId ? `${brandSlug}:${focusSeriesId}:${initialQuery}` : "";
+  if (focusSeriesId && focusToken && blocks.length && appliedFocus !== focusToken) {
+    const seriesId = focusSeriesId;
+    const block = blocks.find((b) => b.series.id === seriesId);
+    if (block) {
+      setAppliedFocus(focusToken);
+      setBucket(seriesBucket(block.series.product_form));
+      setHippersOnly(isHippersSeries(block.series));
+      setQ(initialQuery);
+      setCollapsed((current) => ({ ...current, [seriesId]: false }));
+    }
+  } else if (!focusToken && appliedFocus) {
+    setAppliedFocus(null);
+    setQ("");
+    setHippersOnly(false);
+  }
 
   const load = useCallback(async () => {
-    if (hydrated.current !== brandSlug + bucket) setLoading(true);
+    if (hydrated.current !== brandSlug) setLoading(true);
     try {
-      const data = await api.brandChecklist(brandSlug, bucket);
+      const data = await api.brandChecklist(brandSlug, "all");
       const bySeries = new Map<string, SeriesBlock>();
       for (const s of data.series) {
         bySeries.set(s.id, { series: s, figures: [] });
@@ -126,12 +164,12 @@ export function BrandCollectionScreen() {
       const details = [...bySeries.values()];
       setBlocks(details);
 
-      if (hydrated.current !== brandSlug + bucket) {
+      if (hydrated.current !== brandSlug) {
         // All series start collapsed — testers asked not to auto-open Series 1.
         const initial: Record<string, boolean> = {};
         for (const b of details) initial[b.series.id] = true;
         setCollapsed(initial);
-        hydrated.current = brandSlug + bucket;
+        hydrated.current = brandSlug;
       }
 
       const col = await loadCollection();
@@ -151,7 +189,7 @@ export function BrandCollectionScreen() {
     } finally {
       setLoading(false);
     }
-  }, [brandSlug, bucket, loadCollection, getLocalMap]);
+  }, [brandSlug, loadCollection, getLocalMap]);
 
   useFocusEffect(
     useCallback(() => {
@@ -159,37 +197,53 @@ export function BrandCollectionScreen() {
     }, [load]),
   );
 
+  const scopedBlocks = useMemo(() => {
+    return blocks.filter((b) => {
+      if (hippersOnly) return isHippersSeries(b.series);
+      return seriesBucket(b.series.product_form) === bucket;
+    });
+  }, [blocks, hippersOnly, bucket]);
+
   const totals = useMemo(() => {
     let owned = 0;
     let total = 0;
-    for (const b of blocks) {
+    for (const b of scopedBlocks) {
       total += b.figures.length;
       owned += b.figures.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0).length;
     }
     return { owned, total };
-  }, [blocks, entryMap]);
+  }, [scopedBlocks, entryMap]);
+  const totalPct = totals.total ? Math.round((totals.owned / totals.total) * 100) : 0;
+  // Only Smiski-style catalogs have Hippers; the filter is noise everywhere else.
+  const hasHippers = useMemo(() => blocks.some((b) => isHippersSeries(b.series)), [blocks]);
 
   const sections = useMemo(() => {
     const query = q.trim().toLowerCase();
     const result: SeriesSection[] = [];
+    // A search looks through the whole brand, not only the current Main / Extras tab.
+    const pool = query ? blocks : scopedBlocks;
 
-    for (const b of blocks) {
+    for (const b of pool) {
+      if (hippersOnly && !isHippersSeries(b.series)) continue;
+      const seriesHit =
+        !!query &&
+        (`${b.series.name_en} ${b.series.name_ja || ""}`.toLowerCase().includes(query) ||
+          (isHippersSeries(b.series) && query.includes("hippers")));
       let figs = b.figures;
       if (filter === "owned") figs = figs.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0);
       if (filter === "wishlist") figs = figs.filter((f) => entryMap[f.id]?.wishlist);
       if (filter === "trade") figs = figs.filter((f) => (entryMap[f.id]?.trade_qty || 0) > 0);
-      if (query) {
+      if (query && !seriesHit) {
         figs = figs.filter(
           (f) =>
             f.name_en.toLowerCase().includes(query) ||
-            (f.name_ja || "").toLowerCase().includes(query) ||
-            b.series.name_en.toLowerCase().includes(query),
+            (f.name_ja || "").toLowerCase().includes(query),
         );
       }
-      if (filter !== "all" && figs.length === 0) continue;
+      if ((query || filter !== "all") && figs.length === 0) continue;
 
       const fullOwned = b.figures.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0).length;
-      const isCollapsed = collapsed[b.series.id] !== false;
+      const isCollapsed = query ? false : collapsed[b.series.id] !== false;
       result.push({
         series: b.series,
         fullOwned,
@@ -199,7 +253,23 @@ export function BrandCollectionScreen() {
       });
     }
     return result;
-  }, [blocks, entryMap, filter, q, collapsed]);
+  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly]);
+
+  useEffect(() => {
+    if (!focusToken) return;
+    const index = sections.findIndex((s) => s.series.id === focusSeriesId && !s.collapsed);
+    if (index < 0 || scrolledFocus.current === focusToken) return;
+    const timer = setTimeout(() => {
+      scrolledFocus.current = focusToken;
+      listRef.current?.scrollToLocation({
+        sectionIndex: index,
+        itemIndex: 0,
+        animated: true,
+        viewPosition: 0,
+      });
+    }, 350);
+    return () => clearTimeout(timer);
+  }, [focusToken, focusSeriesId, sections]);
 
   const toggleOwnedQuick = async (figure: Figure) => {
     const prev = entryMap[figure.id];
@@ -257,21 +327,27 @@ export function BrandCollectionScreen() {
   return (
     <Screen>
       <View style={styles.topBar}>
-        <SoftPressable
-          onPress={() => navigation.goBack()}
-          hitSlop={12}
-          style={styles.backBtn}
-          scaleTo={0.92}
-        >
-          <Ionicons name="chevron-back" size={22} color={colors.text} />
-        </SoftPressable>
-        <View style={{ flex: 1 }}>
-          <Text style={styles.title}>{theme.label}</Text>
-          <Text style={styles.progressTop}>
-            {totals.owned} / {totals.total} ·{" "}
-            {totals.total ? Math.round((totals.owned / totals.total) * 100) : 0}%
+        <BackButton onPress={() => navigation.goBack()} label={t("back")} />
+        <Text style={styles.title} numberOfLines={1}>
+          {theme.label}
+        </Text>
+      </View>
+
+      <View style={styles.summary}>
+        <View style={styles.summaryRow}>
+          <Text style={styles.summaryCount}>
+            <Text style={styles.summaryOwned}>{totals.owned}</Text>
+            {` / ${totals.total}`}
           </Text>
+          <Text style={styles.summaryPct}>{totalPct} %</Text>
         </View>
+        <ProgressBar
+          progress={totalPct}
+          height={10}
+          peek
+          fillColor={theme.bar}
+          trackColor={colors.progressTrack}
+        />
       </View>
 
       <View style={styles.controls}>
@@ -283,7 +359,14 @@ export function BrandCollectionScreen() {
             { key: "extras", label: t("extras") },
           ]}
         />
+        <SearchField
+          value={q}
+          onChangeText={setQ}
+          placeholder={t("searchCollection")}
+        />
         <SegmentedControl
+          variant="tabs"
+          accent={theme.bar}
           value={filter}
           onChange={setFilter}
           options={[
@@ -293,14 +376,17 @@ export function BrandCollectionScreen() {
             { key: "wishlist", label: t("wishlist") },
           ]}
         />
-        <SearchField
-          value={q}
-          onChangeText={setQ}
-          placeholder={t("searchCollection")}
-        />
+        {hasHippers ? (
+          <ToggleChip
+            label={t("hippersOnly")}
+            on={hippersOnly}
+            onPress={() => setHippersOnly((on) => !on)}
+          />
+        ) : null}
       </View>
 
       <SectionList
+        ref={listRef}
         sections={sections as SectionListData<FigureRow, SeriesSection>[]}
         keyExtractor={(item) => item.key}
         stickySectionHeadersEnabled={false}
@@ -308,7 +394,6 @@ export function BrandCollectionScreen() {
         showsVerticalScrollIndicator={false}
         ListEmptyComponent={
           <EmptyState
-            icon="search-outline"
             title={bucket === "extras" ? t("emptyExtras") : t("emptyTitle")}
             subtitle={
               bucket === "extras" ? t("emptyExtrasSubtitle") : t("emptySubtitle")
@@ -332,34 +417,44 @@ export function BrandCollectionScreen() {
                 }));
               }}
             >
-              <View style={[styles.accent, { backgroundColor: theme.bar }]} />
               {section.series.cover_image_url ? (
-                <FigureImage
-                  uri={section.series.cover_image_url}
-                  brandSlug={brandSlug}
-                  style={styles.seriesIcon}
-                  contentFit="contain"
-                />
+                <View style={[styles.seriesIcon, { backgroundColor: theme.cardEnd }]}>
+                  <FigureImage
+                    uri={section.series.cover_image_url}
+                    brandSlug={brandSlug}
+                    contentFit="contain"
+                  />
+                </View>
               ) : null}
               <View style={{ flex: 1 }}>
-                <Text style={styles.seriesName}>{section.series.name_en}</Text>
+                <Text style={styles.seriesName} numberOfLines={2}>
+                  {section.series.name_en}
+                </Text>
                 <Text style={styles.seriesLabel}>
                   {formLabel(section.series.product_form)}
                 </Text>
                 <ProgressBar
                   progress={pct}
-                  height={7}
+                  height={5}
                   fillColor={theme.bar}
-                  style={{ marginTop: 2 }}
+                  trackColor={colors.progressTrack}
                 />
               </View>
-              <Text style={styles.seriesCount}>
-                {section.fullOwned}/{section.fullTotal}
-              </Text>
-              <Ionicons
-                name={section.collapsed ? "chevron-down" : "chevron-up"}
+              {pct >= 100 ? (
+                <View style={[styles.seriesDone, { backgroundColor: theme.bar }]}>
+                  <AppIcon name="check" size={14} color={colors.white} strokeWidth={2.6} />
+                </View>
+              ) : (
+                <Text style={styles.seriesCount}>
+                  {section.fullOwned}
+                  <Text style={styles.seriesTotal}>/{section.fullTotal}</Text>
+                </Text>
+              )}
+              <AppIcon
+                name={section.collapsed ? "down" : "up"}
                 size={18}
-                color={colors.textMuted}
+                color={colors.textDim}
+                strokeWidth={2}
               />
             </SoftPressable>
           );
@@ -413,61 +508,56 @@ const styles = StyleSheet.create({
   topBar: {
     flexDirection: "row",
     alignItems: "center",
-    paddingHorizontal: space.lg,
-    marginBottom: space.md,
-    gap: space.sm,
+    paddingHorizontal: space.xl,
+    marginBottom: space.sm,
+    gap: space.xs,
   },
-  backBtn: {
-    width: 40,
-    height: 40,
-    borderRadius: 14,
-    backgroundColor: colors.bgCard,
-    borderWidth: 1,
-    borderColor: colors.border,
-    alignItems: "center",
-    justifyContent: "center",
+  title: { ...type.title, fontSize: 26, lineHeight: 32, color: colors.text, flex: 1 },
+  summary: { paddingHorizontal: space.xl, marginBottom: space.lg },
+  summaryRow: {
+    flexDirection: "row",
+    alignItems: "baseline",
+    justifyContent: "space-between",
   },
-  title: { ...type.title, color: colors.text, fontSize: 26, lineHeight: 30 },
-  progressTop: { ...type.caption, color: colors.textMuted, marginTop: 2 },
+  summaryCount: { ...type.caption, color: colors.textMuted },
+  summaryOwned: { fontFamily: fonts.bold, fontSize: 15, color: colors.text },
+  summaryPct: { ...type.caption, fontFamily: fonts.semibold, color: colors.textMuted },
   controls: {
-    paddingHorizontal: space.lg,
-    gap: space.md,
+    paddingHorizontal: space.xl,
+    gap: space.sm,
     marginBottom: space.md,
   },
   listContent: {
-    paddingHorizontal: space.lg,
-    paddingBottom: 110,
+    paddingHorizontal: space.xl,
+    paddingBottom: space.xxl,
   },
   seriesCard: {
+    ...surface.card,
     marginTop: space.sm,
-    marginBottom: space.sm,
-    backgroundColor: colors.bgCard,
-    borderRadius: radius.xl,
-    padding: space.lg,
-    paddingLeft: space.lg + 6,
-    borderWidth: 1,
-    borderColor: colors.border,
+    marginBottom: space.md,
+    padding: space.md,
     flexDirection: "row",
     alignItems: "center",
-    gap: 10,
-    overflow: "hidden",
-  },
-  accent: {
-    position: "absolute",
-    left: 0,
-    top: 0,
-    bottom: 0,
-    width: 4,
+    gap: 12,
   },
   seriesIcon: {
     width: 52,
     height: 52,
-    borderRadius: 14,
-    backgroundColor: colors.figureTile,
+    borderRadius: radius.md,
+    overflow: "hidden",
+    padding: 4,
   },
-  seriesName: { ...type.subtitle, fontSize: 18, color: colors.text },
-  seriesLabel: { ...type.micro, color: colors.textDim, marginTop: 2, marginBottom: 8 },
-  seriesCount: { fontFamily: fonts.extrabold, color: colors.text, fontSize: 16 },
+  seriesName: { ...type.display, fontSize: 17, lineHeight: 21, color: colors.text },
+  seriesLabel: { ...type.micro, color: colors.textDim, marginTop: 1, marginBottom: 8 },
+  seriesCount: { fontFamily: fonts.bold, color: colors.text, fontSize: 15 },
+  seriesTotal: { fontFamily: fonts.medium, color: colors.textDim, fontSize: 13 },
+  seriesDone: {
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   gridRow: {
     flexDirection: "row",
     justifyContent: "space-between",

@@ -12,16 +12,18 @@ import {
   useRoute,
   type RouteProp,
 } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
 import { ChecklistFigureCard } from "../components/ChecklistFigureCard";
+import { FigurePreview } from "../components/FigurePreview";
+import { BackButton } from "../components/ui/BackButton";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
+import { ToggleChip } from "../components/ui/ToggleChip";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
-import { colors, fonts, getBrandTheme, radius, space, type } from "../theme";
+import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 import type { CollectionItem, Figure, Series } from "../types/models";
 
 type Bucket = "main" | "extras";
@@ -59,6 +61,8 @@ export function FriendCollectionScreen() {
   const [figures, setFigures] = useState<Figure[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [ownedOnly, setOwnedOnly] = useState(true);
+  const [preview, setPreview] = useState<{ figure: Figure; seriesName: string } | null>(null);
 
   const entryMap = useMemo(() => {
     const map: Record<
@@ -129,11 +133,16 @@ export function FriendCollectionScreen() {
   );
 
   const sections: SeriesSection[] = useMemo(() => {
-    return series.map((s) => {
-      const figs = figures.filter((f) => f.series_id === s.id);
-      return { series: s, data: chunkFigures(figs) };
-    }).filter((s) => s.data.length > 0);
-  }, [series, figures]);
+    return series
+      .map((s) => {
+        let figs = figures.filter((f) => f.series_id === s.id);
+        if (ownedOnly) {
+          figs = figs.filter((f) => (entryMap[f.id.toLowerCase()]?.owned_qty || 0) > 0);
+        }
+        return { series: s, data: chunkFigures(figs) };
+      })
+      .filter((s) => s.data.length > 0);
+  }, [series, figures, ownedOnly, entryMap]);
 
   const theme = getBrandTheme(brandSlug || "smiski");
   const ownedCount = figures.filter(
@@ -143,9 +152,7 @@ export function FriendCollectionScreen() {
   return (
     <Screen>
       <View style={styles.top}>
-        <SoftPressable onPress={() => navigation.goBack()} style={styles.back} hitSlop={10}>
-          <Ionicons name="chevron-back" size={22} color={colors.text} />
-        </SoftPressable>
+        <BackButton onPress={() => navigation.goBack()} label={t("back")} />
         <View style={{ flex: 1 }}>
           <Text style={styles.title} numberOfLines={1}>
             {titleName}
@@ -186,6 +193,11 @@ export function FriendCollectionScreen() {
             { key: "extras", label: t("extras") },
           ]}
         />
+        <ToggleChip
+          label={t("ownedOnly")}
+          on={ownedOnly}
+          onPress={() => setOwnedOnly((on) => !on)}
+        />
       </View>
 
       {loading ? (
@@ -193,29 +205,38 @@ export function FriendCollectionScreen() {
       ) : error ? (
         <EmptyState title={t("connectionError")} subtitle={error} />
       ) : !sections.length ? (
-        <EmptyState title={t("friendCollection")} subtitle={t("noFriendsBody")} />
+        <EmptyState
+          title={t("emptyTitle")}
+          subtitle={ownedOnly ? t("ownedOnlyEmpty") : t("emptySubtitle")}
+        />
       ) : (
         <SectionList
           sections={sections}
           keyExtractor={(item) => item.key}
-          contentContainerStyle={{ paddingBottom: 120, paddingHorizontal: space.md }}
+          contentContainerStyle={{ paddingBottom: space.xxl, paddingHorizontal: space.xl }}
           stickySectionHeadersEnabled={false}
           renderSectionHeader={({ section }) => (
             <Text style={styles.seriesTitle}>{section.series.name_en}</Text>
           )}
-          renderItem={({ item }) => (
+          renderItem={({ item, section }) => (
             <View style={styles.row}>
-              {item.figures.map((fig) => (
+              {item.figures.map((fig) => {
+                const entry = entryMap[fig.id.toLowerCase()];
+                return (
                 <View key={fig.id} style={styles.cell}>
                   <ChecklistFigureCard
                     figure={fig}
                     brandSlug={brandSlug || undefined}
-                    ownedQty={entryMap[fig.id.toLowerCase()]?.owned_qty || 0}
-                    wishlist={entryMap[fig.id.toLowerCase()]?.wishlist || false}
-                    tradeQty={entryMap[fig.id.toLowerCase()]?.trade_qty || 0}
+                    ownedQty={entry?.owned_qty || 0}
+                    wishlist={entry?.wishlist || false}
+                    tradeQty={entry?.trade_qty || 0}
+                    hideCheck
+                    fill
+                    onPress={() => setPreview({ figure: fig, seriesName: section.series.name_en })}
                   />
                 </View>
-              ))}
+                );
+              })}
               {Array.from({ length: Math.max(0, 3 - item.figures.length) }).map((_, i) => (
                 <View key={`pad-${i}`} style={styles.cell} />
               ))}
@@ -223,6 +244,16 @@ export function FriendCollectionScreen() {
           )}
         />
       )}
+      <FigurePreview
+        visible={!!preview}
+        figure={preview?.figure || null}
+        seriesName={preview?.seriesName}
+        brandSlug={brandSlug || undefined}
+        ownedQty={preview ? entryMap[preview.figure.id.toLowerCase()]?.owned_qty || 0 : 0}
+        wishlist={preview ? entryMap[preview.figure.id.toLowerCase()]?.wishlist : false}
+        tradeQty={preview ? entryMap[preview.figure.id.toLowerCase()]?.trade_qty || 0 : 0}
+        onClose={() => setPreview(null)}
+      />
     </Screen>
   );
 }
@@ -231,45 +262,37 @@ const styles = StyleSheet.create({
   top: {
     flexDirection: "row",
     alignItems: "center",
-    gap: 8,
-    paddingHorizontal: space.md,
+    gap: space.xs,
+    paddingHorizontal: space.xl,
     paddingTop: space.sm,
-    marginBottom: space.sm,
+    marginBottom: space.md,
   },
-  back: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  title: { fontFamily: fonts.bold, fontSize: 20, color: colors.text },
+  title: { ...type.title, fontSize: 24, lineHeight: 30, color: colors.text },
   subtitle: { ...type.caption, color: colors.textMuted, marginTop: 2 },
   brandRow: {
     flexDirection: "row",
     flexWrap: "wrap",
     gap: 8,
-    paddingHorizontal: space.md,
-    marginBottom: space.sm,
+    paddingHorizontal: space.xl,
+    marginBottom: space.md,
   },
   brandChip: {
-    paddingHorizontal: 12,
+    ...surface.field,
+    paddingHorizontal: 14,
     paddingVertical: 7,
-    borderRadius: radius.lg,
-    backgroundColor: colors.bgElevated,
-    borderWidth: 1,
-    borderColor: colors.border,
+    borderRadius: radius.full,
   },
-  brandChipOn: { backgroundColor: colors.checkbox, borderColor: colors.checkbox },
-  brandChipText: { fontFamily: fonts.semibold, fontSize: 12, color: colors.textMuted },
-  brandChipTextOn: { color: colors.white },
-  segWrap: { paddingHorizontal: space.md, marginBottom: space.md },
+  brandChipOn: { backgroundColor: colors.text },
+  brandChipText: { ...type.caption, color: colors.textMuted },
+  brandChipTextOn: { color: colors.white, fontFamily: fonts.semibold },
+  segWrap: { paddingHorizontal: space.xl, marginBottom: space.md, gap: space.sm },
   seriesTitle: {
-    fontFamily: fonts.bold,
-    fontSize: 14,
+    ...type.display,
+    fontSize: 17,
+    lineHeight: 22,
     color: colors.text,
-    marginTop: space.md,
-    marginBottom: space.sm,
+    marginTop: space.lg,
+    marginBottom: space.md,
   },
   row: { flexDirection: "row", gap: 8, marginBottom: 8 },
   cell: { flex: 1 },

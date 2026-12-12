@@ -1,6 +1,11 @@
 import Constants from "expo-constants";
 import type {
+  ActivityComment,
+  ActivityPost,
+  AdminAccount,
+  AdminStats,
   Brand,
+  BugReport,
   CollectionItem,
   CollectionStats,
   Figure,
@@ -70,6 +75,75 @@ export const api = {
 
   me: (token: string) => request<{ user: User }>("/me", { token }),
 
+  updateProfile: (
+    token: string,
+    body: { activity_visibility: "everyone" | "friends" },
+  ) => request<{ user: User }>("/me", { method: "PATCH", token, body }),
+
+  deleteAccount: (token: string) =>
+    request<{ ok: boolean }>("/me", { method: "DELETE", token }),
+
+  reportInstall: (installId: string, token?: string | null) =>
+    request<{ ok: boolean }>("/installs", {
+      method: "POST",
+      token,
+      body: { installId },
+    }),
+
+  activity: (token: string, scope: "all" | "friends") =>
+    request<{ posts: ActivityPost[] }>(`/activity?scope=${scope}`, { token }),
+
+  publishAnnouncement: (token: string, body: string) =>
+    request<{ post: ActivityPost }>("/activity", {
+      method: "POST",
+      token,
+      body: { body },
+    }),
+
+  activityComments: (token: string, postId: string) =>
+    request<{ comments: ActivityComment[] }>(`/activity/${postId}/comments`, { token }),
+
+  addComment: (token: string, postId: string, body: string) =>
+    request<{ comment: ActivityComment }>(`/activity/${postId}/comments`, {
+      method: "POST",
+      token,
+      body: { body },
+    }),
+
+  submitBug: (token: string, body: { description: string; screen?: string }) =>
+    request<{ report: BugReport }>("/bugs", { method: "POST", token, body }),
+
+  adminBugReports: (token: string) =>
+    request<{ reports: BugReport[] }>("/admin/bugs", { token }),
+
+  updateBugReport: (
+    token: string,
+    id: string,
+    status: "new" | "read" | "resolved",
+  ) =>
+    request<{ report: BugReport }>(`/admin/bugs/${id}`, {
+      method: "PATCH",
+      token,
+      body: { status },
+    }),
+
+  adminStats: (token: string) => request<AdminStats>("/admin/stats", { token }),
+
+  adminUsers: (token: string, params?: { q?: string; power?: boolean }) => {
+    const q = new URLSearchParams();
+    if (params?.q) q.set("q", params.q);
+    if (params?.power) q.set("power", "1");
+    const qs = q.toString();
+    return request<{ users: AdminAccount[] }>(`/admin/users${qs ? `?${qs}` : ""}`, { token });
+  },
+
+  adminSetPowerUser: (token: string, id: string, isPowerUser: boolean) =>
+    request<{ user: AdminAccount }>(`/admin/users/${id}`, {
+      method: "PATCH",
+      token,
+      body: { is_power_user: isPowerUser },
+    }),
+
   brands: () => request<{ brands: Brand[] }>("/catalog/brands"),
 
   brandChecklist: (slug: string, bucket: "all" | "main" | "extras" = "all") =>
@@ -89,6 +163,33 @@ export const api = {
 
   seriesDetail: (id: string) =>
     request<{ series: Series; figures: Figure[] }>(`/catalog/series/${id}`),
+
+  searchCatalog: (q: string, brandSlugs: string[]) => {
+    const params = new URLSearchParams();
+    params.set("q", q);
+    if (brandSlugs.length) params.set("brands", brandSlugs.join(","));
+    return request<{
+      series: {
+        id: string;
+        name_en: string;
+        product_form: string | null;
+        cover_image_url: string | null;
+        image_url: string | null;
+        brand_slug: string;
+        brand_name: string;
+      }[];
+      figures: {
+        id: string;
+        name_en: string;
+        image_url: string | null;
+        series_id: string;
+        series_name: string;
+        product_form: string | null;
+        brand_slug: string;
+        brand_name: string;
+      }[];
+    }>(`/catalog/search?${params.toString()}`);
+  },
 
   figures: (params?: { q?: string; seriesId?: string; secretsOnly?: boolean }) => {
     const q = new URLSearchParams();
@@ -114,6 +215,7 @@ export const api = {
       wishlist?: boolean;
       trade_qty?: number;
       notes?: string | null;
+      emitActivity?: boolean;
     },
   ) =>
     request<{ item?: CollectionItem; deleted?: boolean }>("/me/collection", {

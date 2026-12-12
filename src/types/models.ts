@@ -5,6 +5,63 @@ export type User = {
   display_name: string | null;
   username?: string | null;
   is_admin: boolean;
+  is_power_user?: boolean;
+  activity_visibility?: "everyone" | "friends";
+};
+
+export type AdminAccount = {
+  id: string;
+  username: string | null;
+  display_name: string | null;
+  email: string | null;
+  is_admin: boolean;
+  is_power_user: boolean;
+};
+
+export type ActivityAuthor = {
+  id: string;
+  username: string | null;
+  display_name: string | null;
+};
+
+export type ActivityPost = {
+  id: string;
+  kind: "admin" | "acquired" | "trade" | string;
+  body: string | null;
+  figure_id: string | null;
+  brand_name: string | null;
+  series_name: string | null;
+  figure_name: string | null;
+  figure_image_url: string | null;
+  created_at: string;
+  comment_count: number;
+  author: ActivityAuthor;
+};
+
+export type ActivityComment = {
+  id: string;
+  body: string;
+  created_at: string;
+  author: ActivityAuthor;
+};
+
+export type BugReport = {
+  id: string;
+  description: string;
+  screen: string | null;
+  status: "new" | "read" | "resolved" | string;
+  created_at: string;
+  user?: {
+    id: string;
+    username: string | null;
+    display_name: string | null;
+    email: string | null;
+  };
+};
+
+export type AdminStats = {
+  accounts: number;
+  installs_detected: number;
 };
 
 export type FriendUser = {

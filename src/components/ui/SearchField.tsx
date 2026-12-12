@@ -1,7 +1,7 @@
 import React from "react";
 import { StyleSheet, TextInput, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
-import { colors, radius, space, type } from "../../theme";
+import { AppIcon } from "../icons/AppIcon";
+import { colors, space, surface, type } from "../../theme";
 
 type Props = {
   value: string;
@@ -12,7 +12,7 @@ type Props = {
 export function SearchField({ value, onChangeText, placeholder }: Props) {
   return (
     <View style={styles.wrap}>
-      <Ionicons name="search" size={18} color={colors.textDim} />
+      <AppIcon name="search" size={19} color={colors.textMuted} strokeWidth={2} />
       <TextInput
         value={value}
         onChangeText={onChangeText}
@@ -33,12 +33,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: space.sm,
-    backgroundColor: colors.bgCard,
-    borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.border,
-    paddingHorizontal: space.lg,
-    paddingVertical: 12,
+    ...surface.field,
+    paddingHorizontal: space.md,
+    paddingVertical: 11,
   },
   input: {
     flex: 1,

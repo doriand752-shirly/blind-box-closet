@@ -10,7 +10,7 @@ import {
   View,
 } from "react-native";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
+import { AppIcon } from "../components/icons/AppIcon";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SoftPressable } from "../components/ui/SoftPressable";
@@ -18,7 +18,7 @@ import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import { ensureCollectionSynced } from "../services/collectionSync";
-import { colors, fonts, radius, space, type } from "../theme";
+import { colors, fonts, radius, space, surface, type } from "../theme";
 import type { Friendship } from "../types/models";
 
 export function FriendsScreen() {
@@ -123,7 +123,7 @@ export function FriendsScreen() {
           <Text style={styles.title}>{t("friends")}</Text>
           <Text style={styles.subtitle}>{t("friendsSubtitle")}</Text>
         </View>
-        <EmptyState title={t("loginRequiredFriends")} subtitle={t("friendsSubtitle")} />
+        <EmptyState title={t("loginRequiredFriends")} />
       </Screen>
     );
   }
@@ -206,7 +206,7 @@ export function FriendsScreen() {
                   {f.user.username || f.user.display_name || "—"}
                 </Text>
                 <SoftPressable onPress={() => remove(f.id)}>
-                  <Ionicons name="close" size={18} color={colors.textDim} />
+                  <AppIcon name="close" size={18} color={colors.textDim} />
                 </SoftPressable>
               </View>
             ))}
@@ -217,25 +217,25 @@ export function FriendsScreen() {
           {!accepted.length && !loading ? (
             <EmptyState title={t("noFriends")} subtitle={t("noFriendsBody")} />
           ) : (
-            accepted.map((f) => (
-              <SoftPressable
-                key={f.id}
-                style={styles.card}
-                onPress={() =>
-                  navigation.navigate("FriendCollection", {
-                    friendId: f.user.id,
-                    username: f.user.username || f.user.display_name || "",
-                  })
-                }
-              >
-                <View style={{ flex: 1 }}>
-                  <Text style={styles.name}>
-                    {f.user.username || f.user.display_name || "—"}
-                  </Text>
-                  <Text style={styles.meta}>{t("friendCollection")}</Text>
-                </View>
-                <Ionicons name="chevron-forward" size={18} color={colors.textDim} />
-              </SoftPressable>
+            accepted.map((friend) => (
+                <SoftPressable
+                  key={friend.id}
+                  style={styles.card}
+                  onPress={() =>
+                    navigation.navigate("FriendCollection", {
+                      friendId: friend.user.id,
+                      username: friend.user.username || friend.user.display_name || "",
+                    })
+                  }
+                >
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.name}>
+                      {friend.user.username || friend.user.display_name || "—"}
+                    </Text>
+                    <Text style={styles.meta}>{t("friendCollection")}</Text>
+                  </View>
+                  <AppIcon name="forward" size={18} color={colors.textDim} />
+                </SoftPressable>
             ))
           )}
         </View>
@@ -245,14 +245,14 @@ export function FriendsScreen() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingBottom: 120 },
-  header: { paddingHorizontal: space.lg, paddingTop: space.md, marginBottom: space.md },
+  content: { paddingBottom: space.xxl },
+  header: { paddingHorizontal: space.xl, paddingTop: space.md, marginBottom: space.md },
   title: { ...type.title, color: colors.text },
   subtitle: { ...type.caption, color: colors.textMuted, marginTop: 4 },
   addRow: {
     flexDirection: "row",
     gap: 8,
-    paddingHorizontal: space.lg,
+    paddingHorizontal: space.xl,
     marginBottom: space.lg,
   },
   input: {
@@ -273,25 +273,20 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   addBtnText: { color: colors.white, fontFamily: fonts.bold, fontSize: 13 },
-  section: { paddingHorizontal: space.lg, marginBottom: space.lg },
+  section: { paddingHorizontal: space.xl, marginBottom: space.lg },
   sectionTitle: {
     fontFamily: fonts.bold,
     fontSize: 13,
     color: colors.textMuted,
     marginBottom: 8,
-    textTransform: "uppercase",
-    letterSpacing: 0.4,
   },
   card: {
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
-    backgroundColor: colors.bgElevated,
-    borderRadius: radius.lg,
+    ...surface.card,
     padding: 14,
-    marginBottom: 8,
-    borderWidth: 1,
-    borderColor: colors.border,
+    marginBottom: 10,
   },
   name: { fontFamily: fonts.bold, fontSize: 15, color: colors.text },
   meta: { ...type.caption, color: colors.textDim, marginTop: 2 },
@@ -304,6 +299,6 @@ const styles = StyleSheet.create({
   miniBtnText: { color: colors.white, fontFamily: fonts.semibold, fontSize: 12 },
   miniBtnGhost: { backgroundColor: "transparent", borderWidth: 1, borderColor: colors.border },
   miniBtnGhostText: { color: colors.textMuted, fontFamily: fonts.semibold, fontSize: 12 },
-  error: { color: colors.danger, paddingHorizontal: space.lg, marginBottom: 8 },
+  error: { color: colors.danger, paddingHorizontal: space.xl, marginBottom: 8 },
   disabled: { opacity: 0.55 },
 });

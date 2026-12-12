@@ -9,13 +9,14 @@ import {
   TextInput,
   View,
 } from "react-native";
-import { LinearGradient } from "expo-linear-gradient";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LogoMark } from "../components/LogoMark";
+import { PrimaryButton } from "../components/ui/PrimaryButton";
+import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
-import { brand, colors, fonts, radius, space, type } from "../theme";
+import { colors, fonts, radius, space, type } from "../theme";
 
 type Mode = "register" | "login";
 
@@ -27,11 +28,12 @@ export function AuthScreen() {
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [pending, setPending] = useState<"form" | "guest" | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const busy = pending !== null;
 
   const submit = async () => {
-    setBusy(true);
+    setPending("form");
     setError(null);
     try {
       if (mode === "register") {
@@ -46,27 +48,25 @@ export function AuthScreen() {
     } catch (e: any) {
       setError(e?.message || t("connectionError"));
     } finally {
-      setBusy(false);
+      setPending(null);
     }
   };
 
   const guest = async () => {
-    setBusy(true);
+    setPending("guest");
     setError(null);
     try {
       await startLocal();
     } catch (e: any) {
       setError(e?.message || t("connectionError"));
     } finally {
-      setBusy(false);
+      setPending(null);
     }
   };
 
   return (
-    <LinearGradient
-      colors={[colors.bg, brand.sageWash, colors.bgElevated]}
-      locations={[0, 0.55, 1]}
-      style={[styles.root, { paddingTop: insets.top + 16, paddingBottom: insets.bottom + 12 }]}
+    <View
+      style={[styles.root, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 12 }]}
     >
       <KeyboardAvoidingView
         style={{ flex: 1 }}
@@ -84,22 +84,14 @@ export function AuthScreen() {
           </View>
 
           <View style={styles.tabs}>
-            <SoftPressable
-              style={[styles.tab, mode === "register" && styles.tabActive]}
-              onPress={() => setMode("register")}
-            >
-              <Text style={[styles.tabText, mode === "register" && styles.tabTextActive]}>
-                {t("createAccount")}
-              </Text>
-            </SoftPressable>
-            <SoftPressable
-              style={[styles.tab, mode === "login" && styles.tabActive]}
-              onPress={() => setMode("login")}
-            >
-              <Text style={[styles.tabText, mode === "login" && styles.tabTextActive]}>
-                {t("signIn")}
-              </Text>
-            </SoftPressable>
+            <SegmentedControl
+              value={mode}
+              onChange={setMode}
+              options={[
+                { key: "register", label: t("createAccount") },
+                { key: "login", label: t("signIn") },
+              ]}
+            />
           </View>
 
           <View style={styles.form}>
@@ -133,46 +125,41 @@ export function AuthScreen() {
               onChangeText={setPassword}
             />
 
-            <SoftPressable
-              style={[styles.primaryBtn, busy && styles.disabled]}
+            <PrimaryButton
+              label={mode === "register" ? t("createAccount") : t("signIn")}
               onPress={submit}
+              busy={pending === "form"}
               disabled={busy}
-            >
-              <Text style={styles.primaryText}>
-                {mode === "register" ? t("createAccount") : t("signIn")}
-              </Text>
-            </SoftPressable>
+            />
 
             <SoftPressable
               style={[styles.ghostBtn, busy && styles.disabled]}
               onPress={guest}
               disabled={busy}
             >
-              <Text style={styles.ghostText}>{t("continueGuest")}</Text>
+              {pending === "guest" ? (
+                <ActivityIndicator color={colors.textMuted} />
+              ) : (
+                <Text style={styles.ghostText}>{t("continueGuest")}</Text>
+              )}
             </SoftPressable>
-
-            {busy ? (
-              <ActivityIndicator color={colors.mintDeep} style={{ marginTop: 14 }} />
-            ) : null}
             {error ? <Text style={styles.error}>{error}</Text> : null}
           </View>
 
           <Text style={styles.disclaimer}>{t("independentFan")}</Text>
         </ScrollView>
       </KeyboardAvoidingView>
-    </LinearGradient>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, paddingHorizontal: space.xxl },
+  root: { flex: 1, backgroundColor: colors.bg, paddingHorizontal: space.xxl },
   scroll: { flexGrow: 1, justifyContent: "space-between", paddingBottom: 8 },
-  hero: { marginTop: 28 },
-  logo: { marginBottom: space.lg },
+  hero: { marginTop: space.xl, marginBottom: space.lg },
+  logo: { marginBottom: space.md },
   brand: {
     ...type.hero,
-    fontSize: 38,
-    lineHeight: 42,
     color: colors.text,
     marginBottom: space.sm,
   },
@@ -182,47 +169,22 @@ const styles = StyleSheet.create({
     maxWidth: 320,
   },
   tabs: {
-    flexDirection: "row",
-    gap: 8,
-    marginTop: space.xl,
-    marginBottom: space.md,
+    marginTop: space.lg,
+    marginBottom: space.lg,
   },
-  tab: {
-    flex: 1,
-    paddingVertical: 10,
-    borderRadius: radius.lg,
-    backgroundColor: colors.bgElevated,
-    borderWidth: 1,
-    borderColor: colors.border,
-    alignItems: "center",
-  },
-  tabActive: {
-    backgroundColor: colors.checkbox,
-    borderColor: colors.checkbox,
-  },
-  tabText: { fontFamily: fonts.semibold, color: colors.textMuted, fontSize: 13 },
-  tabTextActive: { color: colors.white },
   form: { marginBottom: 16 },
   input: {
-    backgroundColor: colors.bgElevated,
+    backgroundColor: colors.bgCard,
     borderWidth: 1,
     borderColor: colors.border,
-    borderRadius: radius.lg,
+    borderRadius: radius.md,
     paddingHorizontal: 14,
-    paddingVertical: 13,
+    paddingVertical: 12,
     marginBottom: 10,
     fontFamily: fonts.regular,
-    fontSize: 15,
+    fontSize: 16,
     color: colors.text,
   },
-  primaryBtn: {
-    backgroundColor: colors.checkbox,
-    borderRadius: radius.lg,
-    paddingVertical: 15,
-    alignItems: "center",
-    marginTop: 4,
-  },
-  primaryText: { color: colors.white, fontFamily: fonts.bold, fontSize: 16 },
   ghostBtn: {
     marginTop: 12,
     paddingVertical: 12,

@@ -1,10 +1,9 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
-import { LinearGradient } from "expo-linear-gradient";
 import { SoftPressable } from "./ui/SoftPressable";
 import { ProgressBar } from "./ui/ProgressBar";
 import { FigureImage } from "./FigureImage";
-import { colors, fonts, getBrandTheme, radius, space, type } from "../theme";
+import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 
 type Props = {
   slug: string;
@@ -30,85 +29,84 @@ export function BrandHeroCard({
   const theme = getBrandTheme(slug);
   const pct = total ? Math.round((owned / total) * 100) : 0;
   const label = theme.label || name;
+  // Series banners are wide transparent artwork; figure photos fill the tile.
+  const banner = !!coverUrl && /\/media\/series\//.test(coverUrl);
 
   return (
     <SoftPressable
-      style={[styles.wrap, comingSoon && styles.wrapSoon]}
+      style={[surface.card, styles.wrap, comingSoon && styles.wrapSoon]}
       onPress={comingSoon ? undefined : onPress}
       disabled={comingSoon}
       scaleTo={0.985}
     >
-      <LinearGradient
-        colors={[theme.card, theme.cardEnd]}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 1 }}
-        style={styles.card}
-      >
-        <View style={styles.left}>
-          <Text style={styles.brand}>{label}</Text>
-          {comingSoon ? (
-            <Text style={styles.soon}>{comingSoonLabel}</Text>
-          ) : (
-            <>
-              <ProgressBar
-                progress={pct}
-                height={8}
-                fillColor={theme.bar}
-                trackColor="rgba(255,255,255,0.55)"
-                style={{ marginTop: 18, marginBottom: 8 }}
-              />
+      <View style={[styles.photo, { backgroundColor: theme.card }]}>
+        <FigureImage
+          uri={coverUrl}
+          brandSlug={slug}
+          style={banner ? styles.photoBanner : styles.photoFill}
+          contentFit={banner ? "contain" : "cover"}
+        />
+      </View>
+      <View style={styles.copy}>
+        <Text style={styles.brand} numberOfLines={1}>
+          {label}
+        </Text>
+        {comingSoon ? (
+          <Text style={styles.soon}>{comingSoonLabel}</Text>
+        ) : (
+          <>
+            <View style={styles.countRow}>
               <Text style={styles.count}>
-                {owned} / {total}
+                <Text style={styles.owned}>{owned}</Text>
+                {` / ${total}`}
               </Text>
-            </>
-          )}
-        </View>
-        <FigureImage uri={coverUrl} brandSlug={slug} style={styles.hero} contentFit="contain" />
-      </LinearGradient>
+              <Text style={styles.pct}>{pct} %</Text>
+            </View>
+            <ProgressBar
+              progress={pct}
+              height={8}
+              peek
+              fillColor={theme.bar}
+              trackColor={theme.cardEnd}
+            />
+          </>
+        )}
+      </View>
     </SoftPressable>
   );
 }
 
 const styles = StyleSheet.create({
   wrap: {
-    borderRadius: radius.xxl,
-    overflow: "hidden",
-    marginBottom: space.lg,
-    shadowColor: "#3A2A1F",
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 },
-    elevation: 3,
-  },
-  wrapSoon: { opacity: 0.72 },
-  card: {
-    minHeight: 132,
-    paddingHorizontal: space.xl,
-    paddingVertical: space.lg,
     flexDirection: "row",
     alignItems: "center",
+    gap: 14,
+    padding: 10,
+    paddingRight: 16,
+    marginTop: space.md,
   },
-  left: { flex: 1, paddingRight: 8, zIndex: 1 },
-  brand: {
-    fontFamily: fonts.extrabold,
-    fontSize: 26,
-    lineHeight: 30,
-    color: colors.text,
-    letterSpacing: -0.3,
+  wrapSoon: { opacity: 0.6 },
+  photo: {
+    width: 84,
+    height: 84,
+    borderRadius: radius.lg,
+    overflow: "hidden",
+    alignItems: "center",
+    justifyContent: "center",
   },
-  soon: {
-    ...type.caption,
-    color: colors.textMuted,
-    marginTop: 10,
+  photoFill: { width: "100%", height: "100%" },
+  photoBanner: { width: "88%", height: "88%" },
+  copy: { flex: 1, minWidth: 0 },
+  brand: { ...type.display, fontSize: 21, lineHeight: 26, color: colors.text },
+  soon: { ...type.caption, color: colors.textMuted, marginTop: 4 },
+  countRow: {
+    flexDirection: "row",
+    alignItems: "baseline",
+    justifyContent: "space-between",
+    marginTop: 2,
+    marginBottom: 3,
   },
-  count: {
-    ...type.bodyStrong,
-    color: colors.textMuted,
-  },
-  hero: {
-    width: 118,
-    height: 128,
-    marginRight: -10,
-    marginBottom: -10,
-  },
+  count: { ...type.caption, color: colors.textMuted },
+  owned: { fontFamily: fonts.bold, fontSize: 14, color: colors.text },
+  pct: { ...type.caption, fontFamily: fonts.semibold, color: colors.textMuted },
 });

@@ -7,25 +7,35 @@ import {
   View,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import Constants from "expo-constants";
 import { BrandSelectCard } from "../components/BrandSelectCard";
-import { SoftPressable } from "../components/ui/SoftPressable";
+import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import {
-  COMING_SOON_SLUGS,
   LIVE_BRAND_SLUGS,
+  orderCatalogBrands,
   setFavoriteBrands,
   setOnboardingDone,
 } from "../services/brandPrefs";
-import { colors, fonts, space, type } from "../theme";
+import { ackWhatsNew } from "../services/catalogNews";
+import { colors, space, type } from "../theme";
 import type { Brand } from "../types/models";
 
 type Props = {
   onDone: () => void;
 };
 
-const PICKABLE = new Set<string>(LIVE_BRAND_SLUGS);
+function offlineBrands(): Brand[] {
+  return LIVE_BRAND_SLUGS.map((slug) => ({
+    id: slug,
+    slug,
+    name: slug,
+    name_ja: null,
+    logo_url: null,
+    status: "live",
+  }));
+}
 
 export function OnboardingScreen({ onDone }: Props) {
   const insets = useSafeAreaInsets();
@@ -38,34 +48,13 @@ export function OnboardingScreen({ onDone }: Props) {
     (async () => {
       try {
         const res = await api.brands();
-        const map = new Map(res.brands.map((b) => [b.slug, b]));
-        const ordered: Brand[] = [];
-        for (const slug of [...LIVE_BRAND_SLUGS, ...COMING_SOON_SLUGS]) {
-          const b = map.get(slug);
-          if (b) ordered.push(b);
-          else {
-            ordered.push({
-              id: slug,
-              slug,
-              name: slug,
-              name_ja: null,
-              logo_url: null,
-              status: PICKABLE.has(slug) ? "live" : "coming_soon",
-            });
-          }
+        const ordered = orderCatalogBrands(res.brands);
+        setBrands(ordered.length ? ordered : offlineBrands());
+        if (ordered.length && !ordered.some((b) => b.slug === "smiski")) {
+          setSelected([ordered[0].slug]);
         }
-        setBrands(ordered);
       } catch {
-        setBrands(
-          [...LIVE_BRAND_SLUGS, ...COMING_SOON_SLUGS].map((slug) => ({
-            id: slug,
-            slug,
-            name: slug,
-            name_ja: null,
-            logo_url: null,
-            status: PICKABLE.has(slug) ? "live" : "coming_soon",
-          })),
-        );
+        setBrands(offlineBrands());
       } finally {
         setLoading(false);
       }
@@ -73,7 +62,6 @@ export function OnboardingScreen({ onDone }: Props) {
   }, []);
 
   const toggle = useCallback((slug: string) => {
-    if (!PICKABLE.has(slug)) return;
     setSelected((prev) =>
       prev.includes(slug) ? prev.filter((s) => s !== slug) : [...prev, slug],
     );
@@ -83,27 +71,33 @@ export function OnboardingScreen({ onDone }: Props) {
     if (!selected.length) return;
     await setFavoriteBrands(selected);
     await setOnboardingDone(true);
+    await ackWhatsNew(
+      Constants.expoConfig?.version || "1.1.11",
+      brands.map((b) => b.slug),
+    );
     onDone();
   };
 
   return (
     <View style={[styles.root, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 12 }]}>
-      <Text style={styles.kicker}>{t("appNameUpper")}</Text>
       <Text style={styles.headline}>{t("onboardingHeadline1")}</Text>
       <Text style={styles.prompt}>{t("onboardingPrompt")}</Text>
 
       {loading ? (
         <ActivityIndicator color={colors.progressActive} style={{ marginTop: 40 }} />
       ) : (
-        <ScrollView contentContainerStyle={styles.grid} showsVerticalScrollIndicator={false}>
+        <ScrollView
+          style={styles.list}
+          contentContainerStyle={styles.grid}
+          showsVerticalScrollIndicator={false}
+        >
           {brands.map((b) => (
             <BrandSelectCard
               key={b.slug}
               slug={b.slug}
+              name={b.name}
               coverUrl={b.hero_image_url}
               selected={selected.includes(b.slug)}
-              disabled={!PICKABLE.has(b.slug)}
-              comingSoonLabel={t("comingSoon")}
               onPress={() => toggle(b.slug)}
             />
           ))}
@@ -114,14 +108,12 @@ export function OnboardingScreen({ onDone }: Props) {
         <Text style={styles.count}>
           {t("collectionsSelected", { count: selected.length })}
         </Text>
-        <SoftPressable
-          style={[styles.continue, !selected.length && styles.continueOff]}
+        <PrimaryButton
+          label={t("startCollecting")}
+          icon="arrow-forward"
           disabled={!selected.length}
           onPress={finish}
-        >
-          <Text style={styles.continueText}>{t("startCollecting")}</Text>
-          <Ionicons name="arrow-forward" size={18} color={colors.white} />
-        </SoftPressable>
+        />
         <Text style={styles.hint}>{t("pickAtLeastOne")}</Text>
       </View>
     </View>
@@ -134,18 +126,9 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bg,
     paddingHorizontal: space.xl,
   },
-  kicker: {
-    ...type.micro,
-    letterSpacing: 1.4,
-    color: colors.textMuted,
-    marginBottom: space.md,
-  },
   headline: {
-    fontFamily: fonts.extrabold,
-    fontSize: 30,
-    lineHeight: 36,
+    ...type.title,
     color: colors.text,
-    letterSpacing: -0.5,
     marginBottom: space.lg,
   },
   prompt: {
@@ -153,33 +136,23 @@ const styles = StyleSheet.create({
     color: colors.text,
     marginBottom: space.md,
   },
+  list: { flex: 1 },
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
     justifyContent: "space-between",
     paddingBottom: 24,
   },
-  footer: { paddingTop: space.md },
+  footer: {
+    paddingTop: space.md,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: colors.border,
+  },
   count: {
     ...type.caption,
     color: colors.textMuted,
     textAlign: "center",
     marginBottom: space.sm,
-  },
-  continue: {
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: colors.accent,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-  },
-  continueOff: { backgroundColor: colors.continueDisabled },
-  continueText: {
-    fontFamily: fonts.bold,
-    fontSize: 16,
-    color: colors.white,
   },
   hint: {
     ...type.micro,

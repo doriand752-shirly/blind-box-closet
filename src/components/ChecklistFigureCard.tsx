@@ -1,6 +1,7 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
 import * as Haptics from "expo-haptics";
+import { AppIcon } from "./icons/AppIcon";
 import { SoftPressable } from "./ui/SoftPressable";
 import { FigureImage } from "./FigureImage";
 import { colors, fonts, radius, space, type } from "../theme";
@@ -15,6 +16,9 @@ type Props = {
   selected?: boolean;
   onPress?: () => void;
   onToggleOwned?: () => void;
+  hideCheck?: boolean;
+  /** Take the whole width of the parent cell instead of a third of the row. */
+  fill?: boolean;
 };
 
 export function ChecklistFigureCard({
@@ -26,11 +30,13 @@ export function ChecklistFigureCard({
   selected,
   onPress,
   onToggleOwned,
+  hideCheck,
+  fill,
 }: Props) {
   const owned = ownedQty > 0;
 
   return (
-    <SoftPressable onPress={onPress} style={styles.wrap} scaleTo={0.96}>
+    <SoftPressable onPress={onPress} style={fill ? styles.wrapFill : styles.wrap} scaleTo={0.96}>
       <View style={[styles.tile, selected && styles.tileSelected, owned && styles.tileOwned]}>
         {ownedQty > 1 ? (
           <View style={styles.qtyPill}>
@@ -48,17 +54,21 @@ export function ChecklistFigureCard({
           ) : null}
         </View>
 
-        <SoftPressable
-          style={[styles.check, owned && styles.checkOn]}
-          scaleTo={0.9}
-          onPress={() => {
-            Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => undefined);
-            onToggleOwned?.();
-          }}
-          hitSlop={10}
-        >
-          {owned ? <Text style={styles.checkMark}>✓</Text> : null}
-        </SoftPressable>
+        {hideCheck ? null : (
+          <SoftPressable
+            style={[styles.check, owned && styles.checkOn]}
+            scaleTo={0.9}
+            onPress={() => {
+              Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => undefined);
+              onToggleOwned?.();
+            }}
+            hitSlop={10}
+          >
+            {owned ? (
+              <AppIcon name="check" size={13} color={colors.white} strokeWidth={2.8} />
+            ) : null}
+          </SoftPressable>
+        )}
 
         <FigureImage
           uri={figure.image_url}
@@ -75,36 +85,36 @@ export function ChecklistFigureCard({
 
 const styles = StyleSheet.create({
   wrap: { width: "31.5%", marginBottom: space.lg },
+  wrapFill: { width: "100%", marginBottom: space.sm },
   tile: {
     aspectRatio: 1,
     borderRadius: radius.lg,
-    backgroundColor: colors.figureTile,
+    backgroundColor: colors.bgCard,
     overflow: "hidden",
-    borderWidth: 2,
+    borderWidth: 1.5,
     borderColor: "transparent",
   },
   tileOwned: {
-    borderColor: "rgba(95,107,69,0.22)",
+    borderColor: colors.owned,
     backgroundColor: colors.mintWash,
   },
-  tileSelected: { borderColor: colors.checkbox },
+  tileSelected: { borderColor: colors.text, borderWidth: 1.5 },
   image: { width: "100%", height: "100%" },
   check: {
     position: "absolute",
     top: 8,
     right: 8,
     zIndex: 2,
-    width: 24,
-    height: 24,
-    borderRadius: 8,
-    borderWidth: 2,
-    borderColor: colors.checkbox,
+    width: 22,
+    height: 22,
+    borderRadius: 11,
+    borderWidth: 1.5,
+    borderColor: colors.borderStrong,
     backgroundColor: "rgba(255,255,255,0.92)",
     alignItems: "center",
     justifyContent: "center",
   },
-  checkOn: { backgroundColor: colors.checkbox, borderColor: colors.checkbox },
-  checkMark: { color: colors.white, fontSize: 13, fontFamily: fonts.extrabold, marginTop: -1 },
+  checkOn: { backgroundColor: colors.owned, borderColor: colors.owned },
   qtyPill: {
     position: "absolute",
     top: 8,

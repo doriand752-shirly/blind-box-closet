@@ -1,20 +1,29 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
-import { colors, space, type } from "../../theme";
+import Svg, { Circle, Path } from "react-native-svg";
+import { brand, colors, space, type } from "../../theme";
 
 type Props = {
-  icon?: keyof typeof Ionicons.glyphMap;
   title: string;
   subtitle?: string;
 };
 
-export function EmptyState({ icon = "leaf-outline", title, subtitle }: Props) {
+/** The logo's figure peeking over an empty shelf. */
+function PeekingFigure() {
+  return (
+    <Svg width={72} height={40} viewBox="0 0 72 40" accessibilityElementsHidden>
+      <Path d="M22 34 V20 A14 14 0 0 1 50 20 V34 Z" fill={brand.sage} />
+      <Circle cx={31} cy={21} r={2.2} fill={colors.text} />
+      <Circle cx={41} cy={21} r={2.2} fill={colors.text} />
+      <Path d="M4 34 H68" stroke={colors.text} strokeWidth={4} strokeLinecap="round" />
+    </Svg>
+  );
+}
+
+export function EmptyState({ title, subtitle }: Props) {
   return (
     <View style={styles.wrap}>
-      <View style={styles.iconBubble}>
-        <Ionicons name={icon} size={26} color={colors.mintDeep} />
-      </View>
+      <PeekingFigure />
       <Text style={styles.title}>{title}</Text>
       {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
     </View>
@@ -27,19 +36,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: space.xxl,
     paddingVertical: space.xxxl,
   },
-  iconBubble: {
-    width: 56,
-    height: 56,
-    borderRadius: 18,
-    backgroundColor: colors.mintWash,
-    alignItems: "center",
-    justifyContent: "center",
-    marginBottom: space.md,
-  },
   title: {
-    ...type.bodyStrong,
+    ...type.display,
+    fontSize: 18,
+    lineHeight: 24,
     color: colors.text,
     textAlign: "center",
+    marginTop: space.lg,
   },
   subtitle: {
     ...type.caption,

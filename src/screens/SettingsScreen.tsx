@@ -1,11 +1,14 @@
-import React from "react";
+import React, { useCallback, useState } from "react";
 import { Alert, Linking, ScrollView, StyleSheet, Text, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { useNavigation } from "@react-navigation/native";
+import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
 import Constants from "expo-constants";
+import { AdFreeOffer } from "../components/AdFreeOffer";
+import { AppIcon } from "../components/icons/AppIcon";
 import { LogoMark } from "../components/LogoMark";
 import { Screen } from "../components/ui/Screen";
+import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { ensureCollectionSynced } from "../services/collectionSync";
@@ -32,20 +35,40 @@ function SettingsRow({
   icon: keyof typeof Ionicons.glyphMap;
 }) {
   return (
-    <SoftPressable style={styles.row} onPress={onPress} scaleTo={0.985}>
-      <View style={[styles.rowIcon, danger && styles.rowIconDanger]}>
-        <Ionicons name={icon} size={18} color={danger ? colors.danger : colors.mintDeep} />
-      </View>
+    <SoftPressable
+      style={styles.row}
+      onPress={onPress}
+      scaleTo={0.985}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+    >
+      <Ionicons name={icon} size={20} color={danger ? colors.danger : colors.textMuted} />
       <Text style={[styles.rowText, danger && { color: colors.danger }]}>{label}</Text>
-      <Ionicons name="chevron-forward" size={16} color={colors.textDim} />
+      <AppIcon name="forward" size={16} color={colors.textDim} />
     </SoftPressable>
   );
 }
 
 export function SettingsScreen() {
   const navigation = useNavigation<any>();
-  const { clearLocalData, user, isGuest, signOut, token } = useAuth();
+  const {
+    clearLocalData,
+    user,
+    isGuest,
+    signOut,
+    token,
+    refreshMe,
+    deleteAccount,
+    updateActivityVisibility,
+  } = useAuth();
   const { t, setLocale } = useLocale();
+  const [privacyBusy, setPrivacyBusy] = useState(false);
+
+  useFocusEffect(
+    useCallback(() => {
+      if (token) void refreshMe().catch(() => undefined);
+    }, [token, refreshMe]),
+  );
 
   const pickLanguage = () => {
     Alert.alert(
@@ -64,7 +87,7 @@ export function SettingsScreen() {
   };
 
   return (
-    <Screen padded>
+    <Screen>
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <Text style={styles.title}>{t("settings")}</Text>
 
@@ -76,7 +99,44 @@ export function SettingsScreen() {
               : user?.username || user?.display_name || user?.email || t("account")}
           </Text>
           <Text style={styles.meta}>{isGuest ? t("guestMeta") : t("accountMeta")}</Text>
+          {!isGuest && token ? (
+            <View style={styles.privacyBlock}>
+              <Text style={styles.label}>{t("activityPrivacy")}</Text>
+              <Text style={styles.meta}>{t("activityPrivacyHint")}</Text>
+              <View style={{ marginTop: space.sm }}>
+                <SegmentedControl
+                  value={user?.activity_visibility === "everyone" ? "everyone" : "friends"}
+                  onChange={(value) => {
+                    if (privacyBusy) return;
+                    setPrivacyBusy(true);
+                    void updateActivityVisibility(value)
+                      .catch((e: unknown) => {
+                        const message = e instanceof Error ? e.message : t("connectionError");
+                        Alert.alert(t("error"), message);
+                      })
+                      .finally(() => setPrivacyBusy(false));
+                  }}
+                  options={[
+                    { key: "everyone", label: t("activityEveryone") },
+                    { key: "friends", label: t("activityFriendsOnly") },
+                  ]}
+                />
+              </View>
+            </View>
+          ) : null}
         </View>
+
+        {user?.is_admin && !isGuest ? (
+          <View style={[styles.group, { marginBottom: space.lg }]}>
+            <SettingsRow
+              label={t("adminUi")}
+              icon="construct-outline"
+              onPress={() => navigation.navigate("Admin")}
+            />
+          </View>
+        ) : null}
+
+        <AdFreeOffer />
 
         <View style={styles.group}>
           <SettingsRow
@@ -125,6 +185,18 @@ export function SettingsScreen() {
             icon="help-buoy-outline"
             onPress={() => Linking.openURL(SUPPORT_URL)}
           />
+
+          <SettingsRow
+            label={t("reportBug")}
+            icon="bug-outline"
+            onPress={() => {
+              if (isGuest || !token) {
+                Alert.alert(t("reportBug"), t("reportBugLogin"));
+                return;
+              }
+              navigation.navigate("BugReport");
+            }}
+          />
         </View>
 
         <View style={[styles.group, { marginTop: space.lg }]}>
@@ -142,6 +214,28 @@ export function SettingsScreen() {
               onPress={() => void signOut()}
             />
           )}
+          {!isGuest && token ? (
+            <SettingsRow
+              danger
+              icon="person-remove-outline"
+              label={t("deleteAccount")}
+              onPress={() =>
+                Alert.alert(t("deleteAccount"), t("deleteAccountConfirm"), [
+                  { text: t("cancel"), style: "cancel" },
+                  {
+                    text: t("deleteAccount"),
+                    style: "destructive",
+                    onPress: () => {
+                      void deleteAccount().catch((e: unknown) => {
+                        const message = e instanceof Error ? e.message : t("deleteAccountFail");
+                        Alert.alert(t("error"), message);
+                      });
+                    },
+                  },
+                ])
+              }
+            />
+          ) : null}
           <SettingsRow
             danger
             icon="trash-outline"
@@ -176,24 +270,25 @@ export function SettingsScreen() {
 }
 
 const styles = StyleSheet.create({
-  content: { paddingBottom: 48, paddingTop: space.sm },
-  title: { ...type.hero, fontSize: 34, color: colors.text, marginBottom: space.xl },
+  content: {
+    paddingHorizontal: space.xl,
+    paddingBottom: space.xxl,
+    paddingTop: space.md,
+  },
+  title: { ...type.title, color: colors.text, marginBottom: space.lg },
   card: {
     backgroundColor: colors.bgCard,
     borderRadius: radius.xl,
     padding: space.lg,
-    borderWidth: 1,
-    borderColor: colors.border,
     marginBottom: space.xl,
   },
-  label: { ...type.micro, color: colors.textMuted, textTransform: "uppercase", letterSpacing: 0.8 },
+  label: { ...type.caption, color: colors.textMuted },
   value: { ...type.subtitle, color: colors.text, marginTop: 6 },
   meta: { ...type.caption, color: colors.textDim, marginTop: 4 },
+  privacyBlock: { marginTop: space.lg },
   group: {
     backgroundColor: colors.bgCard,
     borderRadius: radius.xl,
-    borderWidth: 1,
-    borderColor: colors.border,
     overflow: "hidden",
   },
   row: {
@@ -201,20 +296,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 12,
     paddingVertical: 14,
-    paddingHorizontal: 14,
+    paddingHorizontal: space.lg,
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: colors.border,
   },
-  rowIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 12,
-    backgroundColor: colors.mintWash,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  rowIconDanger: { backgroundColor: "rgba(217,96,96,0.12)" },
-  rowText: { flex: 1, ...type.bodyStrong, color: colors.text },
+  rowText: { flex: 1, ...type.body, color: colors.text },
   about: {
     flexDirection: "row",
     alignItems: "center",

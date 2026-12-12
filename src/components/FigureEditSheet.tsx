@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Modal, Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as Haptics from "expo-haptics";
+import { PrimaryButton } from "./ui/PrimaryButton";
 import { SoftPressable } from "./ui/SoftPressable";
 import { FigureImage } from "./FigureImage";
 import { useLocale } from "../i18n/LocaleContext";
@@ -127,8 +128,8 @@ function FigureEditSheetInner({
         </SoftPressable>
       </View>
 
-      <SoftPressable
-        style={styles.done}
+      <PrimaryButton
+        label={t("save")}
         onPress={() => {
           Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(
             () => undefined,
@@ -136,9 +137,7 @@ function FigureEditSheetInner({
           onSave({ owned_qty: owned, wishlist, trade_qty: trade });
           onClose();
         }}
-      >
-        <Text style={styles.doneText}>{t("save")}</Text>
-      </SoftPressable>
+      />
     </View>
   );
 }
@@ -252,16 +251,9 @@ const styles = StyleSheet.create({
   stepText: { color: colors.text, fontSize: 24, fontFamily: fonts.bold },
   stepValue: {
     color: colors.text,
-    fontSize: 30,
-    fontFamily: fonts.extrabold,
-    minWidth: 40,
+    fontSize: 24,
+    fontFamily: fonts.bold,
+    minWidth: 36,
     textAlign: "center",
   },
-  done: {
-    backgroundColor: colors.checkbox,
-    borderRadius: radius.lg,
-    paddingVertical: 16,
-    alignItems: "center",
-  },
-  doneText: { color: colors.white, fontFamily: fonts.extrabold, fontSize: 16 },
 });

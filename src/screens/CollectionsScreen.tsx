@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import {
   ActivityIndicator,
   RefreshControl,
@@ -8,10 +8,14 @@ import {
   View,
 } from "react-native";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
+import Constants from "expo-constants";
+import { AppIcon } from "../components/icons/AppIcon";
 import { BrandHeroCard } from "../components/BrandHeroCard";
+import { FigureImage } from "../components/FigureImage";
+import { WhatsNewModal } from "../components/WhatsNewModal";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
+import { SearchField } from "../components/ui/SearchField";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useCollectionApi } from "../hooks/useCollectionApi";
 import { useLocale } from "../i18n/LocaleContext";
@@ -20,7 +24,15 @@ import {
   getFavoriteBrands,
   sortBrandsByFavorites,
 } from "../services/brandPrefs";
-import { getBrandTheme, colors, space, type } from "../theme";
+import {
+  ackSeries,
+  ackWhatsNew,
+  findNewSeries,
+  loadWhatsNew,
+  type NamedBrand,
+  type SeenSeries,
+} from "../services/catalogNews";
+import { getBrandTheme, colors, fonts, radius, space, surface, type } from "../theme";
 import type { Brand } from "../types/models";
 
 type BrandProgress = {
@@ -30,14 +42,34 @@ type BrandProgress = {
   cover: string | null;
 };
 
+type SearchHit = {
+  key: string;
+  brandSlug: string;
+  brandName: string;
+  seriesId: string;
+  title: string;
+  subtitle: string;
+  image: string | null;
+  query?: string;
+};
+
+const APP_VERSION = Constants.expoConfig?.version || "1.1.11";
+
 export function CollectionsScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
   const { loadCollection, getLocalMap } = useCollectionApi();
   const [rows, setRows] = useState<BrandProgress[]>([]);
+  const [brandSlugs, setBrandSlugs] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
+  const [query, setQuery] = useState("");
+  const [hits, setHits] = useState<SearchHit[]>([]);
+  const [searching, setSearching] = useState(false);
+  const [newSeries, setNewSeries] = useState<SeenSeries[]>([]);
+  const [whatsNew, setWhatsNew] = useState<NamedBrand[] | null>(null);
+  const [liveBrands, setLiveBrands] = useState<NamedBrand[]>([]);
 
   const load = useCallback(
     async (soft = false) => {
@@ -51,7 +83,6 @@ export function CollectionsScreen() {
           getFavoriteBrands(),
           getLocalMap(),
         ]);
-        // Same merge as BrandCollectionScreen so home progress matches the checklist.
         const ownedByFigure: Record<string, number> = {};
         for (const [id, entry] of Object.entries(local)) {
           if ((entry.owned_qty || 0) > 0) ownedByFigure[id] = entry.owned_qty;
@@ -68,19 +99,28 @@ export function CollectionsScreen() {
             .map(([id]) => id),
         );
 
-        const live = brandsRes.brands.filter(
-          (b) => (b.status || "live") === "live",
-        );
+        const live = brandsRes.brands.filter((b) => (b.status || "live") === "live");
         const favSet = new Set(favorites);
         const selectedLive = live.filter((b) => favSet.has(b.slug));
         const orderedLive = sortBrandsByFavorites(
           selectedLive.length ? selectedLive : live,
           favorites,
         );
+        setBrandSlugs(orderedLive.map((b) => b.slug));
+        setLiveBrands(live.map((b) => ({ slug: b.slug, name: b.name })));
 
         const progress: BrandProgress[] = [];
+        const seenSeries: SeenSeries[] = [];
         for (const brand of orderedLive) {
           const checklist = await api.brandChecklist(brand.slug, "all");
+          for (const series of checklist.series) {
+            seenSeries.push({
+              id: series.id,
+              name: series.name_en,
+              brandSlug: brand.slug,
+              brandName: brand.name,
+            });
+          }
           const total =
             brand.figure_count ||
             checklist.figures.length ||
@@ -103,14 +143,25 @@ export function CollectionsScreen() {
             )?.cover_image_url ||
             null;
           const cover =
-            (brand.hero_image_url &&
-            !brand.hero_image_url.includes("smiski-unknown")
+            (brand.hero_image_url && !brand.hero_image_url.includes("smiski-unknown")
               ? brand.hero_image_url
               : null) || seriesCover;
           progress.push({ brand, owned, total, cover });
         }
 
         setRows(progress);
+        setNewSeries(
+          await findNewSeries(
+            seenSeries,
+            orderedLive.map((b) => b.slug),
+          ),
+        );
+        const news = await loadWhatsNew({
+          version: APP_VERSION,
+          brands: live.map((b) => ({ slug: b.slug, name: b.name })),
+          onboardingDone: true,
+        });
+        setWhatsNew(news.show ? news.brands : null);
       } catch (e: any) {
         setError(e?.message || t("loadErrorSubtitle"));
       } finally {
@@ -127,12 +178,87 @@ export function CollectionsScreen() {
     }, [load]),
   );
 
+  useEffect(() => {
+    const q = query.trim();
+    let cancel = false;
+    const timer = setTimeout(() => {
+      if (cancel) return;
+      if (q.length < 2 || !brandSlugs.length) {
+        setHits([]);
+        setSearching(false);
+        return;
+      }
+      setSearching(true);
+      api
+        .searchCatalog(q, brandSlugs)
+        .then((res) => {
+          if (cancel) return;
+          const seriesHits: SearchHit[] = res.series.map((s) => ({
+            key: `series-${s.id}`,
+            brandSlug: s.brand_slug,
+            brandName: s.brand_name,
+            seriesId: s.id,
+            title: s.name_en,
+            subtitle: s.brand_name,
+            image: s.cover_image_url || s.image_url,
+          }));
+          const figureHits: SearchHit[] = res.figures.map((f) => ({
+            key: `figure-${f.id}`,
+            brandSlug: f.brand_slug,
+            brandName: f.brand_name,
+            seriesId: f.series_id,
+            title: f.name_en,
+            subtitle: `${f.series_name} · ${f.brand_name}`,
+            image: f.image_url,
+            query: f.name_en,
+          }));
+          setHits([...seriesHits, ...figureHits]);
+        })
+        .catch(() => {
+          if (!cancel) setHits([]);
+        })
+        .finally(() => {
+          if (!cancel) setSearching(false);
+        });
+    }, q.length < 2 ? 0 : 280);
+    return () => {
+      cancel = true;
+      clearTimeout(timer);
+    };
+  }, [query, brandSlugs]);
+
+  const openSeries = (hit: SearchHit) => {
+    navigation.navigate("BrandCollection", {
+      brandSlug: hit.brandSlug,
+      focusSeriesId: hit.seriesId,
+      initialQuery: hit.query || "",
+    });
+  };
+
+  const dismissSeries = async () => {
+    await ackSeries(newSeries.map((s) => s.id));
+    setNewSeries([]);
+  };
+
+  const dismissWhatsNew = async () => {
+    await ackWhatsNew(
+      APP_VERSION,
+      liveBrands.map((b) => b.slug),
+    );
+    setWhatsNew(null);
+  };
+
+  const searchingNow = query.trim().length >= 2;
+  const previewSeries = newSeries.slice(0, 4);
+  const extraSeries = Math.max(0, newSeries.length - previewSeries.length);
+
   return (
     <Screen>
       <ScrollView
         style={styles.root}
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
         refreshControl={
           <RefreshControl
             refreshing={refreshing}
@@ -141,29 +267,90 @@ export function CollectionsScreen() {
           />
         }
       >
-        <View style={styles.headerRow}>
+        <View style={styles.titleRow}>
           <Text style={styles.title}>{t("collections")}</Text>
           <SoftPressable
-            onPress={() => navigation.getParent()?.navigate("SettingsTab")}
-            hitSlop={10}
-            style={styles.iconBtn}
-            scaleTo={0.92}
+            style={styles.addBtn}
+            onPress={() => navigation.navigate("ManageCollections")}
+            accessibilityRole="button"
+            accessibilityLabel={t("addCollection")}
+            hitSlop={8}
           >
-            <Ionicons name="settings-outline" size={20} color={colors.text} />
+            <AppIcon name="plus" size={20} color={colors.white} strokeWidth={2.2} />
           </SoftPressable>
         </View>
-        <Text style={styles.subtitle}>{t("collectionsSubtitle")}</Text>
+        <SearchField
+          value={query}
+          onChangeText={setQuery}
+          placeholder={t("searchCloset")}
+        />
+
+        {newSeries.length && !searchingNow ? (
+          <View style={styles.banner}>
+            <View style={styles.bannerHead}>
+              <Text style={styles.bannerTitle}>{t("newSeriesTitle")}</Text>
+              <SoftPressable onPress={() => void dismissSeries()} hitSlop={8}>
+                <AppIcon name="close" size={18} color={colors.textMuted} />
+              </SoftPressable>
+            </View>
+            {previewSeries.map((series) => (
+              <SoftPressable
+                key={series.id}
+                style={styles.bannerRow}
+                onPress={() =>
+                  navigation.navigate("BrandCollection", {
+                    brandSlug: series.brandSlug,
+                    focusSeriesId: series.id,
+                    initialQuery: "",
+                  })
+                }
+              >
+                <Text style={styles.bannerName} numberOfLines={1}>
+                  {series.name}
+                </Text>
+                <Text style={styles.bannerBrand} numberOfLines={1}>
+                  {series.brandName}
+                </Text>
+              </SoftPressable>
+            ))}
+            {extraSeries ? (
+              <Text style={styles.bannerMore}>{t("newSeriesMore", { count: extraSeries })}</Text>
+            ) : null}
+          </View>
+        ) : null}
 
         {loading && !rows.length ? (
           <ActivityIndicator color={colors.progressActive} style={{ marginTop: 48 }} />
         ) : error && !rows.length ? (
           <EmptyState
-            icon="cloud-offline-outline"
             title={t("loadError")}
             subtitle={error}
           />
+        ) : searchingNow ? (
+          <View style={styles.results}>
+            {searching && !hits.length ? (
+              <ActivityIndicator color={colors.progressActive} style={{ marginTop: 24 }} />
+            ) : !hits.length ? (
+              <EmptyState title={t("searchClosetEmpty")} />
+            ) : (
+              hits.map((hit) => (
+                <SoftPressable key={hit.key} style={styles.hit} onPress={() => openSeries(hit)}>
+                  <FigureImage uri={hit.image} brandSlug={hit.brandSlug} style={styles.hitImage} />
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.hitTitle} numberOfLines={1}>
+                      {hit.title}
+                    </Text>
+                    <Text style={styles.hitSub} numberOfLines={1}>
+                      {hit.subtitle}
+                    </Text>
+                  </View>
+                </SoftPressable>
+              ))
+            )}
+          </View>
         ) : (
-          rows.map(({ brand, owned, total, cover }) => {
+          rows.map((row) => {
+            const { brand, owned, total, cover } = row;
             const soon = brand.status === "coming_soon";
             return (
               <BrandHeroCard
@@ -176,40 +363,67 @@ export function CollectionsScreen() {
                 comingSoon={soon}
                 comingSoonLabel={t("comingSoon")}
                 onPress={() =>
-                  navigation.navigate("BrandCollection", { brandSlug: brand.slug })
+                  navigation.navigate("BrandCollection", {
+                    brandSlug: brand.slug,
+                    focusSeriesId: undefined,
+                    initialQuery: "",
+                  })
                 }
               />
             );
           })
         )}
       </ScrollView>
+      <WhatsNewModal
+        visible={whatsNew !== null}
+        brands={whatsNew || []}
+        onClose={() => void dismissWhatsNew()}
+      />
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
   root: { flex: 1 },
-  content: { paddingHorizontal: space.xl, paddingBottom: 110, paddingTop: space.sm },
-  headerRow: {
+  content: { paddingHorizontal: space.xl, paddingBottom: space.xxl, paddingTop: space.md },
+  titleRow: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    marginBottom: 6,
+    gap: space.md,
+    marginBottom: space.md,
   },
-  title: { ...type.hero, color: colors.text, fontSize: 34 },
-  iconBtn: {
-    width: 40,
-    height: 40,
-    borderRadius: 14,
-    backgroundColor: colors.bgCard,
-    borderWidth: 1,
-    borderColor: colors.border,
+  title: { ...type.title, color: colors.text, flex: 1 },
+  addBtn: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: colors.text,
     alignItems: "center",
     justifyContent: "center",
   },
-  subtitle: {
-    ...type.body,
-    color: colors.textMuted,
-    marginBottom: space.xxl,
+  banner: {
+    ...surface.card,
+    marginTop: space.md,
+    marginBottom: space.sm,
+    padding: space.md,
+    gap: 6,
   },
+  bannerHead: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
+  bannerTitle: { ...type.display, fontSize: 17, lineHeight: 22, color: colors.text },
+  bannerRow: { paddingVertical: 6 },
+  bannerName: { fontFamily: fonts.semibold, fontSize: 15, color: colors.text },
+  bannerBrand: { ...type.caption, color: colors.textMuted },
+  bannerMore: { ...type.caption, color: colors.textDim, marginTop: 2 },
+  results: { marginTop: space.md, gap: 10 },
+  hit: {
+    ...surface.card,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    padding: space.sm,
+  },
+  hitImage: { width: 52, height: 52, borderRadius: radius.md, backgroundColor: colors.figureTile },
+  hitTitle: { fontFamily: fonts.bold, fontSize: 15, color: colors.text },
+  hitSub: { ...type.caption, color: colors.textMuted, marginTop: 2 },
 });

@@ -3,10 +3,11 @@ import { StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { LogoMark } from "../components/LogoMark";
+import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
 import { useLocale } from "../i18n/LocaleContext";
-import { brand, colors, fonts, radius, space, type } from "../theme";
+import { colors, fonts, radius, space, type } from "../theme";
 
 export function LanguageScreen() {
   const insets = useSafeAreaInsets();
@@ -15,8 +16,7 @@ export function LanguageScreen() {
 
   return (
     <View style={[styles.root, { paddingTop: insets.top + 24, paddingBottom: insets.bottom + 20 }]}>
-      <LogoMark size={76} style={styles.logo} />
-      <Text style={styles.kicker}>{t("appNameUpper")}</Text>
+      <LogoMark size={72} style={styles.logo} />
       <Text style={styles.title}>{t("languageTitle")}</Text>
       <Text style={styles.subtitle}>{t("languageSubtitle")}</Text>
 
@@ -39,10 +39,11 @@ export function LanguageScreen() {
         })}
       </View>
 
-      <SoftPressable style={styles.cta} onPress={() => setLocale(picked)}>
-        <Text style={styles.ctaText}>{t("languageContinue")}</Text>
-        <Ionicons name="arrow-forward" size={18} color={colors.white} />
-      </SoftPressable>
+      <PrimaryButton
+        label={t("languageContinue")}
+        icon="arrow-forward"
+        onPress={() => setLocale(picked)}
+      />
     </View>
   );
 }
@@ -53,19 +54,10 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bg,
     paddingHorizontal: space.xl,
   },
-  logo: { marginBottom: space.xl },
-  kicker: {
-    ...type.micro,
-    letterSpacing: 1.4,
-    color: colors.textMuted,
-    marginBottom: space.md,
-  },
+  logo: { marginBottom: space.lg },
   title: {
-    fontFamily: fonts.extrabold,
-    fontSize: 32,
-    lineHeight: 38,
+    ...type.title,
     color: colors.text,
-    letterSpacing: -0.5,
   },
   subtitle: {
     ...type.body,
@@ -76,9 +68,9 @@ const styles = StyleSheet.create({
   list: { gap: space.md, flex: 1 },
   row: {
     backgroundColor: colors.bgCard,
-    borderRadius: radius.xl,
-    paddingHorizontal: space.xl,
-    paddingVertical: 18,
+    borderRadius: radius.lg,
+    paddingHorizontal: space.lg,
+    paddingVertical: 16,
     borderWidth: 1,
     borderColor: colors.border,
     flexDirection: "row",
@@ -86,8 +78,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
   },
   rowOn: {
-    borderColor: colors.progressActive,
-    backgroundColor: brand.sageWash,
+    borderColor: colors.text,
   },
   rowLabel: {
     fontFamily: fonts.bold,
@@ -104,21 +95,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   radioOn: {
-    backgroundColor: colors.progressActive,
-    borderColor: colors.progressActive,
-  },
-  cta: {
-    height: 54,
-    borderRadius: 27,
-    backgroundColor: colors.accent,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-  },
-  ctaText: {
-    fontFamily: fonts.bold,
-    fontSize: 16,
-    color: colors.white,
+    backgroundColor: colors.text,
+    borderColor: colors.text,
   },
 });

@@ -9,16 +9,17 @@ import {
 } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
 import { BrandSelectCard } from "../components/BrandSelectCard";
-import { SoftPressable } from "../components/ui/SoftPressable";
+import { BackButton } from "../components/ui/BackButton";
+import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import {
   getFavoriteBrands,
+  orderCatalogBrands,
   setFavoriteBrands,
 } from "../services/brandPrefs";
-import { colors, fonts, space, type } from "../theme";
+import { colors, space, type } from "../theme";
 import type { Brand } from "../types/models";
 
 export function ManageCollectionsScreen() {
@@ -34,9 +35,7 @@ export function ManageCollectionsScreen() {
     (async () => {
       try {
         const [res, favs] = await Promise.all([api.brands(), getFavoriteBrands()]);
-        const live = res.brands
-          .filter((b) => (b.status || "live") === "live")
-          .sort((a, b) => a.name.localeCompare(b.name));
+        const live = orderCatalogBrands(res.brands);
         setBrands(live);
         const liveSlugs = new Set(live.map((b) => b.slug));
         const kept = favs.filter((s) => liveSlugs.has(s));
@@ -70,24 +69,28 @@ export function ManageCollectionsScreen() {
   };
 
   return (
-    <View style={[styles.root, { paddingTop: insets.top + 8, paddingBottom: insets.bottom + 12 }]}>
+    <View style={[styles.root, { paddingTop: insets.top + 8, paddingBottom: space.md }]}>
       <View style={styles.top}>
-        <SoftPressable onPress={() => navigation.goBack()} style={styles.back} hitSlop={10}>
-          <Ionicons name="chevron-back" size={22} color={colors.text} />
-        </SoftPressable>
-        <Text style={styles.title}>{t("manageCollections")}</Text>
-        <View style={{ width: 40 }} />
+        <BackButton onPress={() => navigation.goBack()} label={t("back")} />
+        <Text style={styles.title} numberOfLines={1}>
+          {t("manageCollections")}
+        </Text>
       </View>
       <Text style={styles.subtitle}>{t("manageCollectionsBody")}</Text>
 
       {loading ? (
         <ActivityIndicator color={colors.progressActive} style={{ marginTop: 40 }} />
       ) : (
-        <ScrollView contentContainerStyle={styles.grid} showsVerticalScrollIndicator={false}>
+        <ScrollView
+          style={styles.list}
+          contentContainerStyle={styles.grid}
+          showsVerticalScrollIndicator={false}
+        >
           {brands.map((b) => (
             <BrandSelectCard
               key={b.slug}
               slug={b.slug}
+              name={b.name}
               coverUrl={b.hero_image_url}
               selected={selected.includes(b.slug)}
               onPress={() => toggle(b.slug)}
@@ -98,13 +101,12 @@ export function ManageCollectionsScreen() {
 
       <View style={styles.footer}>
         <Text style={styles.count}>{t("collectionsSelected", { count: selected.length })}</Text>
-        <SoftPressable
-          style={[styles.save, (!selected.length || saving) && styles.saveOff]}
-          disabled={!selected.length || saving}
+        <PrimaryButton
+          label={t("save")}
+          disabled={!selected.length}
+          busy={saving}
           onPress={save}
-        >
-          <Text style={styles.saveText}>{t("save")}</Text>
-        </SoftPressable>
+        />
       </View>
     </View>
   );
@@ -115,41 +117,27 @@ const styles = StyleSheet.create({
   top: {
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
+    gap: space.xs,
     marginBottom: space.sm,
   },
-  back: {
-    width: 40,
-    height: 40,
-    borderRadius: 14,
-    backgroundColor: colors.bgCard,
-    borderWidth: 1,
-    borderColor: colors.border,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  title: { ...type.subtitle, color: colors.text },
+  title: { ...type.title, fontSize: 26, lineHeight: 32, color: colors.text, flex: 1 },
   subtitle: { ...type.caption, color: colors.textMuted, marginBottom: space.lg },
+  list: { flex: 1 },
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
     justifyContent: "space-between",
     paddingBottom: 24,
   },
-  footer: { paddingTop: space.md },
+  footer: {
+    paddingTop: space.md,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: colors.border,
+  },
   count: {
     ...type.caption,
     color: colors.textMuted,
     textAlign: "center",
     marginBottom: space.sm,
   },
-  save: {
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: colors.accent,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  saveOff: { backgroundColor: colors.continueDisabled },
-  saveText: { fontFamily: fonts.bold, fontSize: 16, color: colors.white },
 });

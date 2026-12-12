@@ -1,9 +1,13 @@
 import React, { useEffect, useState } from "react";
-import { ActivityIndicator, StyleSheet, View } from "react-native";
+import { ActivityIndicator, Keyboard, StyleSheet, View } from "react-native";
 import { NavigationContainer, DefaultTheme } from "@react-navigation/native";
-import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import {
+  BottomTabBar,
+  createBottomTabNavigator,
+  type BottomTabBarProps,
+} from "@react-navigation/bottom-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
-import { Ionicons } from "@expo/vector-icons";
+import { AppIcon, type AppIconName } from "../components/icons/AppIcon";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
@@ -18,6 +22,12 @@ import { SettingsScreen } from "../screens/SettingsScreen";
 import { ManageCollectionsScreen } from "../screens/ManageCollectionsScreen";
 import { FriendsScreen } from "../screens/FriendsScreen";
 import { FriendCollectionScreen } from "../screens/FriendCollectionScreen";
+import { NewsScreen } from "../screens/NewsScreen";
+import { AdminScreen } from "../screens/AdminScreen";
+import { BugReportScreen } from "../screens/BugReportScreen";
+import { TabBanner } from "../components/TabBanner";
+import { useShowAds } from "../hooks/useShowAds";
+import { useTabBannerUnlocked } from "../services/tabBannerGate";
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -56,11 +66,19 @@ function CollectionsStack() {
         component={BrandCollectionScreen}
         options={{ headerShown: false }}
       />
+      <Stack.Screen
+        name="ManageCollections"
+        component={ManageCollectionsScreen}
+        options={{ headerShown: false }}
+      />
     </Stack.Navigator>
   );
 }
 
 function SettingsStack() {
+  const { user, isGuest } = useAuth();
+  const showAdmin = Boolean(user?.is_admin) && !isGuest;
+
   return (
     <Stack.Navigator
       screenOptions={{
@@ -79,6 +97,14 @@ function SettingsStack() {
       <Stack.Screen
         name="ManageCollections"
         component={ManageCollectionsScreen}
+        options={{ headerShown: false }}
+      />
+      {showAdmin ? (
+        <Stack.Screen name="Admin" component={AdminScreen} options={{ headerShown: false }} />
+      ) : null}
+      <Stack.Screen
+        name="BugReport"
+        component={BugReportScreen}
         options={{ headerShown: false }}
       />
     </Stack.Navigator>
@@ -110,30 +136,61 @@ function FriendsStack() {
   );
 }
 
+function TabsWithBanner({
+  closed,
+  onClose,
+  ...props
+}: BottomTabBarProps & { closed: boolean; onClose: () => void }) {
+  const showAds = useShowAds();
+  const unlocked = useTabBannerUnlocked();
+  const [keyboard, setKeyboard] = useState(false);
+  const visible = showAds && unlocked && !closed && !keyboard;
+
+  useEffect(() => {
+    const show = Keyboard.addListener("keyboardDidShow", () => setKeyboard(true));
+    const hide = Keyboard.addListener("keyboardDidHide", () => setKeyboard(false));
+    return () => {
+      show.remove();
+      hide.remove();
+    };
+  }, []);
+
+  return (
+    <View>
+      {visible ? <TabBanner onClose={onClose} /> : null}
+      <BottomTabBar {...props} />
+    </View>
+  );
+}
+
 function MainTabs() {
   const insets = useSafeAreaInsets();
   const { t } = useLocale();
+  const tabHeight = 56 + insets.bottom;
+  const [bannerClosed, setBannerClosed] = useState(false);
 
   return (
     <Tab.Navigator
+      tabBar={(props) => (
+        <TabsWithBanner
+          {...props}
+          closed={bannerClosed}
+          onClose={() => setBannerClosed(true)}
+        />
+      )}
       screenOptions={({ route }) => ({
         headerShown: false,
+        sceneStyle: { backgroundColor: colors.bg },
+        tabBarHideOnKeyboard: true,
         tabBarStyle: {
-          position: "absolute",
-          left: 18,
-          right: 18,
-          bottom: Math.max(insets.bottom, 10),
-          backgroundColor: "rgba(251,248,242,0.94)",
-          borderTopWidth: 0,
-          borderRadius: 28,
-          height: 58,
-          paddingBottom: 8,
-          paddingTop: 8,
-          shadowColor: "#3A2A1F",
-          shadowOpacity: 0.1,
-          shadowRadius: 16,
-          shadowOffset: { width: 0, height: 6 },
-          elevation: 8,
+          backgroundColor: colors.bg,
+          borderTopWidth: StyleSheet.hairlineWidth,
+          borderTopColor: colors.borderStrong,
+          height: tabHeight,
+          paddingTop: 6,
+          paddingBottom: insets.bottom,
+          elevation: 0,
+          shadowOpacity: 0,
         },
         tabBarLabelStyle: {
           fontFamily: fonts.semibold,
@@ -141,13 +198,16 @@ function MainTabs() {
         },
         tabBarActiveTintColor: colors.text,
         tabBarInactiveTintColor: colors.textDim,
-        tabBarIcon: ({ color, size, focused }) => {
-          const map: Record<string, keyof typeof Ionicons.glyphMap> = {
-            CollectionsTab: focused ? "home" : "home-outline",
-            FriendsTab: focused ? "people" : "people-outline",
-            SettingsTab: focused ? "settings" : "settings-outline",
+        tabBarIcon: ({ color, focused }) => {
+          const map: Record<string, AppIconName> = {
+            CollectionsTab: "home",
+            NewsTab: "news",
+            FriendsTab: "friends",
+            SettingsTab: "settings",
           };
-          return <Ionicons name={map[route.name] || "ellipse"} size={size} color={color} />;
+          return (
+            <AppIcon name={map[route.name] || "home"} size={25} color={color} filled={focused} />
+          );
         },
       })}
     >
@@ -156,6 +216,7 @@ function MainTabs() {
         component={CollectionsStack}
         options={{ title: t("home") }}
       />
+      <Tab.Screen name="NewsTab" component={NewsScreen} options={{ title: t("newsTab") }} />
       <Tab.Screen
         name="FriendsTab"
         component={FriendsStack}
@@ -173,28 +234,24 @@ function MainTabs() {
 export function RootNavigator() {
   const { user, loading } = useAuth();
   const { locale, ready } = useLocale();
-  const [onboardingChecked, setOnboardingChecked] = useState(false);
-  const [needsOnboarding, setNeedsOnboarding] = useState(false);
+  // The onboarding answer belongs to one account. Until it is known for the
+  // current one, show the boot screen rather than flashing the home screen.
+  const userId = user?.id ?? "";
+  const [onboarding, setOnboarding] = useState<{ userId: string; needed: boolean } | null>(null);
 
   useEffect(() => {
+    if (!userId) return;
     let alive = true;
-    (async () => {
-      await Promise.resolve();
-      if (!alive) return;
-      if (!user) {
-        setOnboardingChecked(true);
-        setNeedsOnboarding(false);
-        return;
-      }
-      const done = await isOnboardingDone();
-      if (!alive) return;
-      setNeedsOnboarding(!done);
-      setOnboardingChecked(true);
-    })();
+    void isOnboardingDone().then((done) => {
+      if (alive) setOnboarding({ userId, needed: !done });
+    });
     return () => {
       alive = false;
     };
-  }, [user]);
+  }, [userId]);
+
+  const onboardingChecked = onboarding?.userId === userId;
+  const needsOnboarding = onboarding?.userId === userId && onboarding.needed;
 
   if (!ready || loading || (user && !onboardingChecked)) {
     return (
@@ -213,7 +270,9 @@ export function RootNavigator() {
           <RootStack.Screen name="Auth" component={AuthScreen} />
         ) : needsOnboarding ? (
           <RootStack.Screen name="Onboarding">
-            {() => <OnboardingScreen onDone={() => setNeedsOnboarding(false)} />}
+            {() => (
+              <OnboardingScreen onDone={() => setOnboarding({ userId, needed: false })} />
+            )}
           </RootStack.Screen>
         ) : (
           <RootStack.Screen name="Main" component={MainTabs} />

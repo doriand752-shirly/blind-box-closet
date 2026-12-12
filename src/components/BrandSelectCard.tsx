@@ -1,12 +1,13 @@
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { AppIcon } from "./icons/AppIcon";
 import { SoftPressable } from "./ui/SoftPressable";
 import { FigureImage } from "./FigureImage";
-import { colors, fonts, getBrandTheme, radius, space } from "../theme";
+import { brandThemes, colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 
 type Props = {
   slug: string;
+  name?: string;
   selected: boolean;
   disabled?: boolean;
   coverUrl?: string | null;
@@ -16,6 +17,7 @@ type Props = {
 
 export function BrandSelectCard({
   slug,
+  name,
   selected,
   disabled,
   coverUrl,
@@ -23,86 +25,94 @@ export function BrandSelectCard({
   onPress,
 }: Props) {
   const theme = getBrandTheme(slug);
+  const label = brandThemes[slug] ? theme.label : name || theme.label;
+  // Series banners are wide transparent artwork; figure photos fill the tile.
+  const banner = !!coverUrl && /\/media\/series\//.test(coverUrl);
 
   return (
     <SoftPressable
-      style={[styles.wrap, disabled && styles.disabled]}
+      style={[surface.card, styles.wrap, selected && styles.selected, disabled && styles.disabled]}
       onPress={onPress}
       disabled={disabled}
       scaleTo={0.97}
+      accessibilityRole="checkbox"
+      accessibilityState={{ checked: selected, disabled: !!disabled }}
+      accessibilityLabel={label}
     >
-      <View style={[styles.top, { backgroundColor: theme.card }]}>
-        <FigureImage uri={coverUrl} brandSlug={slug} style={styles.hero} contentFit="contain" />
-      </View>
-      <View style={styles.bottom}>
-        <Text style={styles.name} numberOfLines={1}>
-          {theme.label}
-        </Text>
-        <View style={[styles.radio, selected && styles.radioOn]}>
+      <View style={[styles.photo, { backgroundColor: theme.card }]}>
+        <FigureImage
+          uri={coverUrl}
+          brandSlug={slug}
+          style={banner ? styles.photoBanner : styles.photoFill}
+          contentFit={banner ? "contain" : "cover"}
+        />
+        <View style={[styles.check, selected && styles.checkOn]}>
           {selected ? (
-            <Ionicons name="checkmark" size={14} color={colors.white} />
+            <AppIcon name="check" size={13} color={colors.white} strokeWidth={2.8} />
           ) : null}
         </View>
+        {disabled ? (
+          <View style={styles.badge}>
+            <Text style={styles.badgeText}>{comingSoonLabel}</Text>
+          </View>
+        ) : null}
       </View>
-      {disabled ? (
-        <View style={styles.badge}>
-          <Text style={styles.badgeText}>{comingSoonLabel}</Text>
-        </View>
-      ) : null}
+      <Text style={styles.name} numberOfLines={1}>
+        {label}
+      </Text>
     </SoftPressable>
   );
 }
 
 const styles = StyleSheet.create({
   wrap: {
-    width: "47.5%",
-    borderRadius: radius.xl,
-    overflow: "hidden",
-    backgroundColor: colors.white,
+    width: "48%",
+    padding: 8,
     marginBottom: space.md,
-    borderWidth: 1,
-    borderColor: colors.border,
+    borderWidth: 1.5,
+    borderColor: "transparent",
+  },
+  selected: {
+    borderColor: colors.owned,
+    backgroundColor: colors.mintWash,
   },
   disabled: { opacity: 0.55 },
-  top: {
-    height: 110,
-    alignItems: "flex-end",
-    justifyContent: "flex-end",
-    paddingRight: 4,
-  },
-  hero: { width: 96, height: 104 },
-  bottom: {
-    backgroundColor: colors.white,
-    paddingHorizontal: space.md,
-    paddingVertical: space.md,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    gap: 8,
-  },
-  name: {
-    flex: 1,
-    fontFamily: fonts.bold,
-    fontSize: 15,
-    color: colors.text,
-  },
-  radio: {
-    width: 22,
-    height: 22,
-    borderRadius: 11,
-    borderWidth: 2,
-    borderColor: colors.borderStrong,
+  photo: {
+    aspectRatio: 1,
+    borderRadius: radius.lg,
+    overflow: "hidden",
     alignItems: "center",
     justifyContent: "center",
   },
-  radioOn: {
-    backgroundColor: colors.progressActive,
-    borderColor: colors.progressActive,
+  photoFill: { width: "100%", height: "100%" },
+  photoBanner: { width: "88%", height: "88%" },
+  check: {
+    position: "absolute",
+    top: 8,
+    right: 8,
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    borderWidth: 1.5,
+    borderColor: colors.borderStrong,
+    backgroundColor: "rgba(255,255,255,0.92)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  checkOn: { backgroundColor: colors.owned, borderColor: colors.owned },
+  name: {
+    ...type.display,
+    fontSize: 17,
+    lineHeight: 22,
+    color: colors.text,
+    marginTop: 8,
+    marginBottom: 2,
+    paddingHorizontal: 4,
   },
   badge: {
     position: "absolute",
-    top: 10,
-    left: 10,
+    top: 8,
+    left: 8,
     backgroundColor: "rgba(255,255,255,0.9)",
     borderRadius: radius.full,
     paddingHorizontal: 8,

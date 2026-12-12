@@ -14,6 +14,7 @@ import {
   ensureCollectionSynced,
   markCollectionDirty,
 } from "../services/collectionSync";
+import { getOrCreateInstallId } from "../services/installId";
 
 const GUEST_KEY = "bbc_guest";
 const TOKEN_KEY = "bbc_token";
@@ -25,6 +26,7 @@ const LOCAL_USER: User = {
   display_name: "Collector",
   username: null,
   is_admin: false,
+  is_power_user: false,
 };
 
 type AuthContextValue = {
@@ -40,6 +42,8 @@ type AuthContextValue = {
   }) => Promise<void>;
   login: (input: { email: string; password: string }) => Promise<void>;
   signOut: () => Promise<void>;
+  deleteAccount: () => Promise<void>;
+  updateActivityVisibility: (visibility: "everyone" | "friends") => Promise<void>;
   clearLocalData: () => Promise<void>;
   refreshMe: () => Promise<void>;
 };
@@ -118,6 +122,22 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const installId = await getOrCreateInstallId();
+        if (!alive) return;
+        await api.reportInstall(installId, token);
+      } catch {
+        // Install ping is best-effort and must not block the app.
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [token]);
+
+  useEffect(() => {
     if (!token) return;
     void ensureCollectionSynced(token);
     const sub = AppState.addEventListener("change", (state) => {
@@ -157,6 +177,26 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setUser(null);
   }, []);
 
+  const deleteAccount = useCallback(async () => {
+    if (!token) throw new Error("no-account");
+    await api.deleteAccount(token);
+    markCollectionDirty();
+    await AsyncStorage.removeItem("bbc_local_collection");
+    await persistToken(null);
+    await AsyncStorage.removeItem(GUEST_KEY);
+    setToken(null);
+    setUser(null);
+  }, [token]);
+
+  const updateActivityVisibility = useCallback(
+    async (visibility: "everyone" | "friends") => {
+      if (!token) return;
+      const res = await api.updateProfile(token, { activity_visibility: visibility });
+      setUser(res.user);
+    },
+    [token],
+  );
+
   const clearLocalData = useCallback(async () => {
     await AsyncStorage.removeItem("bbc_local_collection");
     if (token) {
@@ -184,6 +224,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       register,
       login,
       signOut,
+      deleteAccount,
+      updateActivityVisibility,
       clearLocalData,
       refreshMe,
     }),
@@ -195,6 +237,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       register,
       login,
       signOut,
+      deleteAccount,
+      updateActivityVisibility,
       clearLocalData,
       refreshMe,
     ],

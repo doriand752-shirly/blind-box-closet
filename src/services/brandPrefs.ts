@@ -5,11 +5,27 @@ const ONBOARDING_KEY = "bbc_onboarding_done";
 
 export const LIVE_BRAND_SLUGS = [
   "smiski",
+  "sonny-angel",
+  "labubu",
   "hirono",
   "skullpanda",
   "dimoo",
+  "molly",
+  "crybaby",
+  "chiikawa",
   "mofusand",
   "animal-bakery",
+  "nyota",
+  "peach-riot",
+  "twinkle-twinkle",
+  "pucky",
+  "sanrio",
+  "mini-brands",
+  "kubo",
+  "baby-three",
+  "lulu",
+  "sylvanian",
+  "nanci",
 ] as const;
 export const COMING_SOON_SLUGS = [] as const;
 
@@ -39,6 +55,21 @@ export async function isOnboardingDone(): Promise<boolean> {
 export async function setOnboardingDone(done = true): Promise<void> {
   if (done) await AsyncStorage.setItem(ONBOARDING_KEY, "1");
   else await AsyncStorage.removeItem(ONBOARDING_KEY);
+}
+
+/** Live catalog brands, known ones first, then any brand added on the server. */
+export function orderCatalogBrands<T extends { slug: string; name: string; status?: string }>(
+  brands: T[],
+): T[] {
+  const rank = new Map<string, number>(LIVE_BRAND_SLUGS.map((slug, index) => [slug, index]));
+  return brands
+    .filter((brand) => (brand.status || "live") === "live")
+    .sort((a, b) => {
+      const ai = rank.has(a.slug) ? rank.get(a.slug)! : 1000;
+      const bi = rank.has(b.slug) ? rank.get(b.slug)! : 1000;
+      if (ai !== bi) return ai - bi;
+      return a.name.localeCompare(b.name);
+    });
 }
 
 export function sortBrandsByFavorites<T extends { slug: string }>(
