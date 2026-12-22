@@ -149,6 +149,7 @@ export type TranslationKey =
   | "communityLatest"
   | "communityFigures"
   | "communityMostOwned"
+  | "communityShowMore"
   | "communitySeeMore"
   | "communityLikedCount"
   | "communityOwnedCount"

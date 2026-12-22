@@ -63,10 +63,10 @@ export function FeedBanner({ unitId, flush = false }: { unitId: string; flush?: 
 
 const styles = StyleSheet.create({
   ad: {
-    marginHorizontal: space.xl,
-    marginBottom: space.md,
+    marginHorizontal: space.lg,
+    marginBottom: space.sm,
     ...surface.card,
-    padding: 14,
+    padding: 10,
   },
   flush: { marginHorizontal: 0 },
   adLabel: {
