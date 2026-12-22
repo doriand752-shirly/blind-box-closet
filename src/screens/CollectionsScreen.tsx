@@ -269,15 +269,26 @@ export function CollectionsScreen() {
       >
         <View style={styles.titleRow}>
           <Text style={styles.title}>{t("collections")}</Text>
-          <SoftPressable
-            style={styles.addBtn}
-            onPress={() => navigation.navigate("ManageCollections")}
-            accessibilityRole="button"
-            accessibilityLabel={t("addCollection")}
-            hitSlop={8}
-          >
-            <AppIcon name="plus" size={20} color={colors.white} strokeWidth={2.2} />
-          </SoftPressable>
+          <View style={styles.titleActions}>
+            <SoftPressable
+              style={styles.wishBtn}
+              onPress={() => navigation.navigate("Wishlist")}
+              accessibilityRole="button"
+              accessibilityLabel={t("openWishlist")}
+              hitSlop={8}
+            >
+              <AppIcon name="heart" size={20} color={colors.wishlist} strokeWidth={2.2} />
+            </SoftPressable>
+            <SoftPressable
+              style={styles.addBtn}
+              onPress={() => navigation.navigate("ManageCollections")}
+              accessibilityRole="button"
+              accessibilityLabel={t("addCollection")}
+              hitSlop={8}
+            >
+              <AppIcon name="plus" size={20} color={colors.white} strokeWidth={2.2} />
+            </SoftPressable>
+          </View>
         </View>
         <SearchField
           value={query}
@@ -394,6 +405,15 @@ const styles = StyleSheet.create({
     marginBottom: space.md,
   },
   title: { ...type.title, color: colors.text, flex: 1 },
+  titleActions: { flexDirection: "row", alignItems: "center", gap: space.sm },
+  wishBtn: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: colors.wishlistSoft,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   addBtn: {
     width: 38,
     height: 38,

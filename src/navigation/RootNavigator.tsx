@@ -18,6 +18,7 @@ import { AuthScreen } from "../screens/AuthScreen";
 import { OnboardingScreen } from "../screens/OnboardingScreen";
 import { CollectionsScreen } from "../screens/CollectionsScreen";
 import { BrandCollectionScreen } from "../screens/BrandCollectionScreen";
+import { WishlistScreen } from "../screens/WishlistScreen";
 import { SettingsScreen } from "../screens/SettingsScreen";
 import { ManageCollectionsScreen } from "../screens/ManageCollectionsScreen";
 import { FriendsScreen } from "../screens/FriendsScreen";
@@ -64,6 +65,11 @@ function CollectionsStack() {
       <Stack.Screen
         name="BrandCollection"
         component={BrandCollectionScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Wishlist"
+        component={WishlistScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
