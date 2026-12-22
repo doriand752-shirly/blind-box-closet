@@ -394,7 +394,7 @@ export function NewsScreen() {
                 : null;
           return (
             <View style={styles.card}>
-              <View style={styles.cardTop}>
+              <View style={styles.cardMain}>
                 <View style={styles.cardCopy}>
                   <View style={styles.nameRow}>
                     <Text style={styles.name}>{personName(post.author, t("newsSomeone"))}</Text>
@@ -405,66 +405,68 @@ export function NewsScreen() {
                     ) : null}
                   </View>
                   <Text style={styles.when}>{formatWhen(post.created_at)}</Text>
+                  <Text style={styles.body}>{postBody(post)}</Text>
+                  <SoftPressable
+                    onPress={() => void openComments(post.id)}
+                    accessibilityRole="button"
+                    accessibilityLabel={t("newsComments")}
+                    hitSlop={10}
+                  >
+                    <Text style={styles.cardLink}>
+                      {t("newsComments")} ({post.comment_count})
+                    </Text>
+                  </SoftPressable>
+                  {open ? (
+                    <View style={styles.thread}>
+                      {commentsLoading ? (
+                        <ActivityIndicator color={colors.progressActive} />
+                      ) : commentsError ? (
+                        <Text style={styles.error}>{commentsError}</Text>
+                      ) : comments.length === 0 ? (
+                        <Text style={styles.meta}>{t("newsNoComments")}</Text>
+                      ) : (
+                        comments.map((comment) => (
+                          <View key={comment.id} style={styles.comment}>
+                            <Text style={styles.commentName}>
+                              {personName(comment.author, t("newsSomeone"))}
+                            </Text>
+                            <Text style={styles.commentBody}>{comment.body}</Text>
+                          </View>
+                        ))
+                      )}
+                      <View style={styles.commentRow}>
+                        <TextInput
+                          style={[styles.input, styles.commentInput]}
+                          placeholder={t("newsCommentPlaceholder")}
+                          placeholderTextColor={colors.textDim}
+                          value={commentDraft}
+                          onChangeText={setCommentDraft}
+                          accessibilityLabel={t("newsCommentPlaceholder")}
+                        />
+                        <SoftPressable
+                          style={[styles.publish, (!commentDraft.trim() || commentBusy) && styles.disabled]}
+                          onPress={() => void sendComment(post.id)}
+                          disabled={!commentDraft.trim() || commentBusy}
+                          accessibilityRole="button"
+                          accessibilityLabel={t("newsSend")}
+                        >
+                          <Text style={styles.publishText}>{t("newsSend")}</Text>
+                        </SoftPressable>
+                      </View>
+                    </View>
+                  ) : null}
                 </View>
                 {post.figure_image_url ? (
-                  <Image
-                    source={{ uri: post.figure_image_url }}
-                    style={styles.thumb}
-                    contentFit="contain"
-                    accessibilityLabel={post.figure_name || t("news")}
-                  />
+                  <View style={styles.thumbCol}>
+                    <Image
+                      source={{ uri: post.figure_image_url }}
+                      style={styles.thumb}
+                      contentFit="cover"
+                      accessibilityLabel={post.figure_name || t("news")}
+                    />
+                  </View>
                 ) : null}
               </View>
-              <Text style={styles.body}>{postBody(post)}</Text>
-              <SoftPressable
-                onPress={() => void openComments(post.id)}
-                accessibilityRole="button"
-                accessibilityLabel={t("newsComments")}
-                hitSlop={6}
-              >
-                <Text style={styles.cardLink}>
-                  {t("newsComments")} ({post.comment_count})
-                </Text>
-              </SoftPressable>
-              {open ? (
-                <View style={styles.thread}>
-                  {commentsLoading ? (
-                    <ActivityIndicator color={colors.progressActive} />
-                  ) : commentsError ? (
-                    <Text style={styles.error}>{commentsError}</Text>
-                  ) : comments.length === 0 ? (
-                    <Text style={styles.meta}>{t("newsNoComments")}</Text>
-                  ) : (
-                    comments.map((comment) => (
-                      <View key={comment.id} style={styles.comment}>
-                        <Text style={styles.commentName}>
-                          {personName(comment.author, t("newsSomeone"))}
-                        </Text>
-                        <Text style={styles.commentBody}>{comment.body}</Text>
-                      </View>
-                    ))
-                  )}
-                  <View style={styles.commentRow}>
-                    <TextInput
-                      style={[styles.input, styles.commentInput]}
-                      placeholder={t("newsCommentPlaceholder")}
-                      placeholderTextColor={colors.textDim}
-                      value={commentDraft}
-                      onChangeText={setCommentDraft}
-                      accessibilityLabel={t("newsCommentPlaceholder")}
-                    />
-                    <SoftPressable
-                      style={[styles.publish, (!commentDraft.trim() || commentBusy) && styles.disabled]}
-                      onPress={() => void sendComment(post.id)}
-                      disabled={!commentDraft.trim() || commentBusy}
-                      accessibilityRole="button"
-                      accessibilityLabel={t("newsSend")}
-                    >
-                      <Text style={styles.publishText}>{t("newsSend")}</Text>
-                    </SoftPressable>
-                  </View>
-                </View>
-              ) : null}
             </View>
           );
         }}
@@ -513,7 +515,14 @@ const styles = StyleSheet.create({
   errorBox: { paddingHorizontal: space.lg, marginBottom: space.sm },
   error: { color: colors.danger, fontFamily: fonts.semibold },
   link: { color: colors.mintDeep, fontFamily: fonts.bold, marginTop: 2 },
-  cardLink: { color: colors.mintDeep, fontFamily: fonts.bold, marginTop: 4 },
+  cardLink: {
+    color: colors.mintDeep,
+    fontFamily: fonts.bold,
+    fontSize: 12,
+    lineHeight: 16,
+    marginTop: 2,
+    paddingVertical: 2,
+  },
   seeMore: { paddingHorizontal: space.lg, marginBottom: space.sm, marginTop: 2 },
   inlineLoader: { marginVertical: space.sm },
   postsLoader: { marginTop: space.md },
@@ -540,40 +549,54 @@ const styles = StyleSheet.create({
   rankCount: { ...type.bodyStrong, color: colors.text },
   card: {
     marginHorizontal: space.lg,
-    marginBottom: space.sm,
+    marginBottom: space.xs,
     ...surface.card,
-    paddingVertical: 8,
-    paddingHorizontal: 10,
   },
-  cardTop: { flexDirection: "row", gap: 8, alignItems: "center" },
-  cardCopy: { flex: 1 },
-  nameRow: { flexDirection: "row", alignItems: "center", gap: 6, flexWrap: "wrap" },
-  name: { ...type.bodyStrong, color: colors.text },
-  when: { ...type.micro, color: colors.textDim },
+  cardMain: { flexDirection: "row", alignItems: "stretch" },
+  cardCopy: {
+    flex: 1,
+    paddingVertical: 6,
+    paddingLeft: 8,
+    paddingRight: 8,
+  },
+  nameRow: { flexDirection: "row", alignItems: "center", gap: 4, flexWrap: "wrap" },
+  name: { fontFamily: fonts.bold, fontSize: 14, lineHeight: 18, color: colors.text },
+  when: { fontFamily: fonts.medium, fontSize: 11, lineHeight: 14, color: colors.textDim },
   chip: {
     backgroundColor: colors.mintWash,
     borderRadius: radius.sm,
-    paddingHorizontal: 6,
-    paddingVertical: 1,
+    paddingHorizontal: 5,
+    paddingVertical: 0,
   },
   chipTrade: { backgroundColor: colors.tradeSoft },
-  chipText: { ...type.micro, color: colors.text },
-  thumb: {
-    width: 48,
-    height: 48,
-    borderRadius: radius.md,
+  chipText: { fontFamily: fonts.medium, fontSize: 11, lineHeight: 14, color: colors.text },
+  thumbCol: {
+    width: 72,
+    minHeight: 72,
+    alignSelf: "stretch",
     backgroundColor: colors.figureTile,
+    overflow: "hidden",
+    borderTopRightRadius: radius.xl,
+    borderBottomRightRadius: radius.xl,
   },
-  body: { ...type.caption, color: colors.text, marginTop: 6 },
-  thread: { marginTop: 8, gap: 6 },
-  meta: { ...type.caption, color: colors.textMuted },
+  thumb: {
+    position: "absolute",
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+  },
+  body: { fontFamily: fonts.medium, fontSize: 12, lineHeight: 16, color: colors.text, marginTop: 0 },
+  thread: { marginTop: 6, gap: 4 },
+  meta: { ...type.micro, color: colors.textMuted },
   comment: {
     backgroundColor: colors.bg,
     borderRadius: radius.md,
-    padding: 8,
+    paddingVertical: 5,
+    paddingHorizontal: 6,
   },
-  commentName: { fontFamily: fonts.bold, color: colors.text, marginBottom: 1 },
-  commentBody: { ...type.caption, color: colors.text },
+  commentName: { fontFamily: fonts.bold, fontSize: 12, lineHeight: 16, color: colors.text, marginBottom: 1 },
+  commentBody: { fontFamily: fonts.medium, fontSize: 12, lineHeight: 16, color: colors.text },
   commentRow: { marginTop: 2 },
-  commentInput: { minHeight: 40 },
+  commentInput: { minHeight: 36 },
 });
