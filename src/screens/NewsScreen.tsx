@@ -322,11 +322,7 @@ export function NewsScreen() {
                   ]}
                 />
               </View>
-            ) : (
-              <View style={styles.guestNews}>
-                <Text style={styles.guestNewsText}>{t("newsLogin")}</Text>
-              </View>
-            )}
+            ) : null}
             {signedIn && user?.is_admin ? (
               <View style={styles.composer}>
                 <TextInput
@@ -368,7 +364,7 @@ export function NewsScreen() {
         }
         ListEmptyComponent={
           signedIn && !loading ? (
-            <EmptyState title={t("newsEmpty")} subtitle={t("newsEmptyBody")} />
+            <EmptyState title={t("newsEmpty")} />
           ) : undefined
         }
         ListFooterComponent={
@@ -488,8 +484,6 @@ const styles = StyleSheet.create({
     marginBottom: space.xs,
   },
   filter: { paddingHorizontal: space.lg, marginBottom: space.sm },
-  guestNews: { paddingHorizontal: space.lg, marginBottom: space.sm },
-  guestNewsText: { ...type.caption, color: colors.textMuted },
   composer: { paddingHorizontal: space.lg, marginBottom: space.sm },
   input: {
     backgroundColor: colors.bgElevated,

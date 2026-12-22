@@ -121,7 +121,6 @@ export function FriendsScreen() {
       <Screen>
         <View style={styles.header}>
           <Text style={styles.title}>{t("friends")}</Text>
-          <Text style={styles.subtitle}>{t("friendsSubtitle")}</Text>
         </View>
         <EmptyState title={t("loginRequiredFriends")} />
       </Screen>
@@ -146,7 +145,6 @@ export function FriendsScreen() {
       >
         <View style={styles.header}>
           <Text style={styles.title}>{t("friends")}</Text>
-          <Text style={styles.subtitle}>{t("friendsSubtitle")}</Text>
         </View>
 
         <View style={styles.addRow}>
@@ -248,7 +246,6 @@ const styles = StyleSheet.create({
   content: { paddingBottom: space.xxl },
   header: { paddingHorizontal: space.xl, paddingTop: space.md, marginBottom: space.md },
   title: { ...type.title, color: colors.text },
-  subtitle: { ...type.caption, color: colors.textMuted, marginTop: 4 },
   addRow: {
     flexDirection: "row",
     gap: 8,

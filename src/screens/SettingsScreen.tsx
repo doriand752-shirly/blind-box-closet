@@ -102,7 +102,6 @@ export function SettingsScreen() {
           {!isGuest && token ? (
             <View style={styles.privacyBlock}>
               <Text style={styles.label}>{t("activityPrivacy")}</Text>
-              <Text style={styles.meta}>{t("activityPrivacyHint")}</Text>
               <View style={{ marginTop: space.sm }}>
                 <SegmentedControl
                   value={user?.activity_visibility === "everyone" ? "everyone" : "friends"}
