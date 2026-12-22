@@ -397,14 +397,16 @@ export function NewsScreen() {
               <View style={styles.cardMain}>
                 <View style={styles.cardCopy}>
                   <View style={styles.nameRow}>
-                    <Text style={styles.name}>{personName(post.author, t("newsSomeone"))}</Text>
+                    <Text style={styles.name} numberOfLines={1}>
+                      {personName(post.author, t("newsSomeone"))}
+                    </Text>
                     {chip ? (
                       <View style={[styles.chip, post.kind === "trade" && styles.chipTrade]}>
                         <Text style={styles.chipText}>{chip}</Text>
                       </View>
                     ) : null}
+                    <Text style={styles.when}>{formatWhen(post.created_at)}</Text>
                   </View>
-                  <Text style={styles.when}>{formatWhen(post.created_at)}</Text>
                   <Text style={styles.body}>{postBody(post)}</Text>
                   <SoftPressable
                     onPress={() => void openComments(post.id)}
@@ -559,8 +561,8 @@ const styles = StyleSheet.create({
     paddingLeft: 8,
     paddingRight: 8,
   },
-  nameRow: { flexDirection: "row", alignItems: "center", gap: 4, flexWrap: "wrap" },
-  name: { fontFamily: fonts.bold, fontSize: 14, lineHeight: 18, color: colors.text },
+  nameRow: { flexDirection: "row", alignItems: "center", gap: 6 },
+  name: { flexShrink: 1, fontFamily: fonts.bold, fontSize: 14, lineHeight: 18, color: colors.text },
   when: { fontFamily: fonts.medium, fontSize: 11, lineHeight: 14, color: colors.textDim },
   chip: {
     backgroundColor: colors.mintWash,
