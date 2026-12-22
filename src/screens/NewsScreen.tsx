@@ -252,7 +252,6 @@ export function NewsScreen() {
           <View>
             <View style={styles.header}>
               <Text style={styles.title}>{t("news")}</Text>
-              <Text style={styles.subtitle}>{t("newsSubtitle")}</Text>
             </View>
 
             <Text style={styles.sectionTitle}>{t("communityMostLiked")}</Text>
@@ -481,7 +480,6 @@ const styles = StyleSheet.create({
   content: { paddingBottom: space.xl },
   header: { paddingHorizontal: space.lg, paddingTop: space.sm, marginBottom: space.sm },
   title: { ...type.title, color: colors.text },
-  subtitle: { ...type.caption, color: colors.textMuted, marginTop: 2 },
   sectionTitle: {
     ...type.display,
     color: colors.text,

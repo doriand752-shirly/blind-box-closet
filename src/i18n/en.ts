@@ -145,7 +145,6 @@ export const en: Dictionary = {
   back: "Back",
   newsTab: "Community",
   news: "Community",
-  newsSubtitle: "What collectors love and just added.",
   like: "Like",
   likeHintTitle: "Like",
   likeHintBody: "Liking a figure does not add it to your collection.",

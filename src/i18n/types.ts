@@ -140,7 +140,6 @@ export type TranslationKey =
   | "back"
   | "newsTab"
   | "news"
-  | "newsSubtitle"
   | "like"
   | "likeHintTitle"
   | "likeHintBody"

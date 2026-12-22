@@ -145,7 +145,6 @@ export const es: Dictionary = {
   back: "Volver",
   newsTab: "Comunidad",
   news: "Comunidad",
-  newsSubtitle: "Lo que la comunidad quiere y acaba de conseguir.",
   like: "Me gusta",
   likeHintTitle: "Me gusta",
   likeHintBody: "Dar me gusta a una figura no la añade a tu colección.",
