@@ -19,7 +19,6 @@ import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
-import { ToggleChip } from "../components/ui/ToggleChip";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
@@ -27,6 +26,7 @@ import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../t
 import type { CollectionItem, Figure, Series } from "../types/models";
 
 type Bucket = "main" | "extras";
+type FriendView = "owned" | "wishlist";
 type RouteParams = {
   FriendCollection: { friendId: string; username?: string };
 };
@@ -46,6 +46,11 @@ function chunkFigures(figures: Figure[], size = 3): FigureRow[] {
   return rows;
 }
 
+function itemMatchesView(item: CollectionItem, view: FriendView) {
+  if (view === "wishlist") return !!item.wishlist;
+  return (item.owned_qty || 0) > 0;
+}
+
 export function FriendCollectionScreen() {
   const navigation = useNavigation();
   const { t } = useLocale();
@@ -57,11 +62,11 @@ export function FriendCollectionScreen() {
   const [items, setItems] = useState<CollectionItem[]>([]);
   const [brandSlug, setBrandSlug] = useState<string | null>(null);
   const [bucket, setBucket] = useState<Bucket>("main");
+  const [viewMode, setViewMode] = useState<FriendView>("owned");
   const [series, setSeries] = useState<Series[]>([]);
   const [figures, setFigures] = useState<Figure[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [ownedOnly, setOwnedOnly] = useState(true);
   const [preview, setPreview] = useState<{ figure: Figure; seriesName: string } | null>(null);
 
   const entryMap = useMemo(() => {
@@ -84,11 +89,17 @@ export function FriendCollectionScreen() {
   const brands = useMemo(() => {
     const seen = new Map<string, string>();
     for (const item of items) {
+      if (!itemMatchesView(item, viewMode)) continue;
       const slug = item.brand_slug || "smiski";
       if (!seen.has(slug)) seen.set(slug, item.brand_name || slug);
     }
     return Array.from(seen.entries()).map(([slug, name]) => ({ slug, name }));
-  }, [items]);
+  }, [items, viewMode]);
+
+  const activeBrandSlug = useMemo(() => {
+    if (brandSlug && brands.some((b) => b.slug === brandSlug)) return brandSlug;
+    return brands[0]?.slug || brandSlug;
+  }, [brandSlug, brands]);
 
   const loadFriend = useCallback(async () => {
     if (!token || !friendId) return;
@@ -98,6 +109,7 @@ export function FriendCollectionScreen() {
       const res = await api.friendCollection(token, friendId);
       setItems(res.items);
       const firstBrand =
+        res.items.find((i) => (i.owned_qty || 0) > 0 && i.brand_slug)?.brand_slug ||
         res.items.find((i) => i.brand_slug)?.brand_slug ||
         res.items[0]?.brand_slug ||
         "smiski";
@@ -116,15 +128,18 @@ export function FriendCollectionScreen() {
   );
 
   const loadChecklist = useCallback(async () => {
-    if (!brandSlug) return;
+    if (!activeBrandSlug) return;
     try {
-      const checklist = await api.brandChecklist(brandSlug, bucket === "main" ? "main" : "extras");
+      const checklist = await api.brandChecklist(
+        activeBrandSlug,
+        bucket === "main" ? "main" : "extras",
+      );
       setSeries(checklist.series);
       setFigures(checklist.figures);
     } catch (e: any) {
       setError(e?.message || t("connectionError"));
     }
-  }, [brandSlug, bucket, t]);
+  }, [activeBrandSlug, bucket, t]);
 
   useFocusEffect(
     useCallback(() => {
@@ -136,17 +151,22 @@ export function FriendCollectionScreen() {
     return series
       .map((s) => {
         let figs = figures.filter((f) => f.series_id === s.id);
-        if (ownedOnly) {
+        if (viewMode === "wishlist") {
+          figs = figs.filter((f) => !!entryMap[f.id.toLowerCase()]?.wishlist);
+        } else {
           figs = figs.filter((f) => (entryMap[f.id.toLowerCase()]?.owned_qty || 0) > 0);
         }
         return { series: s, data: chunkFigures(figs) };
       })
       .filter((s) => s.data.length > 0);
-  }, [series, figures, ownedOnly, entryMap]);
+  }, [series, figures, viewMode, entryMap]);
 
-  const theme = getBrandTheme(brandSlug || "smiski");
+  const theme = getBrandTheme(activeBrandSlug || "smiski");
   const ownedCount = figures.filter(
     (f) => (entryMap[f.id.toLowerCase()]?.owned_qty || 0) > 0,
+  ).length;
+  const wishlistCount = figures.filter(
+    (f) => !!entryMap[f.id.toLowerCase()]?.wishlist,
   ).length;
 
   return (
@@ -158,7 +178,9 @@ export function FriendCollectionScreen() {
             {titleName}
           </Text>
           <Text style={styles.subtitle}>
-            {ownedCount}/{figures.length} · {t("friendCollection")}
+            {viewMode === "wishlist"
+              ? `${wishlistCount} · ${t("wishlist")}`
+              : `${ownedCount}/${figures.length} · ${t("friendCollection")}`}
           </Text>
         </View>
       </View>
@@ -168,13 +190,13 @@ export function FriendCollectionScreen() {
           {brands.map((b) => (
             <SoftPressable
               key={b.slug}
-              style={[styles.brandChip, brandSlug === b.slug && styles.brandChipOn]}
+              style={[styles.brandChip, activeBrandSlug === b.slug && styles.brandChipOn]}
               onPress={() => setBrandSlug(b.slug)}
             >
               <Text
                 style={[
                   styles.brandChipText,
-                  brandSlug === b.slug && styles.brandChipTextOn,
+                  activeBrandSlug === b.slug && styles.brandChipTextOn,
                 ]}
               >
                 {b.name}
@@ -193,10 +215,15 @@ export function FriendCollectionScreen() {
             { key: "extras", label: t("extras") },
           ]}
         />
-        <ToggleChip
-          label={t("ownedOnly")}
-          on={ownedOnly}
-          onPress={() => setOwnedOnly((on) => !on)}
+        <SegmentedControl
+          variant="tabs"
+          accent={theme.bar}
+          value={viewMode}
+          onChange={setViewMode}
+          options={[
+            { key: "owned", label: t("owned") },
+            { key: "wishlist", label: t("wishlist") },
+          ]}
         />
       </View>
 
@@ -206,8 +233,10 @@ export function FriendCollectionScreen() {
         <EmptyState title={t("connectionError")} subtitle={error} />
       ) : !sections.length ? (
         <EmptyState
-          title={t("emptyTitle")}
-          subtitle={ownedOnly ? t("ownedOnlyEmpty") : t("emptySubtitle")}
+          title={viewMode === "wishlist" ? t("wishlistEmpty") : t("emptyTitle")}
+          subtitle={
+            viewMode === "wishlist" ? t("friendWishlistEmptyBody") : t("friendOwnedEmpty")
+          }
         />
       ) : (
         <SectionList
@@ -226,7 +255,7 @@ export function FriendCollectionScreen() {
                 <View key={fig.id} style={styles.cell}>
                   <ChecklistFigureCard
                     figure={fig}
-                    brandSlug={brandSlug || undefined}
+                    brandSlug={activeBrandSlug || undefined}
                     ownedQty={entry?.owned_qty || 0}
                     wishlist={entry?.wishlist || false}
                     tradeQty={entry?.trade_qty || 0}
@@ -248,7 +277,7 @@ export function FriendCollectionScreen() {
         visible={!!preview}
         figure={preview?.figure || null}
         seriesName={preview?.seriesName}
-        brandSlug={brandSlug || undefined}
+        brandSlug={activeBrandSlug || undefined}
         ownedQty={preview ? entryMap[preview.figure.id.toLowerCase()]?.owned_qty || 0 : 0}
         wishlist={preview ? entryMap[preview.figure.id.toLowerCase()]?.wishlist : false}
         tradeQty={preview ? entryMap[preview.figure.id.toLowerCase()]?.trade_qty || 0 : 0}

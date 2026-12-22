@@ -10,6 +10,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { AppIcon, type AppIconName } from "../components/icons/AppIcon";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAuth } from "../context/AuthContext";
+import { useCommunityTab } from "../context/CommunityTabContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { isOnboardingDone } from "../services/brandPrefs";
 import { colors, fonts } from "../theme";
@@ -149,8 +150,10 @@ function TabsWithBanner({
 }: BottomTabBarProps & { closed: boolean; onClose: () => void }) {
   const showAds = useShowAds();
   const unlocked = useTabBannerUnlocked();
+  const { showCommunityTab } = useCommunityTab();
   const [keyboard, setKeyboard] = useState(false);
   const visible = showAds && unlocked && !closed && !keyboard;
+  const currentTab = props.state.routes[props.state.index]?.name;
 
   useEffect(() => {
     const show = Keyboard.addListener("keyboardDidShow", () => setKeyboard(true));
@@ -160,6 +163,12 @@ function TabsWithBanner({
       hide.remove();
     };
   }, []);
+
+  useEffect(() => {
+    if (!showCommunityTab && currentTab === "NewsTab") {
+      props.navigation.navigate("CollectionsTab");
+    }
+  }, [showCommunityTab, currentTab, props.navigation]);
 
   return (
     <View>
@@ -172,6 +181,7 @@ function TabsWithBanner({
 function MainTabs() {
   const insets = useSafeAreaInsets();
   const { t } = useLocale();
+  const { showCommunityTab } = useCommunityTab();
   const tabHeight = 56 + insets.bottom;
   const [bannerClosed, setBannerClosed] = useState(false);
 
@@ -222,7 +232,15 @@ function MainTabs() {
         component={CollectionsStack}
         options={{ title: t("home") }}
       />
-      <Tab.Screen name="NewsTab" component={NewsScreen} options={{ title: t("newsTab") }} />
+      <Tab.Screen
+        name="NewsTab"
+        component={NewsScreen}
+        options={{
+          title: t("newsTab"),
+          tabBarButton: showCommunityTab ? undefined : () => null,
+          tabBarItemStyle: showCommunityTab ? undefined : { display: "none" },
+        }}
+      />
       <Tab.Screen
         name="FriendsTab"
         component={FriendsStack}
@@ -240,6 +258,7 @@ function MainTabs() {
 export function RootNavigator() {
   const { user, loading } = useAuth();
   const { locale, ready } = useLocale();
+  const { ready: communityTabReady } = useCommunityTab();
   // The onboarding answer belongs to one account. Until it is known for the
   // current one, show the boot screen rather than flashing the home screen.
   const userId = user?.id ?? "";
@@ -259,7 +278,7 @@ export function RootNavigator() {
   const onboardingChecked = onboarding?.userId === userId;
   const needsOnboarding = onboarding?.userId === userId && onboarding.needed;
 
-  if (!ready || loading || (user && !onboardingChecked)) {
+  if (!ready || loading || (user && !onboardingChecked) || (user && !communityTabReady)) {
     return (
       <View style={styles.boot}>
         <ActivityIndicator color={colors.progressActive} />

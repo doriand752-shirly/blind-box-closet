@@ -230,7 +230,7 @@ export function FriendsScreen() {
                     <Text style={styles.name}>
                       {friend.user.username || friend.user.display_name || "—"}
                     </Text>
-                    <Text style={styles.meta}>{t("friendCollection")}</Text>
+                    <Text style={styles.meta}>{t("friendCollectionMeta")}</Text>
                   </View>
                   <AppIcon name="forward" size={18} color={colors.textDim} />
                 </SoftPressable>

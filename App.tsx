@@ -13,6 +13,7 @@ import {
 } from "@expo-google-fonts/nunito";
 import { Fraunces_600SemiBold, Fraunces_700Bold } from "@expo-google-fonts/fraunces";
 import { AuthProvider } from "./src/context/AuthContext";
+import { CommunityTabProvider } from "./src/context/CommunityTabContext";
 import { prepareMobileAds } from "./src/services/mobileAds";
 import { hydrateAdFree } from "./src/services/adFree";
 import { StoreReviewPrompt } from "./src/services/storeReview";
@@ -57,8 +58,10 @@ export default function App() {
         <LocaleProvider>
           <StoreReviewPrompt />
           <AuthProvider>
-            <StatusBar style="dark" />
-            <RootNavigator />
+            <CommunityTabProvider>
+              <StatusBar style="dark" />
+              <RootNavigator />
+            </CommunityTabProvider>
           </AuthProvider>
         </LocaleProvider>
       </SafeAreaProvider>

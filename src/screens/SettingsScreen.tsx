@@ -1,9 +1,10 @@
 import React, { useCallback, useState } from "react";
-import { Alert, Linking, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Alert, Linking, ScrollView, StyleSheet, Switch, Text, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
 import Constants from "expo-constants";
+import * as Haptics from "expo-haptics";
 import { AdFreeOffer } from "../components/AdFreeOffer";
 import { AppIcon } from "../components/icons/AppIcon";
 import { LogoMark } from "../components/LogoMark";
@@ -11,6 +12,7 @@ import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
+import { useCommunityTab } from "../context/CommunityTabContext";
 import { ensureCollectionSynced } from "../services/collectionSync";
 import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
 import { useLocale } from "../i18n/LocaleContext";
@@ -62,6 +64,7 @@ export function SettingsScreen() {
     updateActivityVisibility,
   } = useAuth();
   const { t, setLocale } = useLocale();
+  const { showCommunityTab, setShowCommunityTab } = useCommunityTab();
   const [privacyBusy, setPrivacyBusy] = useState(false);
 
   useFocusEffect(
@@ -138,6 +141,25 @@ export function SettingsScreen() {
         <AdFreeOffer />
 
         <View style={styles.group}>
+          <View style={styles.toggleRow}>
+            <Ionicons name="people-outline" size={20} color={colors.textMuted} />
+            <View style={styles.toggleText}>
+              <Text style={styles.rowText}>{t("showCommunityTab")}</Text>
+              <Text style={styles.toggleHint}>{t("showCommunityTabHint")}</Text>
+            </View>
+            <Switch
+              value={showCommunityTab}
+              onValueChange={(value) => {
+                Haptics.selectionAsync().catch(() => undefined);
+                void setShowCommunityTab(value);
+              }}
+              trackColor={{ false: colors.borderStrong, true: colors.mint }}
+              thumbColor={colors.white}
+              ios_backgroundColor={colors.borderStrong}
+              accessibilityLabel={t("showCommunityTab")}
+            />
+          </View>
+
           <SettingsRow
             label={t("changeLanguage")}
             icon="language-outline"
@@ -299,6 +321,17 @@ const styles = StyleSheet.create({
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: colors.border,
   },
+  toggleRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingVertical: 14,
+    paddingHorizontal: space.lg,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border,
+  },
+  toggleText: { flex: 1 },
+  toggleHint: { ...type.caption, color: colors.textDim, marginTop: 2 },
   rowText: { flex: 1, ...type.body, color: colors.text },
   about: {
     flexDirection: "row",
