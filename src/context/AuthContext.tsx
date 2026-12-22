@@ -155,7 +155,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const register = useCallback(
     async (input: { email: string; password: string; username: string }) => {
-      const res = await api.register(input);
+      const installId = await getOrCreateInstallId();
+      const res = await api.register({ ...input, installId });
       await applySession(res.token, res.user);
     },
     [applySession],
@@ -163,7 +164,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const login = useCallback(
     async (input: { email: string; password: string }) => {
-      const res = await api.login(input);
+      const installId = await getOrCreateInstallId();
+      const res = await api.login({ ...input, installId });
       await applySession(res.token, res.user);
     },
     [applySession],
@@ -203,6 +205,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       // Keep account; wipe only local cache. Server remains source of truth.
       setUser((u) => u);
       return;
+    }
+    try {
+      const installId = await getOrCreateInstallId();
+      await api.clearGuestLikes(installId);
+    } catch {
+      // Local wipe still proceeds if the like cleanup cannot reach the server.
     }
     await AsyncStorage.setItem(GUEST_KEY, "1");
     setUser(LOCAL_USER);

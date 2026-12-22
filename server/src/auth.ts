@@ -13,6 +13,8 @@ export type AuthUser = {
   display_name: string | null;
   username: string | null;
   is_admin: boolean;
+  is_power_user: boolean;
+  activity_visibility: "everyone" | "friends";
 };
 
 type AuthUserRow = AuthUser & { password_hash?: string | null };
@@ -123,8 +125,8 @@ const ADMIN_APPLE_SUBS = (process.env.ADMIN_APPLE_SUBS || "")
   .map((e: string) => e.trim())
   .filter(Boolean);
 
-const USER_SELECT =
-  "id, apple_sub, email, display_name, username, is_admin";
+export const USER_SELECT =
+  "id, apple_sub, email, display_name, username, is_admin, is_power_user, activity_visibility";
 
 export async function upsertAppleUser(input: {
   appleSub: string;
@@ -217,7 +219,7 @@ export async function registerEmailUser(input: {
 export async function loginEmailUser(input: {
   email: string;
   password: string;
-}) {
+}): Promise<AuthUser> {
   const email = normalizeEmail(input.email);
   if (!isValidEmail(email) || !input.password) {
     throw Object.assign(new Error("Invalid email or password"), {
@@ -258,7 +260,20 @@ export async function loginEmailUser(input: {
        RETURNING ${USER_SELECT}`,
       [row.id],
     );
-    return updated.rows[0];
+    const next = updated.rows[0];
+    if (!next) {
+      throw Object.assign(new Error("Invalid email or password"), { statusCode: 401 });
+    }
+    return {
+      id: next.id,
+      apple_sub: next.apple_sub,
+      email: next.email,
+      display_name: next.display_name,
+      username: next.username,
+      is_admin: Boolean(next.is_admin),
+      is_power_user: Boolean(next.is_power_user),
+      activity_visibility: next.activity_visibility === "everyone" ? "everyone" : "friends",
+    };
   }
 
   return {
@@ -268,7 +283,19 @@ export async function loginEmailUser(input: {
     display_name: row.display_name,
     username: row.username,
     is_admin: row.is_admin,
+    is_power_user: Boolean(row.is_power_user),
+    activity_visibility: row.activity_visibility === "everyone" ? "everyone" : "friends",
   };
+}
+
+export async function optionalUser(request: FastifyRequest): Promise<AuthUser | null> {
+  const header = request.headers.authorization;
+  if (!header?.startsWith("Bearer ")) return null;
+  try {
+    return await requireUser(request);
+  } catch {
+    return null;
+  }
 }
 
 export async function requireUser(request: FastifyRequest): Promise<AuthUser> {

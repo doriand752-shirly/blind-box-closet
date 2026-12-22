@@ -72,7 +72,7 @@ export function OnboardingScreen({ onDone }: Props) {
     await setFavoriteBrands(selected);
     await setOnboardingDone(true);
     await ackWhatsNew(
-      Constants.expoConfig?.version || "1.1.11",
+      Constants.expoConfig?.version || "1.1.12",
       brands.map((b) => b.slug),
     );
     onDone();

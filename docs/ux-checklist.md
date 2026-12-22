@@ -16,8 +16,17 @@ Parcours à valider avant chaque TestFlight.
 - [ ] Toggle Main / Extras
 - [ ] Chaque série affiche son icône officielle (Smiski) ou la première figurine (autres marques)
 - [ ] Accordéon + progression, tap = coché / décoché
-- [ ] Feuille d'édition (possédé / wishlist / échange) traduite
+- [ ] Cœur en bas à droite : like / unlike, sans cocher la figurine
+- [ ] Premier like : « Liker une figurine ne l’ajoute pas à ta collection. »
+- [ ] Feuille d'édition (possédé / wishlist / échange / j’aime) traduite
 - [ ] Recherche filtre les figurines
+
+## Communauté
+- [ ] Onglet nommé Communauté
+- [ ] Top 3 des figurines les plus aimées, avec le nombre de likes
+- [ ] 5 dernières actualités, filtre Tout le monde / Amis, puis Voir plus
+- [ ] Listes plus aimées et plus possédées : figurine + total, sans personnes
+- [ ] Invité : classements visibles, actualités réservées au compte, like possible sans compte
 - [ ] Image manquante : « ? » Smiski uniquement pour une figurine Smiski sans image ; tuile neutre pour les autres marques
 - [ ] Libellés de catégorie de série traduits (FR / EN / ES)
 

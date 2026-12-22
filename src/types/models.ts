@@ -162,3 +162,15 @@ export type SeriesProgress = {
   total: number;
   owned: number;
 };
+
+export type RankedFigure = {
+  figure_id: string;
+  name_en: string;
+  image_url: string | null;
+  series_id: string;
+  series_name: string;
+  brand_name: string;
+  brand_slug: string;
+  like_count?: number;
+  owned_count?: number;
+};

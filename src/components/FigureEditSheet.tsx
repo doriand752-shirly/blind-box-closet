@@ -6,7 +6,7 @@ import { PrimaryButton } from "./ui/PrimaryButton";
 import { SoftPressable } from "./ui/SoftPressable";
 import { FigureImage } from "./FigureImage";
 import { useLocale } from "../i18n/LocaleContext";
-import { colors, fonts, radius, space, type } from "../theme";
+import { brand, colors, fonts, radius, space, type } from "../theme";
 import type { Figure } from "../types/models";
 
 type Props = {
@@ -16,6 +16,9 @@ type Props = {
   initialOwned?: number;
   initialWishlist?: boolean;
   initialTrade?: number;
+  liked?: boolean;
+  likeCount?: number;
+  onToggleLike?: () => void;
   onClose: () => void;
   onSave: (next: { owned_qty: number; wishlist: boolean; trade_qty: number }) => void;
 };
@@ -26,6 +29,9 @@ type InnerProps = {
   initialOwned: number;
   initialWishlist: boolean;
   initialTrade: number;
+  liked: boolean;
+  likeCount: number;
+  onToggleLike?: () => void;
   onClose: () => void;
   onSave: (next: { owned_qty: number; wishlist: boolean; trade_qty: number }) => void;
 };
@@ -36,6 +42,9 @@ function FigureEditSheetInner({
   initialOwned,
   initialWishlist,
   initialTrade,
+  liked,
+  likeCount,
+  onToggleLike,
   onClose,
   onSave,
 }: InnerProps) {
@@ -106,6 +115,22 @@ function FigureEditSheetInner({
         </SoftPressable>
       </View>
 
+      {onToggleLike ? (
+        <SoftPressable
+          style={[styles.likeRow, liked && styles.likeRowOn]}
+          onPress={() => {
+            Haptics.selectionAsync().catch(() => undefined);
+            onToggleLike();
+          }}
+          accessibilityRole="button"
+          accessibilityLabel={t("like")}
+          accessibilityState={{ selected: liked }}
+        >
+          <Text style={[styles.likeText, liked && styles.chipTextOn]}>{t("like")}</Text>
+          <Text style={[styles.likeCount, liked && styles.chipTextOn]}>{likeCount}</Text>
+        </SoftPressable>
+      ) : null}
+
       <Text style={styles.label}>{t("ownedQty")}</Text>
       <View style={styles.stepper}>
         <SoftPressable style={styles.stepBtn} onPress={() => bump("owned", -1)}>
@@ -149,6 +174,9 @@ export function FigureEditSheet({
   initialOwned = 0,
   initialWishlist = false,
   initialTrade = 0,
+  liked = false,
+  likeCount = 0,
+  onToggleLike,
   onClose,
   onSave,
 }: Props) {
@@ -164,6 +192,9 @@ export function FigureEditSheet({
             initialOwned={initialOwned}
             initialWishlist={initialWishlist}
             initialTrade={initialTrade}
+            liked={liked}
+            likeCount={likeCount}
+            onToggleLike={onToggleLike}
             onClose={onClose}
             onSave={onSave}
           />
@@ -216,6 +247,21 @@ const styles = StyleSheet.create({
   chipTrade: { backgroundColor: colors.trade, borderColor: colors.trade },
   chipText: { ...type.caption, color: colors.text },
   chipTextOn: { color: colors.white },
+  likeRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: colors.border,
+    backgroundColor: colors.bgElevated,
+    paddingVertical: 13,
+    paddingHorizontal: 14,
+    marginBottom: space.xl,
+  },
+  likeRowOn: { backgroundColor: brand.blushDeep, borderColor: brand.blushDeep },
+  likeText: { ...type.caption, color: colors.text },
+  likeCount: { ...type.bodyStrong, color: colors.text },
   badge: {
     position: "absolute",
     top: -6,

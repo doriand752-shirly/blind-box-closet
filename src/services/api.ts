@@ -11,6 +11,7 @@ import type {
   Figure,
   Friendship,
   FriendUser,
+  RankedFigure,
   Series,
   SeriesProgress,
   User,
@@ -61,13 +62,14 @@ export const api = {
     password: string;
     username: string;
     displayName?: string;
+    installId?: string;
   }) =>
     request<{ token: string; user: User }>("/auth/register", {
       method: "POST",
       body,
     }),
 
-  login: (body: { email: string; password: string }) =>
+  login: (body: { email: string; password: string; installId?: string }) =>
     request<{ token: string; user: User }>("/auth/login", {
       method: "POST",
       body,
@@ -92,6 +94,40 @@ export const api = {
 
   activity: (token: string, scope: "all" | "friends") =>
     request<{ posts: ActivityPost[] }>(`/activity?scope=${scope}`, { token }),
+
+  communityRankings: () =>
+    request<{ most_liked: RankedFigure[]; most_owned: RankedFigure[] }>(
+      "/community/rankings",
+    ),
+
+  figureLikeCount: (figureId: string) =>
+    request<{ like_count: number }>(`/community/figures/${figureId}`),
+
+  likes: (opts: { token?: string | null; installId?: string | null }) => {
+    const qs = opts.token || !opts.installId ? "" : `?installId=${encodeURIComponent(opts.installId)}`;
+    return request<{ figure_ids: string[] }>(`/likes${qs}`, { token: opts.token });
+  },
+
+  setLike: (opts: {
+    token?: string | null;
+    installId?: string | null;
+    figureId: string;
+    liked: boolean;
+  }) =>
+    request<{ liked: boolean; like_count: number; figure_ids: string[] }>("/likes", {
+      method: "PUT",
+      token: opts.token,
+      body: {
+        figureId: opts.figureId,
+        liked: opts.liked,
+        installId: opts.token ? undefined : opts.installId,
+      },
+    }),
+
+  clearGuestLikes: (installId: string) =>
+    request<{ ok: boolean }>(`/likes?installId=${encodeURIComponent(installId)}`, {
+      method: "DELETE",
+    }),
 
   publishAnnouncement: (token: string, body: string) =>
     request<{ post: ActivityPost }>("/activity", {

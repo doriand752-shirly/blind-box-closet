@@ -14,7 +14,8 @@ export type AppIconName =
   | "back"
   | "forward"
   | "down"
-  | "up";
+  | "up"
+  | "heart";
 
 type Props = {
   name: AppIconName;
@@ -97,6 +98,13 @@ export function AppIcon({ name, size = 24, color, filled = false, strokeWidth = 
       {name === "forward" ? <Path d="M9.5 5 L16.5 12 L9.5 19" {...common} /> : null}
       {name === "down" ? <Path d="M5 9.5 L12 16.5 L19 9.5" {...common} /> : null}
       {name === "up" ? <Path d="M5 14.5 L12 7.5 L19 14.5" {...common} /> : null}
+      {name === "heart" ? (
+        <Path
+          d="M12 20.2 C12 20.2 4.2 15.1 4.2 9.6 C4.2 7.1 6.1 5.3 8.5 5.3 C10.1 5.3 11.4 6.1 12 7.3 C12.6 6.1 13.9 5.3 15.5 5.3 C17.9 5.3 19.8 7.1 19.8 9.6 C19.8 15.1 12 20.2 12 20.2 Z"
+          fill={solid}
+          {...common}
+        />
+      ) : null}
     </Svg>
   );
 }

@@ -8,6 +8,7 @@ import {
   Text,
   UIManager,
   View,
+  Alert,
   type SectionListData,
 } from "react-native";
 import {
@@ -21,6 +22,7 @@ import { AppIcon } from "../components/icons/AppIcon";
 import { ChecklistFigureCard } from "../components/ChecklistFigureCard";
 import { FigureEditSheet } from "../components/FigureEditSheet";
 import { FigureImage } from "../components/FigureImage";
+import { LikeHintModal } from "../components/LikeHintModal";
 import { BackButton } from "../components/ui/BackButton";
 import { EmptyState } from "../components/ui/EmptyState";
 import { ProgressBar } from "../components/ui/ProgressBar";
@@ -30,8 +32,10 @@ import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { ToggleChip } from "../components/ui/ToggleChip";
 import { useCollectionApi } from "../hooks/useCollectionApi";
+import { useFigureLikes } from "../hooks/useFigureLikes";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
+import { hasSeenLikeHint, markLikeHintSeen } from "../services/likeHint";
 import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 import type { Figure, Series } from "../types/models";
 import type { LocalEntry } from "../services/localCollection";
@@ -119,6 +123,7 @@ export function BrandCollectionScreen() {
   };
 
   const { loadCollection, upsert, getLocalMap } = useCollectionApi();
+  const { likedIds, isLiked, load: loadLikes, setLiked } = useFigureLikes();
   const [blocks, setBlocks] = useState<SeriesBlock[]>([]);
   const [entryMap, setEntryMap] = useState<Record<string, LocalEntry>>({});
   const [filter, setFilter] = useState<Filter>("all");
@@ -128,6 +133,8 @@ export function BrandCollectionScreen() {
   const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
   const [loading, setLoading] = useState(true);
   const [selected, setSelected] = useState<Figure | null>(null);
+  const [likeCount, setLikeCount] = useState(0);
+  const [hintFigure, setHintFigure] = useState<Figure | null>(null);
   const hydrated = useRef<string | null>(null);
   const listRef = useRef<SectionList<FigureRow, SeriesSection>>(null);
   const scrolledFocus = useRef<string | null>(null);
@@ -194,8 +201,18 @@ export function BrandCollectionScreen() {
   useFocusEffect(
     useCallback(() => {
       load();
-    }, [load]),
+      void loadLikes();
+    }, [load, loadLikes]),
   );
+
+  const openFigure = (figure: Figure) => {
+    setSelected(figure);
+    setLikeCount(0);
+    void api
+      .figureLikeCount(figure.id)
+      .then((res) => setLikeCount(res.like_count))
+      .catch(() => setLikeCount(0));
+  };
 
   const scopedBlocks = useMemo(() => {
     return blocks.filter((b) => {
@@ -288,6 +305,32 @@ export function BrandCollectionScreen() {
       wishlist: next.wishlist,
       trade_qty: next.trade_qty,
     });
+  };
+
+  const applyLike = async (figure: Figure, liked: boolean) => {
+    try {
+      const count = await setLiked(figure.id, liked);
+      if (selected?.id === figure.id && typeof count === "number") setLikeCount(count);
+    } catch (e: unknown) {
+      const message = e instanceof Error ? e.message : t("connectionError");
+      Alert.alert(t("error"), message);
+    }
+  };
+
+  const requestLike = async (figure: Figure) => {
+    const next = !isLiked(figure.id);
+    if (next && !(await hasSeenLikeHint())) {
+      setHintFigure(figure);
+      return;
+    }
+    await applyLike(figure, next);
+  };
+
+  const confirmLikeHint = async () => {
+    const figure = hintFigure;
+    setHintFigure(null);
+    await markLikeHintSeen();
+    if (figure) await applyLike(figure, true);
   };
 
   const saveSheet = async (next: {
@@ -470,8 +513,10 @@ export function BrandCollectionScreen() {
                 wishlist={!!entryMap[fig.id]?.wishlist}
                 tradeQty={entryMap[fig.id]?.trade_qty || 0}
                 selected={selected?.id === fig.id}
+                liked={Boolean(likedIds[fig.id])}
+                onToggleLike={() => void requestLike(fig)}
                 onToggleOwned={() => toggleOwnedQuick(fig)}
-                onPress={() => setSelected(fig)}
+                onPress={() => openFigure(fig)}
               />
             ))}
             {item.figures.length === 2 ? <View style={{ width: "31.5%" }} /> : null}
@@ -496,9 +541,13 @@ export function BrandCollectionScreen() {
         initialOwned={selected ? entryMap[selected.id]?.owned_qty || 0 : 0}
         initialWishlist={selected ? !!entryMap[selected.id]?.wishlist : false}
         initialTrade={selected ? entryMap[selected.id]?.trade_qty || 0 : 0}
+        liked={selected ? Boolean(likedIds[selected.id]) : false}
+        likeCount={likeCount}
+        onToggleLike={selected ? () => void requestLike(selected) : undefined}
         onClose={() => setSelected(null)}
         onSave={saveSheet}
       />
+      <LikeHintModal visible={!!hintFigure} onConfirm={() => void confirmLikeHint()} />
     </Screen>
   );
 }

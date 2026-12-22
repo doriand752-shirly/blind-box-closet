@@ -26,6 +26,13 @@ export const LIVE_BRAND_SLUGS = [
   "lulu",
   "sylvanian",
   "nanci",
+  "hacipupu",
+  "zsiga",
+  "polar",
+  "ribodiary",
+  "sweet-bean",
+  "duckoo",
+  "chaka",
 ] as const;
 export const COMING_SOON_SLUGS = [] as const;
 

@@ -2,7 +2,7 @@
   "expo": {
     "name": "Blind Box Closet",
     "slug": "blind-box-closet",
-    "version": "1.1.11",
+    "version": "1.1.12",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "47",
+      "buildNumber": "48",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
@@ -41,7 +41,7 @@
     },
     "android": {
       "package": "com.blindboxcloset.app",
-      "versionCode": 30,
+      "versionCode": 31,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#F6EFE1"
@@ -80,7 +80,7 @@
           "androidAppId": "ca-app-pub-3940256099942544~3347511713",
           "iosAppId": "ca-app-pub-5892183761290562~1218912891",
           "delayAppMeasurementInit": true,
-          "userTrackingUsageDescription": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Actus.",
+          "userTrackingUsageDescription": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Communauté.",
           "skAdNetworkItems": [
             "cstr6suwn9.skadnetwork",
             "4fzdc2evr5.skadnetwork",
@@ -138,7 +138,7 @@
       [
         "expo-tracking-transparency",
         {
-          "userTrackingPermission": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Actus."
+          "userTrackingPermission": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Communauté."
         }
       ]
     ],

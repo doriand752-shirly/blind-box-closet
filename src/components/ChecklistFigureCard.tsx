@@ -4,7 +4,7 @@ import * as Haptics from "expo-haptics";
 import { AppIcon } from "./icons/AppIcon";
 import { SoftPressable } from "./ui/SoftPressable";
 import { FigureImage } from "./FigureImage";
-import { colors, fonts, radius, space, type } from "../theme";
+import { brand, colors, fonts, radius, space, type } from "../theme";
 import type { Figure } from "../types/models";
 
 type Props = {
@@ -17,6 +17,8 @@ type Props = {
   onPress?: () => void;
   onToggleOwned?: () => void;
   hideCheck?: boolean;
+  liked?: boolean;
+  onToggleLike?: () => void;
   /** Take the whole width of the parent cell instead of a third of the row. */
   fill?: boolean;
 };
@@ -31,6 +33,8 @@ export function ChecklistFigureCard({
   onPress,
   onToggleOwned,
   hideCheck,
+  liked = false,
+  onToggleLike,
   fill,
 }: Props) {
   const owned = ownedQty > 0;
@@ -69,6 +73,29 @@ export function ChecklistFigureCard({
             ) : null}
           </SoftPressable>
         )}
+
+        {onToggleLike ? (
+          <SoftPressable
+            style={styles.heart}
+            scaleTo={0.9}
+            onPress={() => {
+              Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => undefined);
+              onToggleLike();
+            }}
+            hitSlop={10}
+            accessibilityRole="button"
+            accessibilityLabel={figure.name_en}
+            accessibilityState={{ selected: liked }}
+          >
+            <AppIcon
+              name="heart"
+              size={14}
+              color={liked ? brand.blushDeep : colors.textDim}
+              filled={liked}
+              strokeWidth={1.8}
+            />
+          </SoftPressable>
+        ) : null}
 
         <FigureImage
           uri={figure.image_url}
@@ -145,6 +172,18 @@ const styles = StyleSheet.create({
     paddingVertical: 1,
   },
   secretText: { color: colors.white, fontSize: 9, fontFamily: fonts.extrabold },
+  heart: {
+    position: "absolute",
+    right: 6,
+    bottom: 6,
+    zIndex: 2,
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    backgroundColor: "rgba(255,255,255,0.92)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
   name: {
     ...type.micro,
     color: colors.text,

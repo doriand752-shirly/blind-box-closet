@@ -10,8 +10,9 @@ import {
   View,
 } from "react-native";
 import { Image } from "expo-image";
-import { useFocusEffect } from "@react-navigation/native";
+import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { FeedBanner } from "../components/FeedBanner";
+import { FigureImage } from "../components/FigureImage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
@@ -23,11 +24,13 @@ import { api } from "../services/api";
 import { rowsWithAds } from "../services/adSlots";
 import { AD_UNITS } from "../services/adUnits";
 import { colors, fonts, radius, space, surface, type } from "../theme";
-import type { ActivityComment, ActivityPost } from "../types/models";
+import type { ActivityComment, ActivityPost, RankedFigure } from "../types/models";
 
 type FeedRow =
   | { key: string; kind: "post"; post: ActivityPost }
   | { key: string; kind: "ad" };
+
+const PREVIEW_POSTS = 5;
 
 function buildRows(posts: ActivityPost[], showAds: boolean): FeedRow[] {
   if (!showAds) return posts.map((post) => ({ key: post.id, kind: "post", post }));
@@ -46,11 +49,16 @@ function personName(
 }
 
 export function NewsScreen() {
+  const navigation = useNavigation<any>();
   const { t, locale } = useLocale();
   const { token, isGuest, user, refreshMe } = useAuth();
   const showAds = useShowAds();
+  const signedIn = Boolean(token) && !isGuest;
   const [scope, setScope] = useState<"all" | "friends">("all");
   const [posts, setPosts] = useState<ActivityPost[]>([]);
+  const [showAllPosts, setShowAllPosts] = useState(false);
+  const [mostLiked, setMostLiked] = useState<RankedFigure[]>([]);
+  const [mostOwned, setMostOwned] = useState<RankedFigure[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -66,16 +74,17 @@ export function NewsScreen() {
 
   const load = useCallback(
     async (soft = false) => {
-      if (!token || isGuest) {
-        setPosts([]);
-        setLoading(false);
-        setRefreshing(false);
-        return;
-      }
       if (soft) setRefreshing(true);
       else setLoading(true);
       setError(null);
       try {
+        const rankings = await api.communityRankings();
+        setMostLiked(rankings.most_liked);
+        setMostOwned(rankings.most_owned);
+        if (!token || isGuest) {
+          setPosts([]);
+          return;
+        }
         const res = await api.activity(token, scope);
         setPosts(res.posts);
       } catch (e: unknown) {
@@ -96,10 +105,22 @@ export function NewsScreen() {
     }, [load, token, isGuest, refreshMe]),
   );
 
+  const visiblePosts = showAllPosts ? posts : posts.slice(0, PREVIEW_POSTS);
   const rows = useMemo(
-    () => buildRows(posts, showAds),
-    [posts, showAds],
+    () => (signedIn ? buildRows(visiblePosts, showAds) : []),
+    [signedIn, visiblePosts, showAds],
   );
+
+  const openFigure = (figure: RankedFigure) => {
+    navigation.navigate("CollectionsTab", {
+      screen: "BrandCollection",
+      params: {
+        brandSlug: figure.brand_slug,
+        focusSeriesId: figure.series_id,
+        initialQuery: figure.name_en,
+      },
+    });
+  };
 
   const publish = async () => {
     if (!token || publishing || draft.trim().length < 2) return;
@@ -161,18 +182,6 @@ export function NewsScreen() {
     }
   };
 
-  if (isGuest || !token) {
-    return (
-      <Screen>
-        <View style={styles.header}>
-          <Text style={styles.title}>{t("news")}</Text>
-          <Text style={styles.subtitle}>{t("newsSubtitle")}</Text>
-        </View>
-        <EmptyState title={t("newsLogin")} />
-      </Screen>
-    );
-  }
-
   const formatWhen = (iso: string) => {
     const date = new Date(iso);
     if (Number.isNaN(date.getTime())) return "";
@@ -199,6 +208,8 @@ export function NewsScreen() {
     return post.body || "";
   };
 
+  const podium = mostLiked.slice(0, 3);
+
   return (
     <Screen>
       <FlatList
@@ -215,17 +226,55 @@ export function NewsScreen() {
               <Text style={styles.title}>{t("news")}</Text>
               <Text style={styles.subtitle}>{t("newsSubtitle")}</Text>
             </View>
-            <View style={styles.filter}>
-              <SegmentedControl
-                value={scope}
-                onChange={setScope}
-                options={[
-                  { key: "all", label: t("newsEveryone") },
-                  { key: "friends", label: t("newsFriends") },
-                ]}
-              />
-            </View>
-            {user?.is_admin ? (
+
+            <Text style={styles.sectionTitle}>{t("communityMostLiked")}</Text>
+            {loading && !podium.length ? (
+              <ActivityIndicator color={colors.progressActive} style={{ marginVertical: 16 }} />
+            ) : podium.length ? (
+              <View style={styles.podium}>
+                {podium.map((figure, index) => (
+                  <SoftPressable
+                    key={figure.figure_id}
+                    style={styles.podiumItem}
+                    onPress={() => openFigure(figure)}
+                    accessibilityRole="button"
+                    accessibilityLabel={figure.name_en}
+                  >
+                    <Text style={styles.podiumRank}>{index + 1}</Text>
+                    <FigureImage
+                      uri={figure.image_url}
+                      brandSlug={figure.brand_slug}
+                      style={styles.podiumImage}
+                    />
+                    <Text style={styles.podiumCount}>
+                      {t("communityLikedCount", { count: figure.like_count || 0 })}
+                    </Text>
+                    <Text style={styles.podiumName} numberOfLines={2}>
+                      {figure.name_en}
+                    </Text>
+                  </SoftPressable>
+                ))}
+              </View>
+            ) : null}
+
+            <Text style={styles.sectionTitle}>{t("communityLatest")}</Text>
+            {signedIn ? (
+              <View style={styles.filter}>
+                <SegmentedControl
+                  value={scope}
+                  onChange={setScope}
+                  options={[
+                    { key: "all", label: t("newsEveryone") },
+                    { key: "friends", label: t("newsFriends") },
+                  ]}
+                />
+              </View>
+            ) : (
+              <View style={styles.guestNews}>
+                <Text style={styles.guestNewsText}>{t("newsLogin")}</Text>
+              </View>
+            )}
+            {signedIn && user?.is_admin ? (
               <View style={styles.composer}>
                 <TextInput
                   style={styles.input}
@@ -259,18 +308,88 @@ export function NewsScreen() {
                 </SoftPressable>
               </View>
             ) : null}
-            {loading && !posts.length ? (
+            {signedIn && loading && !posts.length ? (
               <ActivityIndicator color={colors.progressActive} style={{ marginTop: 24 }} />
             ) : null}
           </View>
         }
         ListEmptyComponent={
-          loading ? undefined : (
-            <EmptyState
-              title={t("newsEmpty")}
-              subtitle={t("newsEmptyBody")}
-            />
-          )
+          signedIn && !loading ? (
+            <EmptyState title={t("newsEmpty")} subtitle={t("newsEmptyBody")} />
+          ) : undefined
+        }
+        ListFooterComponent={
+          <View>
+            {signedIn && !showAllPosts && posts.length > PREVIEW_POSTS ? (
+              <SoftPressable
+                onPress={() => setShowAllPosts(true)}
+                accessibilityRole="button"
+                accessibilityLabel={t("communitySeeMore")}
+                style={styles.seeMore}
+              >
+                <Text style={styles.link}>{t("communitySeeMore")}</Text>
+              </SoftPressable>
+            ) : null}
+
+            <Text style={styles.sectionTitle}>{t("communityFigures")}</Text>
+            <Text style={styles.listTitle}>{t("communityLikedList")}</Text>
+            {mostLiked.map((figure, index) => (
+              <SoftPressable
+                key={`liked-${figure.figure_id}`}
+                style={styles.rankRow}
+                onPress={() => openFigure(figure)}
+                accessibilityRole="button"
+                accessibilityLabel={figure.name_en}
+              >
+                <Text style={styles.rankIndex}>{index + 1}</Text>
+                <FigureImage
+                  uri={figure.image_url}
+                  brandSlug={figure.brand_slug}
+                  style={styles.rankImage}
+                />
+                <View style={{ flex: 1 }}>
+                  <Text style={styles.rankName} numberOfLines={1}>
+                    {figure.name_en}
+                  </Text>
+                  <Text style={styles.rankMeta} numberOfLines={1}>
+                    {figure.brand_name}
+                  </Text>
+                </View>
+                <Text style={styles.rankCount}>
+                  {t("communityLikedCount", { count: figure.like_count || 0 })}
+                </Text>
+              </SoftPressable>
+            ))}
+
+            <Text style={styles.listTitle}>{t("communityMostOwned")}</Text>
+            {mostOwned.map((figure, index) => (
+              <SoftPressable
+                key={`owned-${figure.figure_id}`}
+                style={styles.rankRow}
+                onPress={() => openFigure(figure)}
+                accessibilityRole="button"
+                accessibilityLabel={figure.name_en}
+              >
+                <Text style={styles.rankIndex}>{index + 1}</Text>
+                <FigureImage
+                  uri={figure.image_url}
+                  brandSlug={figure.brand_slug}
+                  style={styles.rankImage}
+                />
+                <View style={{ flex: 1 }}>
+                  <Text style={styles.rankName} numberOfLines={1}>
+                    {figure.name_en}
+                  </Text>
+                  <Text style={styles.rankMeta} numberOfLines={1}>
+                    {figure.brand_name}
+                  </Text>
+                </View>
+                <Text style={styles.rankCount}>
+                  {t("communityOwnedCount", { count: figure.owned_count || 0 })}
+                </Text>
+              </SoftPressable>
+            ))}
+          </View>
         }
         renderItem={({ item }) => {
           if (item.kind === "ad") return <FeedBanner unitId={AD_UNITS.news} />;
@@ -368,7 +487,45 @@ const styles = StyleSheet.create({
   header: { paddingHorizontal: space.xl, paddingTop: space.md, marginBottom: space.md },
   title: { ...type.title, color: colors.text },
   subtitle: { ...type.caption, color: colors.textMuted, marginTop: 4 },
+  sectionTitle: {
+    ...type.display,
+    color: colors.text,
+    paddingHorizontal: space.xl,
+    marginTop: space.md,
+    marginBottom: space.sm,
+  },
+  listTitle: {
+    ...type.bodyStrong,
+    color: colors.text,
+    paddingHorizontal: space.xl,
+    marginTop: space.sm,
+    marginBottom: space.sm,
+  },
+  podium: {
+    flexDirection: "row",
+    gap: 10,
+    paddingHorizontal: space.xl,
+    marginBottom: space.md,
+  },
+  podiumItem: {
+    flex: 1,
+    maxWidth: "32%",
+    ...surface.card,
+    padding: 10,
+    alignItems: "center",
+  },
+  podiumRank: { ...type.caption, color: colors.textMuted, marginBottom: 6 },
+  podiumImage: {
+    width: 88,
+    height: 88,
+    borderRadius: radius.md,
+    backgroundColor: colors.figureTile,
+  },
+  podiumCount: { ...type.bodyStrong, color: colors.text, marginTop: 8 },
+  podiumName: { ...type.micro, color: colors.textMuted, textAlign: "center", marginTop: 2 },
   filter: { paddingHorizontal: space.xl, marginBottom: space.md },
+  guestNews: { paddingHorizontal: space.xl, marginBottom: space.md },
+  guestNewsText: { ...type.body, color: colors.textMuted },
   composer: { paddingHorizontal: space.xl, marginBottom: space.md },
   input: {
     backgroundColor: colors.bgElevated,
@@ -394,6 +551,26 @@ const styles = StyleSheet.create({
   errorBox: { paddingHorizontal: space.xl, marginBottom: space.md },
   error: { color: colors.danger, fontFamily: fonts.semibold },
   link: { color: colors.mintDeep, fontFamily: fonts.bold, marginTop: 8 },
+  seeMore: { paddingHorizontal: space.xl, marginBottom: space.md },
+  rankRow: {
+    marginHorizontal: space.xl,
+    marginBottom: space.sm,
+    ...surface.card,
+    padding: 10,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+  },
+  rankIndex: { ...type.bodyStrong, color: colors.textMuted, width: 28 },
+  rankImage: {
+    width: 48,
+    height: 48,
+    borderRadius: radius.md,
+    backgroundColor: colors.figureTile,
+  },
+  rankName: { ...type.bodyStrong, color: colors.text },
+  rankMeta: { ...type.caption, color: colors.textMuted, marginTop: 2 },
+  rankCount: { ...type.bodyStrong, color: colors.text },
   card: {
     marginHorizontal: space.xl,
     marginBottom: space.md,

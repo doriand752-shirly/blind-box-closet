@@ -53,7 +53,7 @@ type SearchHit = {
   query?: string;
 };
 
-const APP_VERSION = Constants.expoConfig?.version || "1.1.11";
+const APP_VERSION = Constants.expoConfig?.version || "1.1.12";
 
 export function CollectionsScreen() {
   const navigation = useNavigation<any>();

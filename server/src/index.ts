@@ -14,6 +14,9 @@ import {
   requireUser,
   signAppToken,
 } from "./auth";
+import { recordCollectionActivity } from "./activity";
+import { mergeInstallLikes, registerLikeRoutes } from "./likes";
+import { registerSocialRoutes } from "./socialRoutes";
 
 const PORT = Number(process.env.PORT || 8787);
 const HOST = process.env.HOST || "0.0.0.0";
@@ -54,6 +57,26 @@ async function main() {
 
   app.get("/health", async () => ({ ok: true, service: "blind-box-closet" }));
 
+  // Light in-memory throttle for auth brute-force (per IP).
+  const authHits = new Map<string, { n: number; reset: number }>();
+  function allowAuthAttempt(ip: string, limit = 30, windowMs = 60_000) {
+    const now = Date.now();
+    const row = authHits.get(ip);
+    if (!row || row.reset < now) {
+      authHits.set(ip, { n: 1, reset: now + windowMs });
+      return true;
+    }
+    row.n += 1;
+    return row.n <= limit;
+  }
+  function clientIp(request: { ip?: string; headers: Record<string, unknown> }) {
+    const forwarded = request.headers["x-forwarded-for"];
+    if (typeof forwarded === "string" && forwarded.trim()) {
+      return forwarded.split(",")[0].trim();
+    }
+    return request.ip || "unknown";
+  }
+
   app.post("/auth/apple", async (_request, reply) =>
     reply.code(410).send({ error: "Sign in with Apple is not available" }),
   );
@@ -64,10 +87,14 @@ async function main() {
       password?: string;
       username?: string;
       displayName?: string | null;
+      installId?: string;
     };
   }>("/auth/register", async (request, reply) => {
     try {
-      const { email, password, username, displayName } = request.body || {};
+      if (!allowAuthAttempt(clientIp(request))) {
+        return reply.code(429).send({ error: "Too many attempts, try again later" });
+      }
+      const { email, password, username, displayName, installId } = request.body || {};
       if (!email || !password || !username) {
         return reply
           .code(400)
@@ -79,6 +106,7 @@ async function main() {
         username,
         displayName,
       });
+      if (installId) await mergeInstallLikes(user.id, String(installId));
       const token = await signAppToken(user);
       return { token, user };
     } catch (e: any) {
@@ -87,14 +115,18 @@ async function main() {
   });
 
   app.post<{
-    Body: { email?: string; password?: string };
+    Body: { email?: string; password?: string; installId?: string };
   }>("/auth/login", async (request, reply) => {
     try {
-      const { email, password } = request.body || {};
+      if (!allowAuthAttempt(clientIp(request))) {
+        return reply.code(429).send({ error: "Too many attempts, try again later" });
+      }
+      const { email, password, installId } = request.body || {};
       if (!email || !password) {
         return reply.code(400).send({ error: "email and password required" });
       }
       const user = await loginEmailUser({ email, password });
+      if (installId) await mergeInstallLikes(user.id, String(installId));
       const token = await signAppToken(user);
       return { token, user };
     } catch (e: any) {
@@ -269,6 +301,56 @@ async function main() {
     return { figures: result.rows };
   });
 
+  app.get<{
+    Querystring: { q?: string; brands?: string };
+  }>("/catalog/search", async (request) => {
+    const raw = String(request.query.q || "").trim().slice(0, 80);
+    const slugs = String(request.query.brands || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .slice(0, 40);
+    if (raw.length < 2) return { series: [], figures: [] };
+    const like = `%${raw.replace(/[%_]/g, "")}%`;
+    const params: unknown[] = [like];
+    let brandFilter = "";
+    if (slugs.length) {
+      params.push(slugs);
+      brandFilter = ` AND b.slug = ANY($${params.length}::text[])`;
+    }
+    const series = await query(
+      `SELECT s.id, s.name_en, s.product_form, s.cover_image_url,
+              b.slug AS brand_slug, b.name AS brand_name,
+              (SELECT f.image_url FROM figures f
+                WHERE f.series_id = s.id AND f.image_url IS NOT NULL
+                ORDER BY f.sort_order LIMIT 1) AS image_url
+       FROM series s
+       JOIN brands b ON b.id = s.brand_id
+       WHERE b.status = 'live'
+         AND (s.name_en ILIKE $1 OR COALESCE(s.name_ja, '') ILIKE $1)
+         ${brandFilter}
+       ORDER BY b.name, s.sort_order
+       LIMIT 20`,
+      params,
+    );
+    const figures = await query(
+      `SELECT f.id, f.name_en, f.image_url, f.series_id,
+              s.name_en AS series_name, s.product_form,
+              b.slug AS brand_slug, b.name AS brand_name
+       FROM figures f
+       JOIN series s ON s.id = f.series_id
+       JOIN brands b ON b.id = s.brand_id
+       WHERE b.status = 'live'
+         AND (f.name_en ILIKE $1 OR COALESCE(f.name_ja, '') ILIKE $1)
+         AND NOT (s.name_en ILIKE $1 OR COALESCE(s.name_ja, '') ILIKE $1)
+         ${brandFilter}
+       ORDER BY b.name, s.sort_order, f.sort_order
+       LIMIT 20`,
+      params,
+    );
+    return { series: series.rows, figures: figures.rows };
+  });
+
   app.get("/me/collection", async (request, reply) => {
     try {
       const user = await requireUser(request);
@@ -329,20 +411,35 @@ async function main() {
       wishlist?: boolean;
       trade_qty?: number;
       notes?: string | null;
+      emitActivity?: boolean;
     };
   }>("/me/collection", async (request, reply) => {
     try {
       const user = await requireUser(request);
+      const body = request.body || {};
       const {
         figureId,
         owned_qty = 0,
         wishlist = false,
         trade_qty = 0,
         notes = null,
-      } = request.body || {};
+      } = body;
       if (!figureId) return reply.code(400).send({ error: "figureId required" });
 
-      if (owned_qty <= 0 && !wishlist && trade_qty <= 0 && !notes) {
+      const emitActivity = body.emitActivity === true;
+      let prev: { owned_qty: number; trade_qty: number } | null = null;
+      if (emitActivity) {
+        const prevRes = await query<{ owned_qty: number; trade_qty: number }>(
+          `SELECT owned_qty, trade_qty FROM user_figures WHERE user_id = $1 AND figure_id = $2`,
+          [user.id, figureId],
+        );
+        prev = prevRes.rows[0] || null;
+      }
+
+      const nextOwned = Math.max(0, Number(owned_qty) || 0);
+      const nextTrade = Math.max(0, Number(trade_qty) || 0);
+
+      if (nextOwned <= 0 && !wishlist && nextTrade <= 0 && !notes) {
         await query(
           `DELETE FROM user_figures WHERE user_id = $1 AND figure_id = $2`,
           [user.id, figureId],
@@ -360,15 +457,14 @@ async function main() {
            notes = EXCLUDED.notes,
            updated_at = now()
          RETURNING *`,
-        [
-          user.id,
-          figureId,
-          Math.max(0, owned_qty),
-          wishlist,
-          Math.max(0, trade_qty),
-          notes,
-        ],
+        [user.id, figureId, nextOwned, wishlist, nextTrade, notes],
       );
+      if (emitActivity) {
+        await recordCollectionActivity(user.id, figureId, prev, {
+          owned_qty: nextOwned,
+          trade_qty: nextTrade,
+        });
+      }
       return { item: result.rows[0] };
     } catch (e: any) {
       return reply.code(errorStatus(e)).send({ error: e.message });
@@ -964,6 +1060,9 @@ async function main() {
       return reply.code(e.statusCode || 400).send({ error: e.message });
     }
   });
+
+  registerSocialRoutes(app);
+  registerLikeRoutes(app);
 
   await app.listen({ port: PORT, host: HOST });
   app.log.info(`Blind Box Closet API on ${HOST}:${PORT}`);
