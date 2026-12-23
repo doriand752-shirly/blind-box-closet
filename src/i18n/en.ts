@@ -176,6 +176,8 @@ export const en: Dictionary = {
   newsNoComments: "No comments yet",
   newsAdLabel: "Sponsored",
   closeAd: "Close ad",
+  adFreeShort: "7 days without ads",
+  adFreeWatch: "Watch an ad",
   adFreeOffer: "7 days without ads",
   adFreeOfferHint: "Watch an ad to hide ads for 7 days.",
   adFreeLoading: "Loading ad…",

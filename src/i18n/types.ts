@@ -171,6 +171,8 @@ export type TranslationKey =
   | "newsNoComments"
   | "newsAdLabel"
   | "closeAd"
+  | "adFreeShort"
+  | "adFreeWatch"
   | "adFreeOffer"
   | "adFreeOfferHint"
   | "adFreeLoading"

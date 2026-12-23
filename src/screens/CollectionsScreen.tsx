@@ -11,6 +11,7 @@ import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import Constants from "expo-constants";
 import { AppIcon } from "../components/icons/AppIcon";
 import { BrandHeroCard } from "../components/BrandHeroCard";
+import { HomeAdFreeChip } from "../components/HomeAdFreeChip";
 import { FigureImage } from "../components/FigureImage";
 import { WhatsNewModal } from "../components/WhatsNewModal";
 import { EmptyState } from "../components/ui/EmptyState";
@@ -290,6 +291,7 @@ export function CollectionsScreen() {
             </SoftPressable>
           </View>
         </View>
+        <HomeAdFreeChip />
         <SearchField
           value={query}
           onChangeText={setQuery}
@@ -402,7 +404,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     gap: space.md,
-    marginBottom: space.md,
+    marginBottom: space.sm,
   },
   title: { ...type.title, color: colors.text, flex: 1 },
   titleActions: { flexDirection: "row", alignItems: "center", gap: space.sm },
