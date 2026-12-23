@@ -214,6 +214,14 @@ export function WishlistScreen() {
                 </Text>
                 <SoftPressable
                   style={styles.detailBtn}
+                  onPress={() => void requestLike(selected)}
+                  accessibilityRole="button"
+                  accessibilityLabel={t("like")}
+                >
+                  <Text style={styles.detailBtnText}>{t("like")}</Text>
+                </SoftPressable>
+                <SoftPressable
+                  style={styles.detailBtn}
                   onPress={() => openFigure(selected)}
                   accessibilityRole="button"
                   accessibilityLabel={t("openInCollection")}

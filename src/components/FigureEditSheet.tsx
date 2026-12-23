@@ -20,6 +20,8 @@ type Props = {
   onToggleLike?: () => void;
   onClose: () => void;
   onSave: (next: { owned_qty: number; trade_qty: number }) => void;
+  /** Keep the editor inside the current pane instead of a window-wide sheet. */
+  inline?: boolean;
 };
 
 type InnerProps = {
@@ -32,6 +34,7 @@ type InnerProps = {
   onToggleLike?: () => void;
   onClose: () => void;
   onSave: (next: { owned_qty: number; trade_qty: number }) => void;
+  pane?: boolean;
 };
 
 function FigureEditSheetInner({
@@ -44,6 +47,7 @@ function FigureEditSheetInner({
   onToggleLike,
   onClose,
   onSave,
+  pane = false,
 }: InnerProps) {
   const insets = useSafeAreaInsets();
   const { t } = useLocale();
@@ -61,9 +65,9 @@ function FigureEditSheetInner({
       style={[
         styles.sheet,
         {
-          paddingBottom: Math.max(insets.bottom, 20) + 8,
-          paddingLeft: Math.max(insets.left, space.xl),
-          paddingRight: Math.max(insets.right, space.xl),
+          paddingBottom: pane ? space.lg : Math.max(insets.bottom, 20) + 8,
+          paddingLeft: pane ? space.xl : Math.max(insets.left, space.xl),
+          paddingRight: pane ? space.xl : Math.max(insets.right, space.xl),
         },
       ]}
     >
@@ -174,25 +178,39 @@ export function FigureEditSheet({
   onToggleLike,
   onClose,
   onSave,
+  inline = false,
 }: Props) {
+  const body = figure ? (
+    <FigureEditSheetInner
+      key={`${figure.id}-${visible ? "open" : "closed"}-${initialOwned}-${initialTrade}`}
+      figure={figure}
+      seriesName={seriesName}
+      initialOwned={initialOwned}
+      initialTrade={initialTrade}
+      liked={liked}
+      likeCount={likeCount}
+      onToggleLike={onToggleLike}
+      onClose={onClose}
+      onSave={onSave}
+      pane={inline}
+    />
+  ) : null;
+
+  if (inline) {
+    if (!visible || !figure) return null;
+    return (
+      <View style={styles.inlineRoot}>
+        <Pressable style={styles.backdrop} onPress={onClose} />
+        {body}
+      </View>
+    );
+  }
+
   return (
     <Modal visible={visible} animationType="slide" transparent onRequestClose={onClose}>
       <View style={styles.modalRoot}>
         <Pressable style={styles.backdrop} onPress={onClose} />
-        {figure ? (
-          <FigureEditSheetInner
-            key={`${figure.id}-${visible ? "open" : "closed"}-${initialOwned}-${initialTrade}`}
-            figure={figure}
-            seriesName={seriesName}
-            initialOwned={initialOwned}
-            initialTrade={initialTrade}
-            liked={liked}
-            likeCount={likeCount}
-            onToggleLike={onToggleLike}
-            onClose={onClose}
-            onSave={onSave}
-          />
-        ) : null}
+        {body}
       </View>
     </Modal>
   );
@@ -200,6 +218,11 @@ export function FigureEditSheet({
 
 const styles = StyleSheet.create({
   modalRoot: { flex: 1, justifyContent: "flex-end" },
+  inlineRoot: {
+    ...StyleSheet.absoluteFill,
+    justifyContent: "flex-end",
+    zIndex: 4,
+  },
   backdrop: { ...StyleSheet.absoluteFill, backgroundColor: colors.overlay },
   sheet: {
     backgroundColor: colors.sheet,

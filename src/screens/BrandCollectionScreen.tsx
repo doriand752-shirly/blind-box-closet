@@ -97,7 +97,7 @@ export function BrandCollectionScreen({
 }: BrandCollectionProps = {}) {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
-  const { figureColumns } = useLayout();
+  const { figureColumns, split } = useLayout();
   const route =
     useRoute<
       RouteProp<
@@ -553,6 +553,7 @@ export function BrandCollectionScreen({
         onToggleLike={selected ? () => void requestLike(selected) : undefined}
         onClose={() => setSelected(null)}
         onSave={saveSheet}
+        inline={split}
       />
       <LikeHintModal visible={!!hintFigure} onConfirm={() => void confirmLikeHint()} />
     </Screen>
