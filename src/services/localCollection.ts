@@ -138,3 +138,25 @@ export async function localGetEntry(figureId: string) {
 export async function localGetMap() {
   return readMap();
 }
+
+export async function localWishlistFigureIds() {
+  const map = await readMap();
+  return Object.values(map)
+    .filter((entry) => entry.wishlist)
+    .map((entry) => entry.figure_id);
+}
+
+export async function localClearWishlistFlags() {
+  const map = await readMap();
+  let changed = false;
+  for (const [id, entry] of Object.entries(map)) {
+    if (!entry.wishlist) continue;
+    changed = true;
+    if (entry.owned_qty <= 0 && entry.trade_qty <= 0 && !entry.notes) {
+      delete map[id];
+    } else {
+      map[id] = { ...entry, wishlist: false };
+    }
+  }
+  if (changed) await writeMap(map);
+}

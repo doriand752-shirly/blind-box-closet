@@ -33,7 +33,7 @@ import {
   type NamedBrand,
   type SeenSeries,
 } from "../services/catalogNews";
-import { getBrandTheme, colors, fonts, radius, space, surface, type } from "../theme";
+import { brand, getBrandTheme, colors, fonts, radius, space, surface, type } from "../theme";
 import type { Brand } from "../types/models";
 
 type BrandProgress = {
@@ -278,7 +278,7 @@ export function CollectionsScreen() {
               accessibilityLabel={t("openWishlist")}
               hitSlop={8}
             >
-              <AppIcon name="heart" size={20} color={colors.wishlist} strokeWidth={2.2} />
+              <AppIcon name="heart" size={20} color={brand.blushDeep} strokeWidth={2.2} />
             </SoftPressable>
             <SoftPressable
               style={styles.addBtn}
@@ -412,7 +412,7 @@ const styles = StyleSheet.create({
     width: 38,
     height: 38,
     borderRadius: 19,
-    backgroundColor: colors.wishlistSoft,
+    backgroundColor: brand.blushWash,
     alignItems: "center",
     justifyContent: "center",
   },

@@ -14,33 +14,30 @@ type Props = {
   figure: Figure | null;
   seriesName?: string;
   initialOwned?: number;
-  initialWishlist?: boolean;
   initialTrade?: number;
   liked?: boolean;
   likeCount?: number;
   onToggleLike?: () => void;
   onClose: () => void;
-  onSave: (next: { owned_qty: number; wishlist: boolean; trade_qty: number }) => void;
+  onSave: (next: { owned_qty: number; trade_qty: number }) => void;
 };
 
 type InnerProps = {
   figure: Figure;
   seriesName?: string;
   initialOwned: number;
-  initialWishlist: boolean;
   initialTrade: number;
   liked: boolean;
   likeCount: number;
   onToggleLike?: () => void;
   onClose: () => void;
-  onSave: (next: { owned_qty: number; wishlist: boolean; trade_qty: number }) => void;
+  onSave: (next: { owned_qty: number; trade_qty: number }) => void;
 };
 
 function FigureEditSheetInner({
   figure,
   seriesName,
   initialOwned,
-  initialWishlist,
   initialTrade,
   liked,
   likeCount,
@@ -51,7 +48,6 @@ function FigureEditSheetInner({
   const insets = useSafeAreaInsets();
   const { t } = useLocale();
   const [owned, setOwned] = useState(initialOwned);
-  const [wishlist, setWishlist] = useState(initialWishlist);
   const [trade, setTrade] = useState(initialTrade);
 
   const bump = (kind: "owned" | "trade", delta: number) => {
@@ -89,15 +85,6 @@ function FigureEditSheetInner({
               <Text style={styles.badgeText}>{owned}</Text>
             </View>
           ) : null}
-        </SoftPressable>
-        <SoftPressable
-          style={[styles.chip, wishlist && styles.chipWish]}
-          onPress={() => {
-            Haptics.selectionAsync().catch(() => undefined);
-            setWishlist((w) => !w);
-          }}
-        >
-          <Text style={[styles.chipText, wishlist && styles.chipTextOn]}>{t("wishlist")}</Text>
         </SoftPressable>
         <SoftPressable
           style={[styles.chip, trade > 0 && styles.chipTrade]}
@@ -159,7 +146,7 @@ function FigureEditSheetInner({
           Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(
             () => undefined,
           );
-          onSave({ owned_qty: owned, wishlist, trade_qty: trade });
+          onSave({ owned_qty: owned, trade_qty: trade });
           onClose();
         }}
       />
@@ -172,7 +159,6 @@ export function FigureEditSheet({
   figure,
   seriesName,
   initialOwned = 0,
-  initialWishlist = false,
   initialTrade = 0,
   liked = false,
   likeCount = 0,
@@ -186,11 +172,10 @@ export function FigureEditSheet({
         <Pressable style={styles.backdrop} onPress={onClose} />
         {figure ? (
           <FigureEditSheetInner
-            key={`${figure.id}-${visible ? "open" : "closed"}-${initialOwned}-${initialWishlist}-${initialTrade}`}
+            key={`${figure.id}-${visible ? "open" : "closed"}-${initialOwned}-${initialTrade}`}
             figure={figure}
             seriesName={seriesName}
             initialOwned={initialOwned}
-            initialWishlist={initialWishlist}
             initialTrade={initialTrade}
             liked={liked}
             likeCount={likeCount}
@@ -243,7 +228,6 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   chipOwned: { backgroundColor: colors.mintDeep, borderColor: colors.mintDeep },
-  chipWish: { backgroundColor: colors.wishlist, borderColor: colors.wishlist },
   chipTrade: { backgroundColor: colors.trade, borderColor: colors.trade },
   chipText: { ...type.caption, color: colors.text },
   chipTextOn: { color: colors.white },

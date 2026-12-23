@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "51",
+      "buildNumber": "52",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
@@ -41,7 +41,7 @@
     },
     "android": {
       "package": "com.blindboxcloset.app",
-      "versionCode": 34,
+      "versionCode": 35,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#F6EFE1"

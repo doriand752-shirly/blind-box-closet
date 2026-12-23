@@ -15,7 +15,13 @@ import {
   signAppToken,
 } from "./auth";
 import { recordCollectionActivity } from "./activity";
-import { mergeInstallLikes, registerLikeRoutes } from "./likes";
+import {
+  likeFigureIds,
+  likedFigureIdsForUser,
+  mergeAccountWishlistLikes,
+  mergeInstallLikes,
+  registerLikeRoutes,
+} from "./likes";
 import { registerSocialRoutes } from "./socialRoutes";
 
 const PORT = Number(process.env.PORT || 8787);
@@ -45,6 +51,7 @@ const FIGURE_UUID =
 
 async function main() {
   await migrate();
+  await mergeAccountWishlistLikes();
   await app.register(cors, { origin: true });
   await app.register(multipart, {
     limits: { fileSize: 10 * 1024 * 1024 },
@@ -107,6 +114,7 @@ async function main() {
         displayName,
       });
       if (installId) await mergeInstallLikes(user.id, String(installId));
+      await mergeAccountWishlistLikes(user.id);
       const token = await signAppToken(user);
       return { token, user };
     } catch (e: any) {
@@ -127,6 +135,7 @@ async function main() {
       }
       const user = await loginEmailUser({ email, password });
       if (installId) await mergeInstallLikes(user.id, String(installId));
+      await mergeAccountWishlistLikes(user.id);
       const token = await signAppToken(user);
       return { token, user };
     } catch (e: any) {
@@ -459,6 +468,7 @@ async function main() {
          RETURNING *`,
         [user.id, figureId, nextOwned, wishlist, nextTrade, notes],
       );
+      if (wishlist) await likeFigureIds(user.id, null, [figureId]);
       if (emitActivity) {
         await recordCollectionActivity(user.id, figureId, prev, {
           owned_qty: nextOwned,
@@ -548,6 +558,9 @@ async function main() {
          RETURNING figure_id`,
         [user.id, JSON.stringify(rows)],
       );
+
+      const wished = rows.filter((row) => row.wishlist).map((row) => row.figure_id);
+      if (wished.length) await likeFigureIds(user.id, null, wished);
 
       return { ok: true, received: rows.length, written: result.rowCount ?? 0 };
     } catch (e: any) {
@@ -774,6 +787,7 @@ async function main() {
         if (!friend.rows[0]) {
           return reply.code(404).send({ error: "User not found" });
         }
+        await mergeAccountWishlistLikes(friendId);
         const items = await query(
           `SELECT uf.figure_id, uf.owned_qty, uf.wishlist, uf.trade_qty,
                   f.name_en, f.name_ja, f.image_url, f.is_secret, f.is_limited,
@@ -788,7 +802,28 @@ async function main() {
            ORDER BY b.name, s.sort_order, f.sort_order`,
           [friendId],
         );
-        return { user: friend.rows[0], items: items.rows };
+        const liked = await query(
+          `SELECT f.id AS figure_id, COALESCE(uf.owned_qty, 0) AS owned_qty,
+                  COALESCE(uf.wishlist, false) AS wishlist,
+                  COALESCE(uf.trade_qty, 0) AS trade_qty,
+                  f.name_en, f.name_ja, f.image_url, f.is_secret, f.is_limited,
+                  f.is_bonus, f.is_duo, s.id AS series_id, s.name_en AS series_name,
+                  s.slug AS series_slug, b.name AS brand_name, b.slug AS brand_slug
+           FROM figure_likes fl
+           JOIN figures f ON f.id = fl.figure_id
+           JOIN series s ON s.id = f.series_id
+           JOIN brands b ON b.id = s.brand_id
+           LEFT JOIN user_figures uf ON uf.user_id = fl.user_id AND uf.figure_id = fl.figure_id
+           WHERE fl.user_id = $1
+           ORDER BY b.name, s.sort_order, f.sort_order`,
+          [friendId],
+        );
+        return {
+          user: friend.rows[0],
+          items: items.rows,
+          liked_figure_ids: await likedFigureIdsForUser(friendId),
+          liked_items: liked.rows,
+        };
       } catch (e: any) {
         return reply.code(e.statusCode || 401).send({ error: e.message });
       }

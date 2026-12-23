@@ -45,7 +45,7 @@ if (Platform.OS === "android" && UIManager.setLayoutAnimationEnabledExperimental
   UIManager.setLayoutAnimationEnabledExperimental(true);
 }
 
-type Filter = "all" | "owned" | "trade" | "wishlist";
+type Filter = "all" | "owned" | "trade" | "liked";
 type Bucket = "main" | "extras";
 
 type SeriesBlock = {
@@ -200,8 +200,10 @@ export function BrandCollectionScreen() {
 
   useFocusEffect(
     useCallback(() => {
-      load();
-      void loadLikes();
+      void (async () => {
+        await loadLikes();
+        await load();
+      })();
     }, [load, loadLikes]),
   );
 
@@ -248,7 +250,7 @@ export function BrandCollectionScreen() {
           (isHippersSeries(b.series) && query.includes("hippers")));
       let figs = b.figures;
       if (filter === "owned") figs = figs.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0);
-      if (filter === "wishlist") figs = figs.filter((f) => entryMap[f.id]?.wishlist);
+      if (filter === "liked") figs = figs.filter((f) => Boolean(likedIds[f.id]));
       if (filter === "trade") figs = figs.filter((f) => (entryMap[f.id]?.trade_qty || 0) > 0);
       if (query && !seriesHit) {
         figs = figs.filter(
@@ -270,7 +272,7 @@ export function BrandCollectionScreen() {
       });
     }
     return result;
-  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly]);
+  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly, likedIds]);
 
   useEffect(() => {
     if (!focusToken) return;
@@ -333,18 +335,15 @@ export function BrandCollectionScreen() {
     if (figure) await applyLike(figure, true);
   };
 
-  const saveSheet = async (next: {
-    owned_qty: number;
-    wishlist: boolean;
-    trade_qty: number;
-  }) => {
+  const saveSheet = async (next: { owned_qty: number; trade_qty: number }) => {
     if (!selected) return;
+    const wishlist = !!entryMap[selected.id]?.wishlist;
     setEntryMap((m) => ({
       ...m,
       [selected.id]: {
         figure_id: selected.id,
         owned_qty: next.owned_qty,
-        wishlist: next.wishlist,
+        wishlist,
         trade_qty: next.trade_qty,
         notes: m[selected.id]?.notes ?? null,
       },
@@ -352,7 +351,7 @@ export function BrandCollectionScreen() {
     await upsert({
       figureId: selected.id,
       owned_qty: next.owned_qty,
-      wishlist: next.wishlist,
+      wishlist,
       trade_qty: next.trade_qty,
     });
   };
@@ -416,7 +415,7 @@ export function BrandCollectionScreen() {
             { key: "all", label: t("all") },
             { key: "owned", label: t("owned") },
             { key: "trade", label: t("trade") },
-            { key: "wishlist", label: t("wishlist") },
+            { key: "liked", label: t("wishlist") },
           ]}
         />
         {hasHippers ? (
@@ -510,7 +509,6 @@ export function BrandCollectionScreen() {
                 figure={fig}
                 brandSlug={brandSlug}
                 ownedQty={entryMap[fig.id]?.owned_qty || 0}
-                wishlist={!!entryMap[fig.id]?.wishlist}
                 tradeQty={entryMap[fig.id]?.trade_qty || 0}
                 selected={selected?.id === fig.id}
                 liked={Boolean(likedIds[fig.id])}
@@ -539,7 +537,6 @@ export function BrandCollectionScreen() {
             : undefined
         }
         initialOwned={selected ? entryMap[selected.id]?.owned_qty || 0 : 0}
-        initialWishlist={selected ? !!entryMap[selected.id]?.wishlist : false}
         initialTrade={selected ? entryMap[selected.id]?.trade_qty || 0 : 0}
         liked={selected ? Boolean(likedIds[selected.id]) : false}
         likeCount={likeCount}

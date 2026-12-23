@@ -13,7 +13,7 @@ type Props = {
   seriesName?: string;
   brandSlug?: string;
   ownedQty?: number;
-  wishlist?: boolean;
+  liked?: boolean;
   tradeQty?: number;
   onClose: () => void;
 };
@@ -24,7 +24,7 @@ export function FigurePreview({
   seriesName,
   brandSlug,
   ownedQty = 0,
-  wishlist,
+  liked,
   tradeQty = 0,
   onClose,
 }: Props) {
@@ -34,7 +34,7 @@ export function FigurePreview({
 
   const facts = [
     ownedQty > 0 ? `${t("owned")} ×${ownedQty}` : null,
-    wishlist ? t("wishlist") : null,
+    liked ? t("like") : null,
     tradeQty > 0 ? `${t("trade")} ×${tradeQty}` : null,
     figure.is_secret ? "Secret" : null,
   ].filter(Boolean);

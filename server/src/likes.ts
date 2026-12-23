@@ -61,6 +61,61 @@ export async function mergeInstallLikes(userId: string, installId: string) {
   await query(`DELETE FROM figure_likes WHERE install_id = $1`, [installId]);
 }
 
+/** Copy account wishlists into likes so the two lists become one. */
+export async function mergeAccountWishlistLikes(userId?: string) {
+  if (userId) {
+    await query(
+      `INSERT INTO figure_likes (figure_id, user_id)
+       SELECT figure_id, user_id
+       FROM user_figures
+       WHERE user_id = $1 AND wishlist = true
+       ON CONFLICT (user_id, figure_id) WHERE user_id IS NOT NULL DO NOTHING`,
+      [userId],
+    );
+    return;
+  }
+  await query(
+    `INSERT INTO figure_likes (figure_id, user_id)
+     SELECT figure_id, user_id
+     FROM user_figures
+     WHERE wishlist = true
+     ON CONFLICT (user_id, figure_id) WHERE user_id IS NOT NULL DO NOTHING`,
+  );
+}
+
+export async function likeFigureIds(
+  userId: string | null,
+  installId: string | null,
+  figureIds: string[],
+) {
+  const ids = [...new Set(figureIds.filter((id) => UUID_RE.test(id)))];
+  if (!ids.length) return;
+  if (userId) {
+    await query(
+      `INSERT INTO figure_likes (figure_id, user_id)
+       SELECT f.id, $1
+       FROM figures f
+       WHERE f.id = ANY($2::uuid[])
+       ON CONFLICT (user_id, figure_id) WHERE user_id IS NOT NULL DO NOTHING`,
+      [userId, ids],
+    );
+    return;
+  }
+  if (!installId) return;
+  await query(
+    `INSERT INTO figure_likes (figure_id, install_id)
+     SELECT f.id, $1
+     FROM figures f
+     WHERE f.id = ANY($2::uuid[])
+     ON CONFLICT (install_id, figure_id) WHERE install_id IS NOT NULL DO NOTHING`,
+    [installId, ids],
+  );
+}
+
+export async function likedFigureIdsForUser(userId: string) {
+  return likedFigureIds(userId, null);
+}
+
 async function resolveLiker(request: FastifyRequest, installRaw: unknown) {
   const user = await optionalUser(request);
   if (user) return { userId: user.id, installId: null as string | null };
@@ -128,6 +183,7 @@ export function registerLikeRoutes(app: FastifyInstance) {
       if (!user && !installId) {
         return reply.code(400).send({ error: "installId requis" });
       }
+      if (user) await mergeAccountWishlistLikes(user.id);
       return { figure_ids: await likedFigureIds(user?.id ?? null, installId) };
     } catch (e: any) {
       return reply.code(e.statusCode || 400).send({ error: e.message });
@@ -180,6 +236,27 @@ export function registerLikeRoutes(app: FastifyInstance) {
         like_count: await likeCount(figureId),
         figure_ids: await likedFigureIds(liker.userId, liker.installId),
       };
+    } catch (e: any) {
+      return reply.code(e.statusCode || 400).send({ error: e.message });
+    }
+  });
+
+  app.put<{
+    Body: { figureIds?: string[]; installId?: string };
+  }>("/likes/from-wishlist", async (request, reply) => {
+    try {
+      const liker = await resolveLiker(request, request.body?.installId);
+      const figureIds = Array.isArray(request.body?.figureIds) ? request.body.figureIds : [];
+      if (liker.userId) {
+        await mergeAccountWishlistLikes(liker.userId);
+        await query(
+          `UPDATE user_figures SET wishlist = false, updated_at = now()
+           WHERE user_id = $1 AND wishlist = true`,
+          [liker.userId],
+        );
+      }
+      await likeFigureIds(liker.userId, liker.installId, figureIds.map(String));
+      return { figure_ids: await likedFigureIds(liker.userId, liker.installId) };
     } catch (e: any) {
       return reply.code(e.statusCode || 400).send({ error: e.message });
     }

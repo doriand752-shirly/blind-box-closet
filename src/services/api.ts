@@ -108,6 +108,20 @@ export const api = {
     return request<{ figure_ids: string[] }>(`/likes${qs}`, { token: opts.token });
   },
 
+  mergeWishlistLikes: (opts: {
+    token?: string | null;
+    installId?: string | null;
+    figureIds: string[];
+  }) =>
+    request<{ figure_ids: string[] }>("/likes/from-wishlist", {
+      method: "PUT",
+      token: opts.token,
+      body: {
+        figureIds: opts.figureIds,
+        installId: opts.token ? undefined : opts.installId,
+      },
+    }),
+
   setLike: (opts: {
     token?: string | null;
     installId?: string | null;
@@ -306,10 +320,12 @@ export const api = {
     }),
 
   friendCollection: (token: string, friendUserId: string) =>
-    request<{ user: FriendUser; items: CollectionItem[] }>(
-      `/friends/${friendUserId}/collection`,
-      { token },
-    ),
+    request<{
+      user: FriendUser;
+      items: CollectionItem[];
+      liked_figure_ids?: string[];
+      liked_items?: CollectionItem[];
+    }>(`/friends/${friendUserId}/collection`, { token }),
 
   createBrand: (
     token: string,

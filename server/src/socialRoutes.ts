@@ -2,7 +2,7 @@ import type { FastifyInstance } from "fastify";
 import { USER_SELECT, requireAdmin, requireUser, type AuthUser } from "./auth";
 import { ACTIVITY_VISIBLE_SQL } from "./activity";
 import { query } from "./db";
-import { mergeInstallLikes } from "./likes";
+import { mergeAccountWishlistLikes, mergeInstallLikes } from "./likes";
 
 const UUID_RE =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -471,7 +471,10 @@ export function registerSocialRoutes(app: FastifyInstance) {
          user_id = COALESCE(app_installs.user_id, EXCLUDED.user_id)`,
       [installId, userId],
     );
-    if (userId) await mergeInstallLikes(userId, installId);
+    if (userId) {
+      await mergeInstallLikes(userId, installId);
+      await mergeAccountWishlistLikes(userId);
+    }
     return { ok: true };
   });
 }

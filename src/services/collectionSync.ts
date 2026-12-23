@@ -6,6 +6,7 @@ import {
   toSyncEntries,
   type SyncEntry,
 } from "./syncEntries";
+import { mergeLocalWishlistIntoLikes } from "./wishlistMerge";
 
 let generation = 0;
 let syncedToken: string | null = null;
@@ -68,6 +69,11 @@ async function pushIndividually(token: string, entries: SyncEntry[]): Promise<bo
 
 async function runSync(token: string): Promise<boolean> {
   try {
+    try {
+      await mergeLocalWishlistIntoLikes({ token });
+    } catch {
+      // Likes screens retry the wishlist merge if this pass fails.
+    }
     const entries = toSyncEntries(await localGetMap());
     if (!entries.length) return true;
     try {

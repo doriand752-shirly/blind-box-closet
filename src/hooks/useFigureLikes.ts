@@ -2,6 +2,8 @@ import { useCallback, useState } from "react";
 import { useAuth } from "../context/AuthContext";
 import { api } from "../services/api";
 import { getOrCreateInstallId } from "../services/installId";
+import { localGetEntry, localUpsert } from "../services/localCollection";
+import { mergeLocalWishlistIntoLikes } from "../services/wishlistMerge";
 
 export function useFigureLikes() {
   const { token, isGuest } = useAuth();
@@ -16,6 +18,11 @@ export function useFigureLikes() {
   const load = useCallback(async () => {
     try {
       const id = await identity();
+      try {
+        await mergeLocalWishlistIntoLikes(id);
+      } catch {
+        // Keep going with the likes we can already read; merge retries later.
+      }
       const res = await api.likes(id);
       const next: Record<string, true> = {};
       for (const figureId of res.figure_ids) next[figureId] = true;
@@ -35,6 +42,18 @@ export function useFigureLikes() {
       });
       try {
         const id = await identity();
+        if (!liked) {
+          const local = await localGetEntry(figureId);
+          if (local?.wishlist) {
+            await localUpsert({
+              figureId,
+              owned_qty: local.owned_qty,
+              wishlist: false,
+              trade_qty: local.trade_qty,
+              notes: local.notes,
+            });
+          }
+        }
         const res = await api.setLike({ ...id, figureId, liked });
         const next: Record<string, true> = {};
         for (const likedId of res.figure_ids) next[likedId] = true;
