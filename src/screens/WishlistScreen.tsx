@@ -21,7 +21,7 @@ import { useCollectionApi } from "../hooks/useCollectionApi";
 import { useFigureLikes } from "../hooks/useFigureLikes";
 import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
-import { api } from "../services/api";
+import { figureIdKey, loadCatalogFigures } from "../services/catalogIndex";
 import { hasSeenLikeHint, markLikeHintSeen } from "../services/likeHint";
 import { colors, fonts, radius, space, type } from "../theme";
 import type { CollectionItem, Figure } from "../types/models";
@@ -33,7 +33,7 @@ export function WishlistScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
   const { figureColumns, split } = useLayout();
-  const { loadCollection } = useCollectionApi();
+  const { loadCollection, getLocalMap } = useCollectionApi();
   const { likedIds, isLiked, load: loadLikes, setLiked } = useFigureLikes();
   const [figuresById, setFiguresById] = useState<Record<string, Figure>>({});
   const [ownedById, setOwnedById] = useState<Record<string, number>>({});
@@ -49,19 +49,26 @@ export function WishlistScreen() {
     setError(null);
     try {
       await loadLikes();
-      const [collection, catalog] = await Promise.all([
+      const [collection, figures, local] = await Promise.all([
         loadCollection(),
-        api.figures(),
+        loadCatalogFigures(),
+        getLocalMap(),
       ]);
       const byId: Record<string, Figure> = {};
-      for (const figure of catalog.figures) {
-        byId[figure.id] = figure;
+      for (const figure of figures) {
+        byId[figureIdKey(figure.id)] = figure;
       }
       const owned: Record<string, number> = {};
       const trade: Record<string, number> = {};
       for (const item of collection.items as CollectionItem[]) {
-        owned[item.figure_id] = item.owned_qty || 0;
-        trade[item.figure_id] = item.trade_qty || 0;
+        const id = figureIdKey(item.figure_id);
+        owned[id] = item.owned_qty || 0;
+        trade[id] = item.trade_qty || 0;
+      }
+      for (const [rawId, entry] of Object.entries(local)) {
+        const id = figureIdKey(rawId);
+        owned[id] = Math.max(owned[id] || 0, entry.owned_qty || 0);
+        trade[id] = Math.max(trade[id] || 0, entry.trade_qty || 0);
       }
       setFiguresById(byId);
       setOwnedById(owned);
@@ -72,7 +79,7 @@ export function WishlistScreen() {
     } finally {
       setLoading(false);
     }
-  }, [loadCollection, loadLikes, t]);
+  }, [getLocalMap, loadCollection, loadLikes, t]);
 
   useFocusEffect(
     useCallback(() => {
@@ -82,7 +89,7 @@ export function WishlistScreen() {
 
   const likedFigures = useMemo(() => {
     return Object.keys(likedIds)
-      .map((id) => figuresById[id])
+      .map((id) => figuresById[figureIdKey(id)])
       .filter((figure): figure is Figure => Boolean(figure))
       .sort((a, b) => {
         const brand = (a.brand_name || "").localeCompare(b.brand_name || "");
@@ -93,7 +100,7 @@ export function WishlistScreen() {
 
   const visible = useMemo(() => {
     return likedFigures.filter((figure) => {
-      const owned = (ownedById[figure.id] || 0) > 0;
+      const owned = (ownedById[figureIdKey(figure.id)] || 0) > 0;
       return bucket === "owned" ? owned : !owned;
     });
   }, [bucket, likedFigures, ownedById]);
@@ -181,8 +188,8 @@ export function WishlistScreen() {
                         key={figure.id}
                         figure={figure}
                         brandSlug={figure.brand_slug}
-                        ownedQty={ownedById[figure.id] || 0}
-                        tradeQty={tradeById[figure.id] || 0}
+                        ownedQty={ownedById[figureIdKey(figure.id)] || 0}
+                        tradeQty={tradeById[figureIdKey(figure.id)] || 0}
                         hideCheck
                         liked
                         selected={split && selected?.id === figure.id}

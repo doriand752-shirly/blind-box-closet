@@ -136,7 +136,7 @@ export function BrandCollectionScreen({
   };
 
   const { loadCollection, upsert, getLocalMap } = useCollectionApi();
-  const { likedIds, isLiked, load: loadLikes, setLiked } = useFigureLikes();
+  const { isLiked, load: loadLikes, setLiked } = useFigureLikes();
   const [blocks, setBlocks] = useState<SeriesBlock[]>([]);
   const [entryMap, setEntryMap] = useState<Record<string, LocalEntry>>({});
   const [filter, setFilter] = useState<Filter>("all");
@@ -263,7 +263,7 @@ export function BrandCollectionScreen({
           (isHippersSeries(b.series) && query.includes("hippers")));
       let figs = b.figures;
       if (filter === "owned") figs = figs.filter((f) => (entryMap[f.id]?.owned_qty || 0) > 0);
-      if (filter === "liked") figs = figs.filter((f) => Boolean(likedIds[f.id]));
+      if (filter === "liked") figs = figs.filter((f) => isLiked(f.id));
       if (filter === "trade") figs = figs.filter((f) => (entryMap[f.id]?.trade_qty || 0) > 0);
       if (query && !seriesHit) {
         figs = figs.filter(
@@ -285,7 +285,7 @@ export function BrandCollectionScreen({
       });
     }
     return result;
-  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly, likedIds, figureColumns]);
+  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly, isLiked, figureColumns]);
 
   useEffect(() => {
     if (!focusToken) return;
@@ -525,7 +525,7 @@ export function BrandCollectionScreen({
                   ownedQty={entryMap[fig.id]?.owned_qty || 0}
                   tradeQty={entryMap[fig.id]?.trade_qty || 0}
                   selected={selected?.id === fig.id}
-                  liked={Boolean(likedIds[fig.id])}
+                  liked={isLiked(fig.id)}
                   onToggleLike={() => void requestLike(fig)}
                   onToggleOwned={() => toggleOwnedQuick(fig)}
                   onPress={() => openFigure(fig)}
@@ -548,7 +548,7 @@ export function BrandCollectionScreen({
         }
         initialOwned={selected ? entryMap[selected.id]?.owned_qty || 0 : 0}
         initialTrade={selected ? entryMap[selected.id]?.trade_qty || 0 : 0}
-        liked={selected ? Boolean(likedIds[selected.id]) : false}
+        liked={selected ? isLiked(selected.id) : false}
         likeCount={likeCount}
         onToggleLike={selected ? () => void requestLike(selected) : undefined}
         onClose={() => setSelected(null)}

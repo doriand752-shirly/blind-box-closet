@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { useAuth } from "../context/AuthContext";
 import { api } from "../services/api";
+import { figureIdKey } from "../services/catalogIndex";
 import { getOrCreateInstallId } from "../services/installId";
 import { localGetEntry, localUpsert } from "../services/localCollection";
 import { mergeLocalWishlistIntoLikes } from "../services/wishlistMerge";
@@ -25,7 +26,7 @@ export function useFigureLikes() {
       }
       const res = await api.likes(id);
       const next: Record<string, true> = {};
-      for (const figureId of res.figure_ids) next[figureId] = true;
+      for (const figureId of res.figure_ids) next[figureIdKey(figureId)] = true;
       setLikedIds(next);
     } catch {
       // Likes stay on the last known local state if the network fails.
@@ -34,10 +35,11 @@ export function useFigureLikes() {
 
   const setLiked = useCallback(
     async (figureId: string, liked: boolean) => {
+      const key = figureIdKey(figureId);
       setLikedIds((current) => {
         const next = { ...current };
-        if (liked) next[figureId] = true;
-        else delete next[figureId];
+        if (liked) next[key] = true;
+        else delete next[key];
         return next;
       });
       try {
@@ -56,7 +58,7 @@ export function useFigureLikes() {
         }
         const res = await api.setLike({ ...id, figureId, liked });
         const next: Record<string, true> = {};
-        for (const likedId of res.figure_ids) next[likedId] = true;
+        for (const likedId of res.figure_ids) next[figureIdKey(likedId)] = true;
         setLikedIds(next);
         return res.like_count;
       } catch (e) {
@@ -67,9 +69,14 @@ export function useFigureLikes() {
     [identity, load],
   );
 
+  const isLiked = useCallback(
+    (figureId: string) => Boolean(likedIds[figureIdKey(figureId)]),
+    [likedIds],
+  );
+
   return {
     likedIds,
-    isLiked: (figureId: string) => Boolean(likedIds[figureId]),
+    isLiked,
     load,
     setLiked,
   };
