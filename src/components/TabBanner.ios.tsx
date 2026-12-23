@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { BannerAd, BannerAdSize, TestIds } from "react-native-google-mobile-ads";
 import { useRewardedWeek } from "../hooks/useRewardedWeek";
@@ -12,8 +12,10 @@ const UNIT_ID = __DEV__ ? TestIds.ADAPTIVE_BANNER : AD_UNITS.tabBanner;
 export function TabBanner({ onClose }: { onClose: () => void }) {
   const { t } = useLocale();
   const rewarded = useRewardedWeek();
+  const { width, height } = useWindowDimensions();
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
+  const bannerKey = `${Math.round(width)}x${Math.round(height)}`;
 
   if (failed) return null;
 
@@ -47,6 +49,7 @@ export function TabBanner({ onClose }: { onClose: () => void }) {
         </View>
       ) : null}
       <BannerAd
+        key={bannerKey}
         unitId={UNIT_ID}
         size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
         onAdLoaded={() => setLoaded(true)}

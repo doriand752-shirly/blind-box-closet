@@ -57,7 +57,16 @@ function FigureEditSheetInner({
   };
 
   return (
-    <View style={[styles.sheet, { paddingBottom: Math.max(insets.bottom, 20) + 8 }]}>
+    <View
+      style={[
+        styles.sheet,
+        {
+          paddingBottom: Math.max(insets.bottom, 20) + 8,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
+    >
       <View style={styles.handle} />
       <View style={styles.header}>
         <FigureImage
@@ -196,7 +205,6 @@ const styles = StyleSheet.create({
     backgroundColor: colors.sheet,
     borderTopLeftRadius: radius.xxl,
     borderTopRightRadius: radius.xxl,
-    paddingHorizontal: space.xl,
     paddingTop: space.lg,
   },
   handle: {

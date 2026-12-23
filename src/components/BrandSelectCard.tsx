@@ -66,7 +66,7 @@ export function BrandSelectCard({
 
 const styles = StyleSheet.create({
   wrap: {
-    width: "48%",
+    width: "100%",
     padding: 8,
     marginBottom: space.md,
     borderWidth: 1.5,

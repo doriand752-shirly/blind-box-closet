@@ -15,9 +15,11 @@ import { Image } from "expo-image";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { BackButton } from "../components/ui/BackButton";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import { colors, fonts, radius, space, type } from "../theme";
@@ -70,6 +72,7 @@ function slugify(input: string) {
 export function AdminScreen() {
   const navigation = useNavigation();
   const insets = useSafeAreaInsets();
+  const { figureColumns } = useLayout();
   const { token, user } = useAuth();
   const { t, locale } = useLocale();
   const [section, setSection] = useState<"catalog" | "reports" | "stats" | "power">("stats");
@@ -302,8 +305,16 @@ export function AdminScreen() {
   return (
     <ScrollView
       style={styles.root}
-      contentContainerStyle={[styles.content, { paddingTop: insets.top + 12 }]}
+      contentContainerStyle={[
+        styles.content,
+        {
+          paddingTop: insets.top + 12,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
     >
+      <CenteredColumn fill={false}>
       <View style={styles.topRow}>
         <BackButton onPress={() => navigation.goBack()} label={t("back")} />
         <Text style={styles.title}>{t("adminUi")}</Text>
@@ -631,10 +642,13 @@ export function AdminScreen() {
                 : m.name.toLowerCase().includes(mediaQuery.trim().toLowerCase()),
             )}
             keyExtractor={(item) => item.url}
-            numColumns={3}
+            numColumns={figureColumns}
             contentContainerStyle={{ paddingBottom: 40 }}
             renderItem={({ item }) => (
-              <Pressable style={styles.mediaCell} onPress={() => applyImage(item.url)}>
+              <Pressable
+                style={[styles.mediaCell, { width: `${100 / figureColumns}%` }]}
+                onPress={() => applyImage(item.url)}
+              >
                 <Image source={{ uri: item.url }} style={styles.mediaImg} contentFit="contain" />
               </Pressable>
             )}
@@ -644,6 +658,7 @@ export function AdminScreen() {
           </SoftPressable>
         </View>
       </Modal>
+      </CenteredColumn>
     </ScrollView>
   );
 }
@@ -758,7 +773,7 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
   },
   modal: { flex: 1, backgroundColor: colors.bg, padding: space.xl, paddingTop: 56 },
-  mediaCell: { width: "33%", padding: 4 },
+  mediaCell: { padding: 4 },
   mediaImg: {
     width: "100%",
     aspectRatio: 1,

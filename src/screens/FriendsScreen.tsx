@@ -13,9 +13,12 @@ import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { AppIcon } from "../components/icons/AppIcon";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
+import { SplitPane } from "../components/ui/SplitPane";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
+import { FriendCollectionScreen } from "./FriendCollectionScreen";
 import { api } from "../services/api";
 import { ensureCollectionSynced } from "../services/collectionSync";
 import { colors, fonts, radius, space, surface, type } from "../theme";
@@ -24,7 +27,9 @@ import type { Friendship } from "../types/models";
 export function FriendsScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
+  const { split } = useLayout();
   const { token, isGuest } = useAuth();
+  const [paneFriend, setPaneFriend] = useState<{ id: string; username: string } | null>(null);
   const [friends, setFriends] = useState<Friendship[]>([]);
   const [username, setUsername] = useState("");
   const [loading, setLoading] = useState(true);
@@ -134,8 +139,28 @@ export function FriendsScreen() {
     (f) => f.status === "pending" && f.direction === "outgoing",
   );
   const accepted = friends.filter((f) => f.status === "accepted");
+  const activeFriend =
+    paneFriend ||
+    (accepted[0]
+      ? {
+          id: accepted[0].user.id,
+          username: accepted[0].user.username || accepted[0].user.display_name || "",
+        }
+      : null);
 
-  return (
+  const openFriend = (friend: Friendship) => {
+    const username = friend.user.username || friend.user.display_name || "";
+    if (split) {
+      setPaneFriend({ id: friend.user.id, username });
+      return;
+    }
+    navigation.navigate("FriendCollection", {
+      friendId: friend.user.id,
+      username,
+    });
+  };
+
+  const list = (
     <Screen>
       <ScrollView
         contentContainerStyle={styles.content}
@@ -219,12 +244,7 @@ export function FriendsScreen() {
                 <SoftPressable
                   key={friend.id}
                   style={styles.card}
-                  onPress={() =>
-                    navigation.navigate("FriendCollection", {
-                      friendId: friend.user.id,
-                      username: friend.user.username || friend.user.display_name || "",
-                    })
-                  }
+                  onPress={() => openFriend(friend)}
                 >
                   <View style={{ flex: 1 }}>
                     <Text style={styles.name}>
@@ -239,6 +259,30 @@ export function FriendsScreen() {
         </View>
       </ScrollView>
     </Screen>
+  );
+
+  if (!split) return list;
+
+  return (
+    <SplitPane
+      primary={list}
+      secondary={
+        activeFriend ? (
+          <FriendCollectionScreen
+            key={activeFriend.id}
+            embedded
+            friendId={activeFriend.id}
+            username={activeFriend.username}
+          />
+        ) : (
+          <Screen>
+            <EmptyState title={t("noFriends")} subtitle={t("noFriendsBody")} />
+          </Screen>
+        )
+      }
+      primaryFlex={0.38}
+      secondaryFlex={0.62}
+    />
   );
 }
 

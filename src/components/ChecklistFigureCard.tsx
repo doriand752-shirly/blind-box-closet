@@ -111,7 +111,7 @@ export function ChecklistFigureCard({
 }
 
 const styles = StyleSheet.create({
-  wrap: { width: "31.5%", marginBottom: space.lg },
+  wrap: { flex: 1, minWidth: 0, marginBottom: space.lg },
   wrapFill: { width: "100%", marginBottom: space.sm },
   tile: {
     aspectRatio: 1,

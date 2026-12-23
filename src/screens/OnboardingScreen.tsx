@@ -10,6 +10,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Constants from "expo-constants";
 import { BrandSelectCard } from "../components/BrandSelectCard";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import {
@@ -39,7 +40,9 @@ function offlineBrands(): Brand[] {
 
 export function OnboardingScreen({ onDone }: Props) {
   const insets = useSafeAreaInsets();
+  const { onboardingColumns } = useLayout();
   const { t } = useLocale();
+  const cardWidth = onboardingColumns === 4 ? "23.5%" : "48%";
   const [brands, setBrands] = useState<Brand[]>([]);
   const [selected, setSelected] = useState<string[]>(["smiski"]);
   const [loading, setLoading] = useState(true);
@@ -79,7 +82,17 @@ export function OnboardingScreen({ onDone }: Props) {
   };
 
   return (
-    <View style={[styles.root, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 12 }]}>
+    <View
+      style={[
+        styles.root,
+        {
+          paddingTop: insets.top + 12,
+          paddingBottom: insets.bottom + 12,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
+    >
       <Text style={styles.headline}>{t("onboardingHeadline1")}</Text>
       <Text style={styles.prompt}>{t("onboardingPrompt")}</Text>
 
@@ -92,14 +105,15 @@ export function OnboardingScreen({ onDone }: Props) {
           showsVerticalScrollIndicator={false}
         >
           {brands.map((b) => (
-            <BrandSelectCard
-              key={b.slug}
-              slug={b.slug}
-              name={b.name}
-              coverUrl={b.hero_image_url}
-              selected={selected.includes(b.slug)}
-              onPress={() => toggle(b.slug)}
-            />
+            <View key={b.slug} style={{ width: cardWidth }}>
+              <BrandSelectCard
+                slug={b.slug}
+                name={b.name}
+                coverUrl={b.hero_image_url}
+                selected={selected.includes(b.slug)}
+                onPress={() => toggle(b.slug)}
+              />
+            </View>
           ))}
         </ScrollView>
       )}
@@ -124,7 +138,6 @@ const styles = StyleSheet.create({
   root: {
     flex: 1,
     backgroundColor: colors.bg,
-    paddingHorizontal: space.xl,
   },
   headline: {
     ...type.title,

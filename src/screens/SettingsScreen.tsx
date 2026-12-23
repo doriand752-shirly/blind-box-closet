@@ -8,6 +8,7 @@ import * as Haptics from "expo-haptics";
 import { AdFreeOffer } from "../components/AdFreeOffer";
 import { AppIcon } from "../components/icons/AppIcon";
 import { LogoMark } from "../components/LogoMark";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
@@ -91,6 +92,7 @@ export function SettingsScreen() {
 
   return (
     <Screen>
+      <CenteredColumn>
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <Text style={styles.title}>{t("settings")}</Text>
 
@@ -286,6 +288,7 @@ export function SettingsScreen() {
         </View>
         <Text style={styles.disclaimer}>{t("independentFan")}</Text>
       </ScrollView>
+      </CenteredColumn>
     </Screen>
   );
 }

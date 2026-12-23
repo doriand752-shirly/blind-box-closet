@@ -42,6 +42,7 @@ export const fr: Dictionary = {
   wishlistCount: "{count} figurines",
   likesNotOwned: "Non possédées",
   likesOwned: "Possédées",
+  openInCollection: "Voir dans la collection",
   searchCollection: "Rechercher…",
   hippersOnly: "Hippers seulement",
   emptyTitle: "Rien ici",

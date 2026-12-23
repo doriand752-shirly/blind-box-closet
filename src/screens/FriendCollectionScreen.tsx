@@ -20,10 +20,12 @@ import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 import type { CollectionItem, Figure, Series } from "../types/models";
+import { chunkItems, padRow } from "../utils/grid";
 
 type Bucket = "main" | "extras";
 type FriendView = "owned" | "likes";
@@ -39,21 +41,30 @@ type SeriesSection = {
 };
 
 function chunkFigures(figures: Figure[], size = 3): FigureRow[] {
-  const rows: FigureRow[] = [];
-  for (let i = 0; i < figures.length; i += size) {
-    const slice = figures.slice(i, size + i);
-    rows.push({ key: slice.map((f) => f.id).join("-"), figures: slice });
-  }
-  return rows;
+  return chunkItems(figures, size).map((slice) => ({
+    key: slice.map((f) => f.id).join("-"),
+    figures: slice,
+  }));
 }
 
-export function FriendCollectionScreen() {
+type FriendCollectionProps = {
+  friendId?: string;
+  username?: string;
+  embedded?: boolean;
+};
+
+export function FriendCollectionScreen({
+  friendId: friendIdProp,
+  username: usernameProp,
+  embedded = false,
+}: FriendCollectionProps = {}) {
   const navigation = useNavigation();
   const { t } = useLocale();
   const { token } = useAuth();
+  const { figureColumns } = useLayout();
   const route = useRoute<RouteProp<RouteParams, "FriendCollection">>();
-  const friendId = route.params?.friendId;
-  const titleName = route.params?.username || t("friendCollection");
+  const friendId = friendIdProp || route.params?.friendId;
+  const titleName = usernameProp || route.params?.username || t("friendCollection");
 
   const [items, setItems] = useState<CollectionItem[]>([]);
   const [likedItems, setLikedItems] = useState<CollectionItem[]>([]);
@@ -67,6 +78,12 @@ export function FriendCollectionScreen() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [preview, setPreview] = useState<{ figure: Figure; seriesName: string } | null>(null);
+  const [loadedFriendId, setLoadedFriendId] = useState<string | null>(null);
+  if (embedded && friendId && loadedFriendId !== friendId) {
+    setLoadedFriendId(friendId);
+    setPreview(null);
+    setBrandSlug(null);
+  }
 
   const entryMap = useMemo(() => {
     const map: Record<
@@ -174,10 +191,10 @@ export function FriendCollectionScreen() {
         } else {
           figs = figs.filter((f) => (entryMap[f.id.toLowerCase()]?.owned_qty || 0) > 0);
         }
-        return { series: s, data: chunkFigures(figs) };
+        return { series: s, data: chunkFigures(figs, figureColumns) };
       })
       .filter((s) => s.data.length > 0);
-  }, [series, figures, viewMode, likeBucket, entryMap, likedIds]);
+  }, [series, figures, viewMode, likeBucket, entryMap, likedIds, figureColumns]);
 
   const theme = getBrandTheme(activeBrandSlug || "smiski");
   const ownedCount = figures.filter(
@@ -192,7 +209,7 @@ export function FriendCollectionScreen() {
   return (
     <Screen>
       <View style={styles.top}>
-        <BackButton onPress={() => navigation.goBack()} label={t("back")} />
+        {embedded ? null : <BackButton onPress={() => navigation.goBack()} label={t("back")} />}
         <View style={{ flex: 1 }}>
           <Text style={styles.title} numberOfLines={1}>
             {titleName}
@@ -281,7 +298,8 @@ export function FriendCollectionScreen() {
           )}
           renderItem={({ item, section }) => (
             <View style={styles.row}>
-              {item.figures.map((fig) => {
+              {padRow(item.figures, figureColumns).map((fig, index) => {
+                if (!fig) return <View key={`pad-${index}`} style={styles.cell} />;
                 const entry = entryMap[fig.id.toLowerCase()];
                 return (
                 <View key={fig.id} style={styles.cell}>
@@ -298,9 +316,6 @@ export function FriendCollectionScreen() {
                 </View>
                 );
               })}
-              {Array.from({ length: Math.max(0, 3 - item.figures.length) }).map((_, i) => (
-                <View key={`pad-${i}`} style={styles.cell} />
-              ))}
             </View>
           )}
         />

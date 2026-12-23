@@ -18,8 +18,11 @@ import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SearchField } from "../components/ui/SearchField";
 import { SoftPressable } from "../components/ui/SoftPressable";
+import { SplitPane } from "../components/ui/SplitPane";
 import { useCollectionApi } from "../hooks/useCollectionApi";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
+import { BrandCollectionScreen } from "./BrandCollectionScreen";
 import { api } from "../services/api";
 import {
   getFavoriteBrands,
@@ -59,7 +62,14 @@ const APP_VERSION = Constants.expoConfig?.version || "1.1.13";
 export function CollectionsScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
+  const { brandColumns, split } = useLayout();
+  const homeBrandColumns = split ? 1 : brandColumns;
   const { loadCollection, getLocalMap } = useCollectionApi();
+  const [paneBrand, setPaneBrand] = useState<{
+    brandSlug: string;
+    focusSeriesId?: string;
+    initialQuery?: string;
+  } | null>(null);
   const [rows, setRows] = useState<BrandProgress[]>([]);
   const [brandSlugs, setBrandSlugs] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
@@ -228,12 +238,20 @@ export function CollectionsScreen() {
     };
   }, [query, brandSlugs]);
 
-  const openSeries = (hit: SearchHit) => {
+  const openBrand = (brandSlug: string, focusSeriesId?: string, initialQuery = "") => {
+    if (split) {
+      setPaneBrand({ brandSlug, focusSeriesId, initialQuery });
+      return;
+    }
     navigation.navigate("BrandCollection", {
-      brandSlug: hit.brandSlug,
-      focusSeriesId: hit.seriesId,
-      initialQuery: hit.query || "",
+      brandSlug,
+      focusSeriesId,
+      initialQuery,
     });
+  };
+
+  const openSeries = (hit: SearchHit) => {
+    openBrand(hit.brandSlug, hit.seriesId, hit.query || "");
   };
 
   const dismissSeries = async () => {
@@ -252,8 +270,9 @@ export function CollectionsScreen() {
   const searchingNow = query.trim().length >= 2;
   const previewSeries = newSeries.slice(0, 4);
   const extraSeries = Math.max(0, newSeries.length - previewSeries.length);
+  const activePane = paneBrand || (rows[0] ? { brandSlug: rows[0].brand.slug } : null);
 
-  return (
+  const home = (
     <Screen>
       <ScrollView
         style={styles.root}
@@ -310,13 +329,7 @@ export function CollectionsScreen() {
               <SoftPressable
                 key={series.id}
                 style={styles.bannerRow}
-                onPress={() =>
-                  navigation.navigate("BrandCollection", {
-                    brandSlug: series.brandSlug,
-                    focusSeriesId: series.id,
-                    initialQuery: "",
-                  })
-                }
+                onPress={() => openBrand(series.brandSlug, series.id, "")}
               >
                 <Text style={styles.bannerName} numberOfLines={1}>
                   {series.name}
@@ -362,29 +375,29 @@ export function CollectionsScreen() {
             )}
           </View>
         ) : (
-          rows.map((row) => {
-            const { brand, owned, total, cover } = row;
-            const soon = brand.status === "coming_soon";
-            return (
-              <BrandHeroCard
-                key={brand.id}
-                slug={brand.slug}
-                name={getBrandTheme(brand.slug).label || brand.name}
-                owned={owned}
-                total={total}
-                coverUrl={cover}
-                comingSoon={soon}
-                comingSoonLabel={t("comingSoon")}
-                onPress={() =>
-                  navigation.navigate("BrandCollection", {
-                    brandSlug: brand.slug,
-                    focusSeriesId: undefined,
-                    initialQuery: "",
-                  })
-                }
-              />
-            );
-          })
+          <View style={homeBrandColumns > 1 ? styles.brandGrid : undefined}>
+            {rows.map((row) => {
+              const { brand, owned, total, cover } = row;
+              const soon = brand.status === "coming_soon";
+              return (
+                <View
+                  key={brand.id}
+                  style={homeBrandColumns > 1 ? styles.brandCell : undefined}
+                >
+                  <BrandHeroCard
+                    slug={brand.slug}
+                    name={getBrandTheme(brand.slug).label || brand.name}
+                    owned={owned}
+                    total={total}
+                    coverUrl={cover}
+                    comingSoon={soon}
+                    comingSoonLabel={t("comingSoon")}
+                    onPress={() => openBrand(brand.slug)}
+                  />
+                </View>
+              );
+            })}
+          </View>
         )}
       </ScrollView>
       <WhatsNewModal
@@ -393,6 +406,29 @@ export function CollectionsScreen() {
         onClose={() => void dismissWhatsNew()}
       />
     </Screen>
+  );
+
+  if (!split) return home;
+
+  return (
+    <SplitPane
+      primary={home}
+      secondary={
+        activePane ? (
+          <BrandCollectionScreen
+            key={`${activePane.brandSlug}:${activePane.focusSeriesId || ""}:${activePane.initialQuery || ""}`}
+            embedded
+            brandSlug={activePane.brandSlug}
+            focusSeriesId={activePane.focusSeriesId}
+            initialQuery={activePane.initialQuery}
+          />
+        ) : (
+          <Screen>
+            <EmptyState title={t("emptyTitle")} subtitle={t("emptySubtitle")} />
+          </Screen>
+        )
+      }
+    />
   );
 }
 
@@ -448,4 +484,10 @@ const styles = StyleSheet.create({
   hitImage: { width: 52, height: 52, borderRadius: radius.md, backgroundColor: colors.figureTile },
   hitTitle: { fontFamily: fonts.bold, fontSize: 15, color: colors.text },
   hitSub: { ...type.caption, color: colors.textMuted, marginTop: 2 },
+  brandGrid: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+  },
+  brandCell: { width: "48.5%" },
 });

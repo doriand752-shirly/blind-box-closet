@@ -10,6 +10,7 @@ import {
 import { useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { BackButton } from "../components/ui/BackButton";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
@@ -54,7 +55,17 @@ export function BugReportScreen() {
   };
 
   return (
-    <View style={[styles.root, { paddingTop: insets.top + 8 }]}>
+    <View
+      style={[
+        styles.root,
+        {
+          paddingTop: insets.top + 8,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
+    >
+      <CenteredColumn>
       <View style={styles.top}>
         <BackButton onPress={() => navigation.goBack()} label={t("back")} />
         <Text style={styles.title}>{t("reportBug")}</Text>
@@ -89,12 +100,13 @@ export function BugReportScreen() {
         {error ? <Text style={styles.error}>{error}</Text> : null}
         <PrimaryButton label={t("reportBugSend")} busy={busy} onPress={() => void send()} />
       </ScrollView>
+      </CenteredColumn>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: colors.bg, paddingHorizontal: space.xl },
+  root: { flex: 1, backgroundColor: colors.bg },
   top: { flexDirection: "row", alignItems: "center", marginBottom: space.sm },
   title: { ...type.subtitle, color: colors.text, flex: 1, textAlign: "center" },
   form: { paddingBottom: space.lg },

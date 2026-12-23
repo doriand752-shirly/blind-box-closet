@@ -28,6 +28,7 @@ import { NewsScreen } from "../screens/NewsScreen";
 import { AdminScreen } from "../screens/AdminScreen";
 import { BugReportScreen } from "../screens/BugReportScreen";
 import { TabBanner } from "../components/TabBanner";
+import { useLayout } from "../hooks/useLayout";
 import { useShowAds } from "../hooks/useShowAds";
 import { useTabBannerUnlocked } from "../services/tabBannerGate";
 
@@ -151,9 +152,12 @@ function TabsWithBanner({
   const showAds = useShowAds();
   const unlocked = useTabBannerUnlocked();
   const { showCommunityTab } = useCommunityTab();
+  const { width, height, split } = useLayout();
+  const insets = useSafeAreaInsets();
   const [keyboard, setKeyboard] = useState(false);
   const visible = showAds && unlocked && !closed && !keyboard;
   const currentTab = props.state.routes[props.state.index]?.name;
+  const bannerKey = `${Math.round(width)}x${Math.round(height)}`;
 
   useEffect(() => {
     const show = Keyboard.addListener("keyboardDidShow", () => setKeyboard(true));
@@ -171,8 +175,18 @@ function TabsWithBanner({
   }, [showCommunityTab, currentTab, props.navigation]);
 
   return (
-    <View>
-      {visible ? <TabBanner onClose={onClose} /> : null}
+    <View
+      style={{
+        paddingLeft: insets.left,
+        paddingRight: insets.right,
+        backgroundColor: colors.bg,
+      }}
+    >
+      {visible ? (
+        <View style={split ? styles.splitBanner : undefined}>
+          <TabBanner key={bannerKey} onClose={onClose} />
+        </View>
+      ) : null}
       <BottomTabBar {...props} />
     </View>
   );
@@ -313,5 +327,10 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bg,
     alignItems: "center",
     justifyContent: "center",
+  },
+  splitBanner: {
+    alignSelf: "center",
+    width: "100%",
+    maxWidth: 720,
   },
 });

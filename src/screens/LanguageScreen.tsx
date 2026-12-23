@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { LogoMark } from "../components/LogoMark";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
@@ -15,7 +16,18 @@ export function LanguageScreen() {
   const [picked, setPicked] = useState<Locale>("fr");
 
   return (
-    <View style={[styles.root, { paddingTop: insets.top + 24, paddingBottom: insets.bottom + 20 }]}>
+    <View
+      style={[
+        styles.root,
+        {
+          paddingTop: insets.top + 24,
+          paddingBottom: insets.bottom + 20,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
+    >
+      <CenteredColumn>
       <LogoMark size={72} style={styles.logo} />
       <Text style={styles.title}>{t("languageTitle")}</Text>
       <Text style={styles.subtitle}>{t("languageSubtitle")}</Text>
@@ -44,6 +56,7 @@ export function LanguageScreen() {
         icon="arrow-forward"
         onPress={() => setLocale(picked)}
       />
+      </CenteredColumn>
     </View>
   );
 }
@@ -52,7 +65,6 @@ const styles = StyleSheet.create({
   root: {
     flex: 1,
     backgroundColor: colors.bg,
-    paddingHorizontal: space.xl,
   },
   logo: { marginBottom: space.lg },
   title: {

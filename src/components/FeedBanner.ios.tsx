@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Image, StyleSheet, Text, View } from "react-native";
 import {
   NativeAdView,
@@ -13,6 +13,7 @@ import { brand, colors, fonts, radius, space, surface, type } from "../theme";
 
 export function FeedBanner({ unitId, flush = false }: { unitId: string; flush?: boolean }) {
   const { t } = useLocale();
+  const [adWidth, setAdWidth] = useState(0);
   const { status, nativeAd } = useNativeAd({
     adUnitId: __DEV__ ? TestIds.NATIVE : unitId,
   });
@@ -22,10 +23,15 @@ export function FeedBanner({ unitId, flush = false }: { unitId: string; flush?: 
   const icon = nativeAd.icon?.url;
   const media = nativeAd.mediaContent;
   const ratio = media?.aspectRatio && media.aspectRatio > 0 ? media.aspectRatio : 1.78;
-  const mediaHeight = Math.max(120, Math.round(320 / ratio));
+  const mediaWidth = Math.max(120, adWidth > 0 ? adWidth - 20 : 0);
+  const mediaHeight = Math.max(120, Math.round((mediaWidth || 280) / ratio));
 
   return (
-    <NativeAdView nativeAd={nativeAd} style={[styles.ad, flush && styles.flush]}>
+    <NativeAdView
+      nativeAd={nativeAd}
+      style={[styles.ad, flush && styles.flush]}
+      onLayout={(event) => setAdWidth(event.nativeEvent.layout.width)}
+    >
       <Text style={styles.adLabel}>{t("newsAdLabel")}</Text>
       <View style={styles.top}>
         {icon ? (

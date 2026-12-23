@@ -39,6 +39,7 @@ export type TranslationKey =
   | "wishlistCount"
   | "likesNotOwned"
   | "likesOwned"
+  | "openInCollection"
   | "searchCollection"
   | "hippersOnly"
   | "emptyTitle"

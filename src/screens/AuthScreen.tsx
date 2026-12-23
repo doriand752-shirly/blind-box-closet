@@ -11,6 +11,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LogoMark } from "../components/LogoMark";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
@@ -66,8 +67,17 @@ export function AuthScreen() {
 
   return (
     <View
-      style={[styles.root, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 12 }]}
+      style={[
+        styles.root,
+        {
+          paddingTop: insets.top + 12,
+          paddingBottom: insets.bottom + 12,
+          paddingLeft: Math.max(insets.left, space.xxl),
+          paddingRight: Math.max(insets.right, space.xxl),
+        },
+      ]}
     >
+      <CenteredColumn>
       <KeyboardAvoidingView
         style={{ flex: 1 }}
         behavior={Platform.OS === "ios" ? "padding" : undefined}
@@ -149,12 +159,13 @@ export function AuthScreen() {
           <Text style={styles.disclaimer}>{t("independentFan")}</Text>
         </ScrollView>
       </KeyboardAvoidingView>
+      </CenteredColumn>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: colors.bg, paddingHorizontal: space.xxl },
+  root: { flex: 1, backgroundColor: colors.bg },
   scroll: { flexGrow: 1, justifyContent: "space-between", paddingBottom: 8 },
   hero: { marginTop: space.xl, marginBottom: space.lg },
   logo: { marginBottom: space.md },

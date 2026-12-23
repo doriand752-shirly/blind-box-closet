@@ -10,7 +10,9 @@ import {
 import { useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { BrandSelectCard } from "../components/BrandSelectCard";
+import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { BackButton } from "../components/ui/BackButton";
+import { useLayout } from "../hooks/useLayout";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
@@ -25,7 +27,9 @@ import type { Brand } from "../types/models";
 export function ManageCollectionsScreen() {
   const navigation = useNavigation();
   const insets = useSafeAreaInsets();
+  const { onboardingColumns } = useLayout();
   const { t } = useLocale();
+  const cardWidth = onboardingColumns === 4 ? "23.5%" : "48%";
   const [brands, setBrands] = useState<Brand[]>([]);
   const [selected, setSelected] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
@@ -69,7 +73,18 @@ export function ManageCollectionsScreen() {
   };
 
   return (
-    <View style={[styles.root, { paddingTop: insets.top + 8, paddingBottom: space.md }]}>
+    <View
+      style={[
+        styles.root,
+        {
+          paddingTop: insets.top + 8,
+          paddingBottom: space.md,
+          paddingLeft: Math.max(insets.left, space.xl),
+          paddingRight: Math.max(insets.right, space.xl),
+        },
+      ]}
+    >
+      <CenteredColumn>
       <View style={styles.top}>
         <BackButton onPress={() => navigation.goBack()} label={t("back")} />
         <Text style={styles.title} numberOfLines={1}>
@@ -87,14 +102,15 @@ export function ManageCollectionsScreen() {
           showsVerticalScrollIndicator={false}
         >
           {brands.map((b) => (
-            <BrandSelectCard
-              key={b.slug}
-              slug={b.slug}
-              name={b.name}
-              coverUrl={b.hero_image_url}
-              selected={selected.includes(b.slug)}
-              onPress={() => toggle(b.slug)}
-            />
+            <View key={b.slug} style={{ width: cardWidth }}>
+              <BrandSelectCard
+                slug={b.slug}
+                name={b.name}
+                coverUrl={b.hero_image_url}
+                selected={selected.includes(b.slug)}
+                onPress={() => toggle(b.slug)}
+              />
+            </View>
           ))}
         </ScrollView>
       )}
@@ -108,12 +124,13 @@ export function ManageCollectionsScreen() {
           onPress={save}
         />
       </View>
+      </CenteredColumn>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: colors.bg, paddingHorizontal: space.xl },
+  root: { flex: 1, backgroundColor: colors.bg },
   top: {
     flexDirection: "row",
     alignItems: "center",

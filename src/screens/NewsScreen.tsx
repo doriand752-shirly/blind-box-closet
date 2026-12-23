@@ -4,6 +4,7 @@ import {
   Alert,
   FlatList,
   RefreshControl,
+  ScrollView,
   StyleSheet,
   Text,
   TextInput,
@@ -15,10 +16,12 @@ import { FeedBanner } from "../components/FeedBanner";
 import { FigureImage } from "../components/FigureImage";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
+import { SplitPane } from "../components/ui/SplitPane";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
+import { useLayout } from "../hooks/useLayout";
 import { useShowAds } from "../hooks/useShowAds";
 import { api } from "../services/api";
 import { AD_UNITS } from "../services/adUnits";
@@ -76,6 +79,7 @@ export function NewsScreen() {
   const navigation = useNavigation<any>();
   const { t, locale } = useLocale();
   const { token, isGuest, user, refreshMe } = useAuth();
+  const { split } = useLayout();
   const showAds = useShowAds();
   const signedIn = Boolean(token) && !isGuest;
   const [scope, setScope] = useState<"all" | "friends">("all");
@@ -237,8 +241,65 @@ export function NewsScreen() {
     setPostsVisible(PREVIEW_POSTS);
   };
 
-  return (
-    <Screen>
+  const rankings = (
+    <View>
+      <Text style={styles.sectionTitle}>{t("communityMostLiked")}</Text>
+      {loading && !mostLiked.length ? (
+        <ActivityIndicator color={colors.progressActive} style={styles.inlineLoader} />
+      ) : (
+        visibleLiked.map((figure, index) => (
+          <RankRow
+            key={`liked-${figure.figure_id}`}
+            figure={figure}
+            index={index}
+            countLabel={t("communityLikedCount", { count: figure.like_count || 0 })}
+            onPress={() => openFigure(figure)}
+          />
+        ))
+      )}
+      {mostLiked.length > likedVisible ? (
+        <SoftPressable
+          onPress={() => setLikedVisible(mostLiked.length)}
+          accessibilityRole="button"
+          accessibilityLabel={t("communityShowMore")}
+          style={styles.seeMore}
+        >
+          <Text style={styles.link}>{t("communityShowMore")}</Text>
+        </SoftPressable>
+      ) : null}
+
+      {signedIn ? (
+        <View>
+          <Text style={styles.sectionTitle}>{t("communityMostOwned")}</Text>
+          {loading && !mostOwned.length ? (
+            <ActivityIndicator color={colors.progressActive} style={styles.inlineLoader} />
+          ) : (
+            visibleOwned.map((figure, index) => (
+              <RankRow
+                key={`owned-${figure.figure_id}`}
+                figure={figure}
+                index={index}
+                countLabel={t("communityOwnedCount", { count: figure.owned_count || 0 })}
+                onPress={() => openFigure(figure)}
+              />
+            ))
+          )}
+          {mostOwned.length > ownedVisible ? (
+            <SoftPressable
+              onPress={() => setOwnedVisible(mostOwned.length)}
+              accessibilityRole="button"
+              accessibilityLabel={t("communityShowMore")}
+              style={styles.seeMore}
+            >
+              <Text style={styles.link}>{t("communityShowMore")}</Text>
+            </SoftPressable>
+          ) : null}
+        </View>
+      ) : null}
+    </View>
+  );
+
+  const feed = (
       <FlatList
         data={signedIn ? visiblePosts : []}
         keyExtractor={(item) => item.id}
@@ -250,63 +311,13 @@ export function NewsScreen() {
         }
         ListHeaderComponent={
           <View>
-            <View style={styles.header}>
-              <Text style={styles.title}>{t("news")}</Text>
-            </View>
-
-            <Text style={styles.sectionTitle}>{t("communityMostLiked")}</Text>
-            {loading && !mostLiked.length ? (
-              <ActivityIndicator color={colors.progressActive} style={styles.inlineLoader} />
-            ) : (
-              visibleLiked.map((figure, index) => (
-                <RankRow
-                  key={`liked-${figure.figure_id}`}
-                  figure={figure}
-                  index={index}
-                  countLabel={t("communityLikedCount", { count: figure.like_count || 0 })}
-                  onPress={() => openFigure(figure)}
-                />
-              ))
-            )}
-            {mostLiked.length > likedVisible ? (
-              <SoftPressable
-                onPress={() => setLikedVisible(mostLiked.length)}
-                accessibilityRole="button"
-                accessibilityLabel={t("communityShowMore")}
-                style={styles.seeMore}
-              >
-                <Text style={styles.link}>{t("communityShowMore")}</Text>
-              </SoftPressable>
-            ) : null}
-
-            {signedIn ? (
-              <View>
-                <Text style={styles.sectionTitle}>{t("communityMostOwned")}</Text>
-                {loading && !mostOwned.length ? (
-                  <ActivityIndicator color={colors.progressActive} style={styles.inlineLoader} />
-                ) : (
-                  visibleOwned.map((figure, index) => (
-                    <RankRow
-                      key={`owned-${figure.figure_id}`}
-                      figure={figure}
-                      index={index}
-                      countLabel={t("communityOwnedCount", { count: figure.owned_count || 0 })}
-                      onPress={() => openFigure(figure)}
-                    />
-                  ))
-                )}
-                {mostOwned.length > ownedVisible ? (
-                  <SoftPressable
-                    onPress={() => setOwnedVisible(mostOwned.length)}
-                    accessibilityRole="button"
-                    accessibilityLabel={t("communityShowMore")}
-                    style={styles.seeMore}
-                  >
-                    <Text style={styles.link}>{t("communityShowMore")}</Text>
-                  </SoftPressable>
-                ) : null}
+            {split ? null : (
+              <View style={styles.header}>
+                <Text style={styles.title}>{t("news")}</Text>
               </View>
-            ) : null}
+            )}
+
+            {split ? null : rankings}
 
             {showAds ? <FeedBanner unitId={AD_UNITS.news} /> : null}
 
@@ -468,6 +479,32 @@ export function NewsScreen() {
           );
         }}
       />
+  );
+
+  return (
+    <Screen>
+      {split ? (
+        <SplitPane
+          primary={
+            <ScrollView
+              contentContainerStyle={styles.content}
+              refreshControl={
+                <RefreshControl refreshing={refreshing} onRefresh={() => load(true)} />
+              }
+            >
+              <View style={styles.header}>
+                <Text style={styles.title}>{t("news")}</Text>
+              </View>
+              {rankings}
+            </ScrollView>
+          }
+          secondary={feed}
+          primaryFlex={0.42}
+          secondaryFlex={0.58}
+        />
+      ) : (
+        feed
+      )}
     </Screen>
   );
 }

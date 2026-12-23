@@ -33,12 +33,14 @@ import { SoftPressable } from "../components/ui/SoftPressable";
 import { ToggleChip } from "../components/ui/ToggleChip";
 import { useCollectionApi } from "../hooks/useCollectionApi";
 import { useFigureLikes } from "../hooks/useFigureLikes";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import { hasSeenLikeHint, markLikeHintSeen } from "../services/likeHint";
 import { colors, fonts, getBrandTheme, radius, space, surface, type } from "../theme";
 import type { Figure, Series } from "../types/models";
 import type { LocalEntry } from "../services/localCollection";
+import { chunkItems, padRow } from "../utils/grid";
 import { seriesBucket } from "../utils/productForm";
 
 if (Platform.OS === "android" && UIManager.setLayoutAnimationEnabledExperimental) {
@@ -74,17 +76,28 @@ function isHippersSeries(series: Series): boolean {
 }
 
 function chunkFigures(figures: Figure[], size = 3): FigureRow[] {
-  const rows: FigureRow[] = [];
-  for (let i = 0; i < figures.length; i += size) {
-    const slice = figures.slice(i, size + i);
-    rows.push({ key: slice.map((f) => f.id).join("-"), figures: slice });
-  }
-  return rows;
+  return chunkItems(figures, size).map((slice) => ({
+    key: slice.map((f) => f.id).join("-"),
+    figures: slice,
+  }));
 }
 
-export function BrandCollectionScreen() {
+type BrandCollectionProps = {
+  brandSlug?: string;
+  focusSeriesId?: string;
+  initialQuery?: string;
+  embedded?: boolean;
+};
+
+export function BrandCollectionScreen({
+  brandSlug: brandSlugProp,
+  focusSeriesId: focusSeriesIdProp,
+  initialQuery: initialQueryProp,
+  embedded = false,
+}: BrandCollectionProps = {}) {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
+  const { figureColumns } = useLayout();
   const route =
     useRoute<
       RouteProp<
@@ -92,9 +105,9 @@ export function BrandCollectionScreen() {
         string
       >
     >();
-  const brandSlug = route.params?.brandSlug || "smiski";
-  const focusSeriesId = route.params?.focusSeriesId;
-  const initialQuery = route.params?.initialQuery || "";
+  const brandSlug = brandSlugProp || route.params?.brandSlug || "smiski";
+  const focusSeriesId = focusSeriesIdProp ?? route.params?.focusSeriesId;
+  const initialQuery = initialQueryProp ?? route.params?.initialQuery ?? "";
   const theme = getBrandTheme(brandSlug);
 
   const formLabel = (form: string | null | undefined) => {
@@ -268,11 +281,11 @@ export function BrandCollectionScreen() {
         fullOwned,
         fullTotal: b.figures.length,
         collapsed: isCollapsed,
-        data: isCollapsed ? [] : chunkFigures(figs),
+        data: isCollapsed ? [] : chunkFigures(figs, figureColumns),
       });
     }
     return result;
-  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly, likedIds]);
+  }, [blocks, scopedBlocks, entryMap, filter, q, collapsed, hippersOnly, likedIds, figureColumns]);
 
   useEffect(() => {
     if (!focusToken) return;
@@ -369,7 +382,7 @@ export function BrandCollectionScreen() {
   return (
     <Screen>
       <View style={styles.topBar}>
-        <BackButton onPress={() => navigation.goBack()} label={t("back")} />
+        {embedded ? null : <BackButton onPress={() => navigation.goBack()} label={t("back")} />}
         <Text style={styles.title} numberOfLines={1}>
           {theme.label}
         </Text>
@@ -503,27 +516,24 @@ export function BrandCollectionScreen() {
         }}
         renderItem={({ item }) => (
           <View style={styles.gridRow}>
-            {item.figures.map((fig) => (
-              <ChecklistFigureCard
-                key={fig.id}
-                figure={fig}
-                brandSlug={brandSlug}
-                ownedQty={entryMap[fig.id]?.owned_qty || 0}
-                tradeQty={entryMap[fig.id]?.trade_qty || 0}
-                selected={selected?.id === fig.id}
-                liked={Boolean(likedIds[fig.id])}
-                onToggleLike={() => void requestLike(fig)}
-                onToggleOwned={() => toggleOwnedQuick(fig)}
-                onPress={() => openFigure(fig)}
-              />
-            ))}
-            {item.figures.length === 2 ? <View style={{ width: "31.5%" }} /> : null}
-            {item.figures.length === 1 ? (
-              <>
-                <View style={{ width: "31.5%" }} />
-                <View style={{ width: "31.5%" }} />
-              </>
-            ) : null}
+            {padRow(item.figures, figureColumns).map((fig, index) =>
+              fig ? (
+                <ChecklistFigureCard
+                  key={fig.id}
+                  figure={fig}
+                  brandSlug={brandSlug}
+                  ownedQty={entryMap[fig.id]?.owned_qty || 0}
+                  tradeQty={entryMap[fig.id]?.trade_qty || 0}
+                  selected={selected?.id === fig.id}
+                  liked={Boolean(likedIds[fig.id])}
+                  onToggleLike={() => void requestLike(fig)}
+                  onToggleOwned={() => toggleOwnedQuick(fig)}
+                  onPress={() => openFigure(fig)}
+                />
+              ) : (
+                <View key={`pad-${index}`} style={styles.gridPad} />
+              ),
+            )}
           </View>
         )}
       />
@@ -606,7 +616,8 @@ const styles = StyleSheet.create({
   },
   gridRow: {
     flexDirection: "row",
-    justifyContent: "space-between",
+    gap: 8,
     paddingHorizontal: 2,
   },
+  gridPad: { flex: 1, minWidth: 0 },
 });

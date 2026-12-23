@@ -14,27 +14,25 @@ import { BackButton } from "../components/ui/BackButton";
 import { EmptyState } from "../components/ui/EmptyState";
 import { Screen } from "../components/ui/Screen";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
+import { FigureImage } from "../components/FigureImage";
+import { SplitPane } from "../components/ui/SplitPane";
+import { SoftPressable } from "../components/ui/SoftPressable";
 import { useCollectionApi } from "../hooks/useCollectionApi";
 import { useFigureLikes } from "../hooks/useFigureLikes";
+import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
 import { api } from "../services/api";
 import { hasSeenLikeHint, markLikeHintSeen } from "../services/likeHint";
-import { colors, space, type } from "../theme";
+import { colors, fonts, radius, space, type } from "../theme";
 import type { CollectionItem, Figure } from "../types/models";
+import { chunkItems, padRow } from "../utils/grid";
 
 type LikeBucket = "missing" | "owned";
-
-function chunkFigures(figures: Figure[], size = 3): Figure[][] {
-  const rows: Figure[][] = [];
-  for (let i = 0; i < figures.length; i += size) {
-    rows.push(figures.slice(i, i + size));
-  }
-  return rows;
-}
 
 export function WishlistScreen() {
   const navigation = useNavigation<any>();
   const { t } = useLocale();
+  const { figureColumns, split } = useLayout();
   const { loadCollection } = useCollectionApi();
   const { likedIds, isLiked, load: loadLikes, setLiked } = useFigureLikes();
   const [figuresById, setFiguresById] = useState<Record<string, Figure>>({});
@@ -44,6 +42,7 @@ export function WishlistScreen() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [hintFigure, setHintFigure] = useState<Figure | null>(null);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -132,7 +131,9 @@ export function WishlistScreen() {
     });
   };
 
-  const rows = chunkFigures(visible);
+  const selected =
+    visible.find((figure) => figure.id === selectedId) || visible[0] || null;
+  const rows = chunkItems(visible, figureColumns);
 
   return (
     <Screen>
@@ -162,42 +163,86 @@ export function WishlistScreen() {
       ) : !visible.length ? (
         <EmptyState title={t("wishlistEmpty")} subtitle={t("wishlistEmptyBody")} />
       ) : (
-        <ScrollView
-          contentContainerStyle={styles.list}
-          showsVerticalScrollIndicator={false}
-        >
-          <Text style={styles.count}>
-            {t("wishlistCount", { count: visible.length })}
-          </Text>
-          {rows.map((row) => (
-            <View key={row.map((figure) => figure.id).join("-")} style={styles.gridRow}>
-              {row.map((figure) => (
-                <ChecklistFigureCard
-                  key={figure.id}
-                  figure={figure}
-                  brandSlug={figure.brand_slug}
-                  ownedQty={ownedById[figure.id] || 0}
-                  tradeQty={tradeById[figure.id] || 0}
-                  hideCheck
-                  liked
-                  onToggleLike={() => void requestLike(figure)}
-                  onPress={() => openFigure(figure)}
-                />
+        <SplitOrList
+          split={split}
+          list={
+            <ScrollView
+              contentContainerStyle={styles.list}
+              showsVerticalScrollIndicator={false}
+            >
+              <Text style={styles.count}>
+                {t("wishlistCount", { count: visible.length })}
+              </Text>
+              {rows.map((row) => (
+                <View key={row.map((figure) => figure.id).join("-")} style={styles.gridRow}>
+                  {padRow(row, figureColumns).map((figure, index) =>
+                    figure ? (
+                      <ChecklistFigureCard
+                        key={figure.id}
+                        figure={figure}
+                        brandSlug={figure.brand_slug}
+                        ownedQty={ownedById[figure.id] || 0}
+                        tradeQty={tradeById[figure.id] || 0}
+                        hideCheck
+                        liked
+                        selected={split && selected?.id === figure.id}
+                        onToggleLike={() => void requestLike(figure)}
+                        onPress={() => {
+                          if (split) setSelectedId(figure.id);
+                          else openFigure(figure);
+                        }}
+                      />
+                    ) : (
+                      <View key={`pad-${index}`} style={styles.gridPad} />
+                    ),
+                  )}
+                </View>
               ))}
-              {row.length === 2 ? <View style={styles.gridSpacer} /> : null}
-              {row.length === 1 ? (
-                <>
-                  <View style={styles.gridSpacer} />
-                  <View style={styles.gridSpacer} />
-                </>
-              ) : null}
-            </View>
-          ))}
-        </ScrollView>
+            </ScrollView>
+          }
+          detail={
+            selected ? (
+              <View style={styles.detail}>
+                <FigureImage
+                  uri={selected.image_url}
+                  brandSlug={selected.brand_slug}
+                  style={styles.detailImage}
+                />
+                <Text style={styles.detailName}>{selected.name_en}</Text>
+                <Text style={styles.detailMeta}>
+                  {[selected.series_name, selected.brand_name].filter(Boolean).join(" · ")}
+                </Text>
+                <SoftPressable
+                  style={styles.detailBtn}
+                  onPress={() => openFigure(selected)}
+                  accessibilityRole="button"
+                  accessibilityLabel={t("openInCollection")}
+                >
+                  <Text style={styles.detailBtnText}>{t("openInCollection")}</Text>
+                </SoftPressable>
+              </View>
+            ) : (
+              <EmptyState title={t("wishlistEmpty")} subtitle={t("wishlistEmptyBody")} />
+            )
+          }
+        />
       )}
       <LikeHintModal visible={!!hintFigure} onConfirm={() => void confirmLikeHint()} />
     </Screen>
   );
+}
+
+function SplitOrList({
+  split,
+  list,
+  detail,
+}: {
+  split: boolean;
+  list: React.ReactNode;
+  detail: React.ReactNode;
+}) {
+  if (!split) return <>{list}</>;
+  return <SplitPane primary={list} secondary={detail} primaryFlex={0.52} secondaryFlex={0.48} />;
 }
 
 const styles = StyleSheet.create({
@@ -218,8 +263,32 @@ const styles = StyleSheet.create({
   count: { ...type.caption, color: colors.textMuted, marginBottom: space.md },
   gridRow: {
     flexDirection: "row",
-    justifyContent: "space-between",
+    gap: 8,
     marginBottom: space.sm,
   },
-  gridSpacer: { width: "31.5%" },
+  gridPad: { flex: 1, minWidth: 0 },
+  detail: {
+    flex: 1,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.sm,
+  },
+  detailImage: {
+    width: "100%",
+    aspectRatio: 1,
+    maxHeight: 360,
+    borderRadius: radius.lg,
+    backgroundColor: colors.figureTile,
+  },
+  detailName: { ...type.subtitle, color: colors.text },
+  detailMeta: { ...type.caption, color: colors.textMuted },
+  detailBtn: {
+    alignSelf: "flex-start",
+    backgroundColor: colors.text,
+    borderRadius: radius.md,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    marginTop: space.sm,
+  },
+  detailBtnText: { color: colors.white, fontFamily: fonts.bold },
 });
