@@ -15,7 +15,6 @@ import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { useCommunityTab } from "../context/CommunityTabContext";
 import { ensureCollectionSynced } from "../services/collectionSync";
-import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
 import { useLocale } from "../i18n/LocaleContext";
 import {
   exportCollectionFile,
@@ -64,7 +63,7 @@ export function SettingsScreen() {
     deleteAccount,
     updateActivityVisibility,
   } = useAuth();
-  const { t, setLocale } = useLocale();
+  const { t } = useLocale();
   const { showCommunityTab, setShowCommunityTab } = useCommunityTab();
   const [privacyBusy, setPrivacyBusy] = useState(false);
 
@@ -75,19 +74,7 @@ export function SettingsScreen() {
   );
 
   const pickLanguage = () => {
-    Alert.alert(
-      t("changeLanguage"),
-      undefined,
-      [
-        ...LOCALES.map((code: Locale) => ({
-          text: LOCALE_LABELS[code],
-          onPress: () => {
-            void setLocale(code);
-          },
-        })),
-        { text: t("cancel"), style: "cancel" as const },
-      ],
-    );
+    navigation.navigate("Language");
   };
 
   return (

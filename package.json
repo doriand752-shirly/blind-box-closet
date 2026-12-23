@@ -14,11 +14,13 @@
     "eas:build:ios": "npx eas-cli build --platform ios --profile production",
     "eas:submit:ios": "npx eas-cli submit --platform ios --profile production --latest",
     "lint": "expo lint",
-    "test": "npx --yes tsx src/utils/productForm.test.ts && npx --yes tsx src/services/syncEntries.test.ts && npx --yes tsx src/services/adSlots.test.ts && npx --yes tsx src/hooks/useLayout.test.ts",
+    "test": "npx --yes tsx src/utils/productForm.test.ts && npx --yes tsx src/services/syncEntries.test.ts && npx --yes tsx src/services/adSlots.test.ts && npx --yes tsx src/hooks/useLayout.test.ts && npx --yes tsx src/i18n/matchLocale.test.ts",
     "typecheck": "npx tsc --noEmit"
   },
   "dependencies": {
     "@expo-google-fonts/fraunces": "^0.4.3",
+    "@expo-google-fonts/noto-sans": "^0.4.2",
+    "@expo-google-fonts/noto-serif": "^0.4.2",
     "@expo-google-fonts/nunito": "^0.4.2",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -38,6 +40,7 @@
     "expo-image-picker": "~58.0.10",
     "expo-linear-gradient": "~58.0.3",
     "expo-linking": "~58.0.16",
+    "expo-localization": "~58.0.5",
     "expo-secure-store": "~58.0.2",
     "expo-sharing": "~58.0.22",
     "expo-status-bar": "~58.0.4",

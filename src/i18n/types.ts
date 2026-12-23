@@ -1,4 +1,27 @@
-export type Locale = "fr" | "en" | "es";
+export type Locale =
+  | "fr"
+  | "en"
+  | "es"
+  | "it"
+  | "pt"
+  | "de"
+  | "nl"
+  | "ca"
+  | "hr"
+  | "cs"
+  | "da"
+  | "fi"
+  | "el"
+  | "hu"
+  | "no"
+  | "pl"
+  | "ro"
+  | "ru"
+  | "sk"
+  | "sl"
+  | "sv"
+  | "tr"
+  | "uk";
 
 export type TranslationKey =
   | "appName"

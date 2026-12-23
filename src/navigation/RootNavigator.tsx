@@ -103,6 +103,11 @@ function SettingsStack() {
         options={{ headerShown: false }}
       />
       <Stack.Screen
+        name="Language"
+        component={LanguageScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
         name="ManageCollections"
         component={ManageCollectionsScreen}
         options={{ headerShown: false }}

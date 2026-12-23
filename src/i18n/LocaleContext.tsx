@@ -7,7 +7,14 @@ import React, {
   useState,
 } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { translate, type Locale, type TranslationKey } from "./index";
+import { getLocales } from "expo-localization";
+import {
+  isLocale,
+  matchLocale,
+  translate,
+  type Locale,
+  type TranslationKey,
+} from "./index";
 
 const LOCALE_KEY = "bbc_locale";
 
@@ -20,6 +27,16 @@ type LocaleContextValue = {
 
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
+export function detectDeviceLocale(): Locale {
+  try {
+    return matchLocale(
+      getLocales().flatMap((entry) => [entry.languageCode, entry.languageTag]),
+    );
+  } catch {
+    return "en";
+  }
+}
+
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const [locale, setLocaleState] = useState<Locale | null>(null);
   const [ready, setReady] = useState(false);
@@ -28,9 +45,13 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
     (async () => {
       try {
         const saved = await AsyncStorage.getItem(LOCALE_KEY);
-        if (saved === "fr" || saved === "en" || saved === "es") {
+        if (isLocale(saved)) {
           setLocaleState(saved);
+          return;
         }
+        const detected = detectDeviceLocale();
+        setLocaleState(detected);
+        await AsyncStorage.setItem(LOCALE_KEY, detected);
       } finally {
         setReady(true);
       }

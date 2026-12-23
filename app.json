@@ -2,7 +2,7 @@
   "expo": {
     "name": "Blind Box Closet",
     "slug": "blind-box-closet",
-    "version": "1.1.13",
+    "version": "1.1.14",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,10 +15,11 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "52",
+      "buildNumber": "53",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
+        "CFBundleAllowMixedLocalizations": true,
         "NSPhotoLibraryUsageDescription": "Blind Box Closet utilise ta photothèque pour ajouter des images de figurines (admin).",
         "CFBundleDisplayName": "Blind Box Closet",
         "NSAppTransportSecurity": {
@@ -139,6 +140,36 @@
         "expo-tracking-transparency",
         {
           "userTrackingPermission": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Communauté."
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "fr",
+            "en",
+            "es",
+            "it",
+            "pt",
+            "de",
+            "nl",
+            "ca",
+            "hr",
+            "cs",
+            "da",
+            "fi",
+            "el",
+            "hu",
+            "nb",
+            "pl",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk"
+          ]
         }
       ]
     ],

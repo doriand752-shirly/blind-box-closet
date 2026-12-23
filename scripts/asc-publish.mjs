@@ -4,6 +4,7 @@
  *   node scripts/asc-publish.mjs            # metadata + screenshots (no submit)
  *   node scripts/asc-publish.mjs --submit   # also attach latest VALID build + submit
  *   node scripts/asc-publish.mjs --build 18 # attach a specific build number
+ *   node scripts/asc-publish.mjs --keep-screenshots # leave existing screenshots
  */
 import crypto from "node:crypto";
 import fs from "node:fs";
@@ -15,10 +16,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "store.config.json"), "utf8"));
 const args = new Set(process.argv.slice(2));
 const doSubmit = args.has("--submit");
+const keepScreenshots = args.has("--keep-screenshots");
 const buildArgIdx = process.argv.indexOf("--build");
 const wantedBuild = buildArgIdx >= 0 ? process.argv[buildArgIdx + 1] : null;
 
-const VERSION_STRING = "1.1.6";
+const VERSION_STRING = JSON.parse(fs.readFileSync(path.join(ROOT, "app.json"), "utf8")).expo.version;
 const COPYRIGHT = "2026 Dorian Dood";
 const PRIVACY = "https://doriand752-shirly.github.io/blindboxcloset/privacy.html";
 const MARKETING = "https://doriand752-shirly.github.io/blindboxcloset/";
@@ -137,14 +139,20 @@ async function ensureVersionLocale(locale, info) {
   return loc;
 }
 
-const frInfo = cfg.apple.info["fr-FR"];
-const enInfo = cfg.apple.info["en-US"];
-const frLoc = await ensureVersionLocale("fr-FR", frInfo);
-const enLoc = await ensureVersionLocale("en-US", enInfo);
+const localeEntries = Object.entries(cfg.apple.info);
+const versionLocs = [];
+for (const [locale, info] of localeEntries) {
+  versionLocs.push(await ensureVersionLocale(locale, info));
+}
 
 // --- App info: name/subtitle/privacy/categories ------------------------------
 const infos = await must("appInfos", await asc("GET", `/v1/apps/${APP_ID}/appInfos?limit=5`));
-const appInfo = infos.data[0];
+const appInfo =
+  infos.data.find(
+    (i) =>
+      i.attributes?.state &&
+      !["READY_FOR_DISTRIBUTION", "READY_FOR_SALE"].includes(i.attributes.state),
+  ) || infos.data[0];
 const APP_INFO_ID = appInfo.id;
 
 {
@@ -208,13 +216,22 @@ async function ensureAppInfoLocale(locale, name, subtitle) {
   return loc;
 }
 
-await ensureAppInfoLocale("fr-FR", frInfo.title, frInfo.subtitle);
-await ensureAppInfoLocale("en-US", enInfo.title, enInfo.subtitle);
+for (const [locale, info] of localeEntries) {
+  await ensureAppInfoLocale(locale, info.title, info.subtitle);
+}
 
 // --- Age rating --------------------------------------------------------------
+// The live appInfo (READY_FOR_DISTRIBUTION) is not editable and returns 409.
+// Declare ads on the in-flight appInfo that ships with this version.
+const editableInfo =
+  infos.data.find(
+    (i) =>
+      i.attributes?.state &&
+      !["READY_FOR_DISTRIBUTION", "READY_FOR_SALE"].includes(i.attributes.state),
+  ) || appInfo;
 const age = await must(
   "age get",
-  await asc("GET", `/v1/appInfos/${APP_INFO_ID}/ageRatingDeclaration`),
+  await asc("GET", `/v1/appInfos/${editableInfo.id}/ageRatingDeclaration`),
 );
 const ageId = age.data.id;
 {
@@ -241,7 +258,7 @@ const ageId = age.data.id;
         unrestrictedWebAccess: false,
         messagingAndChat: false,
         ageAssurance: false,
-        advertising: false,
+        advertising: true,
         parentalControls: false,
         userGeneratedContent: false,
         healthOrWellnessTopics: false,
@@ -439,22 +456,26 @@ const shotPlan = [
   { device: "ipad129", type: "APP_IPAD_PRO_3GEN_129" },
 ];
 
-for (const loc of [frLoc, enLoc]) {
-  for (const { device, type } of shotPlan) {
-    const dir = path.join(ROOT, "store", "screenshots", device);
-    if (!fs.existsSync(dir)) {
-      console.log(`! missing screenshots in ${dir}`);
-      continue;
-    }
-    const files = fs
-      .readdirSync(dir)
-      .filter((f) => f.endsWith(".png"))
-      .sort();
-    if (!files.length) continue;
-    const set = await ensureScreenshotSet(loc.id, type);
-    for (const file of files) {
-      await uploadScreenshot(set.id, path.join(dir, file));
-      log(`screenshot ${loc.attributes.locale} ${type}`, file);
+if (keepScreenshots) {
+  console.log("✓ screenshots kept");
+} else {
+  for (const loc of versionLocs) {
+    for (const { device, type } of shotPlan) {
+      const dir = path.join(ROOT, "store", "screenshots", device);
+      if (!fs.existsSync(dir)) {
+        console.log(`! missing screenshots in ${dir}`);
+        continue;
+      }
+      const files = fs
+        .readdirSync(dir)
+        .filter((f) => f.endsWith(".png"))
+        .sort();
+      if (!files.length) continue;
+      const set = await ensureScreenshotSet(loc.id, type);
+      for (const file of files) {
+        await uploadScreenshot(set.id, path.join(dir, file));
+        log(`screenshot ${loc.attributes.locale} ${type}`, file);
+      }
     }
   }
 }
@@ -512,18 +533,34 @@ if (doSubmit) {
   );
   log("build attached", build.id);
 
-  // Modern review submission flow
-  const sub = await must(
-    "create submission",
-    await asc("POST", "/v1/reviewSubmissions", {
-      data: {
-        type: "reviewSubmissions",
-        attributes: { platform: "IOS" },
-        relationships: { app: { data: { type: "apps", id: APP_ID } } },
-      },
-    }),
+  // Reuse an empty draft submission when Apple already created one.
+  const existingSubs = await must(
+    "list submissions",
+    await asc("GET", `/v1/apps/${APP_ID}/reviewSubmissions?limit=20`),
   );
-  const submissionId = sub.data.id;
+  let submissionId = null;
+  for (const candidate of existingSubs.data || []) {
+    if (candidate.attributes.state !== "READY_FOR_REVIEW" || candidate.attributes.submittedDate) continue;
+    const items = await asc("GET", `/v1/reviewSubmissions/${candidate.id}/items?limit=10`);
+    if (items.ok && !(items.j.data || []).length) {
+      submissionId = candidate.id;
+      log("reuse submission", submissionId);
+      break;
+    }
+  }
+  if (!submissionId) {
+    const sub = await must(
+      "create submission",
+      await asc("POST", "/v1/reviewSubmissions", {
+        data: {
+          type: "reviewSubmissions",
+          attributes: { platform: "IOS" },
+          relationships: { app: { data: { type: "apps", id: APP_ID } } },
+        },
+      }),
+    );
+    submissionId = sub.data.id;
+  }
   await must(
     "add item",
     await asc("POST", "/v1/reviewSubmissionItems", {

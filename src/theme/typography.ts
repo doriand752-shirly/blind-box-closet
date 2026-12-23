@@ -1,14 +1,14 @@
 import { TextStyle } from "react-native";
 
 export const fonts = {
-  regular: "Nunito_400Regular",
-  medium: "Nunito_500Medium",
-  semibold: "Nunito_600SemiBold",
-  bold: "Nunito_700Bold",
-  extrabold: "Nunito_800ExtraBold",
+  regular: "NotoSans_400Regular",
+  medium: "NotoSans_500Medium",
+  semibold: "NotoSans_600SemiBold",
+  bold: "NotoSans_700Bold",
+  extrabold: "NotoSans_800ExtraBold",
   // Soft serif for titles, brand names and big numbers.
-  display: "Fraunces_600SemiBold",
-  displayBold: "Fraunces_700Bold",
+  display: "NotoSerif_600SemiBold",
+  displayBold: "NotoSerif_700Bold",
 } as const;
 
 export const type = {

@@ -5,13 +5,16 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import {
   useFonts,
-  Nunito_400Regular,
-  Nunito_500Medium,
-  Nunito_600SemiBold,
-  Nunito_700Bold,
-  Nunito_800ExtraBold,
-} from "@expo-google-fonts/nunito";
-import { Fraunces_600SemiBold, Fraunces_700Bold } from "@expo-google-fonts/fraunces";
+  NotoSans_400Regular,
+  NotoSans_500Medium,
+  NotoSans_600SemiBold,
+  NotoSans_700Bold,
+  NotoSans_800ExtraBold,
+} from "@expo-google-fonts/noto-sans";
+import {
+  NotoSerif_600SemiBold,
+  NotoSerif_700Bold,
+} from "@expo-google-fonts/noto-serif";
 import { AuthProvider } from "./src/context/AuthContext";
 import { CommunityTabProvider } from "./src/context/CommunityTabContext";
 import { prepareMobileAds } from "./src/services/mobileAds";
@@ -28,13 +31,13 @@ export default function App() {
   }, []);
 
   const [fontsLoaded] = useFonts({
-    Nunito_400Regular,
-    Nunito_500Medium,
-    Nunito_600SemiBold,
-    Nunito_700Bold,
-    Nunito_800ExtraBold,
-    Fraunces_600SemiBold,
-    Fraunces_700Bold,
+    NotoSans_400Regular,
+    NotoSans_500Medium,
+    NotoSans_600SemiBold,
+    NotoSans_700Bold,
+    NotoSans_800ExtraBold,
+    NotoSerif_600SemiBold,
+    NotoSerif_700Bold,
   });
 
   if (!fontsLoaded) {

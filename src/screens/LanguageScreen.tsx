@@ -1,19 +1,23 @@
 import React, { useState } from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { LogoMark } from "../components/LogoMark";
+import { BackButton } from "../components/ui/BackButton";
 import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { PrimaryButton } from "../components/ui/PrimaryButton";
 import { SoftPressable } from "../components/ui/SoftPressable";
 import { LOCALE_LABELS, LOCALES, type Locale } from "../i18n";
-import { useLocale } from "../i18n/LocaleContext";
+import { detectDeviceLocale, useLocale } from "../i18n/LocaleContext";
 import { colors, fonts, radius, space, type } from "../theme";
 
 export function LanguageScreen() {
   const insets = useSafeAreaInsets();
-  const { setLocale, t } = useLocale();
-  const [picked, setPicked] = useState<Locale>("fr");
+  const navigation = useNavigation();
+  const { locale, setLocale, t } = useLocale();
+  const [picked, setPicked] = useState<Locale>(locale || detectDeviceLocale());
+  const canGoBack = navigation.canGoBack();
 
   return (
     <View
@@ -28,34 +32,43 @@ export function LanguageScreen() {
       ]}
     >
       <CenteredColumn>
-      <LogoMark size={72} style={styles.logo} />
-      <Text style={styles.title}>{t("languageTitle")}</Text>
-      <Text style={styles.subtitle}>{t("languageSubtitle")}</Text>
+        {canGoBack ? <BackButton onPress={() => navigation.goBack()} label={t("back")} /> : null}
+        <LogoMark size={72} style={styles.logo} />
+        <Text style={styles.title}>{t("languageTitle")}</Text>
+        <Text style={styles.subtitle}>{t("languageSubtitle")}</Text>
 
-      <View style={styles.list}>
-        {LOCALES.map((code) => {
-          const on = picked === code;
-          return (
-            <SoftPressable
-              key={code}
-              style={[styles.row, on && styles.rowOn]}
-              onPress={() => setPicked(code)}
-              scaleTo={0.98}
-            >
-              <Text style={styles.rowLabel}>{LOCALE_LABELS[code]}</Text>
-              <View style={[styles.radio, on && styles.radioOn]}>
-                {on ? <Ionicons name="checkmark" size={14} color={colors.white} /> : null}
-              </View>
-            </SoftPressable>
-          );
-        })}
-      </View>
+        <ScrollView
+          style={styles.list}
+          contentContainerStyle={styles.listContent}
+          showsVerticalScrollIndicator={false}
+        >
+          {LOCALES.map((code) => {
+            const on = picked === code;
+            return (
+              <SoftPressable
+                key={code}
+                style={[styles.row, on && styles.rowOn]}
+                onPress={() => setPicked(code)}
+                scaleTo={0.98}
+              >
+                <Text style={styles.rowLabel}>{LOCALE_LABELS[code]}</Text>
+                <View style={[styles.radio, on && styles.radioOn]}>
+                  {on ? <Ionicons name="checkmark" size={14} color={colors.white} /> : null}
+                </View>
+              </SoftPressable>
+            );
+          })}
+        </ScrollView>
 
-      <PrimaryButton
-        label={t("languageContinue")}
-        icon="arrow-forward"
-        onPress={() => setLocale(picked)}
-      />
+        <PrimaryButton
+          label={t("languageContinue")}
+          icon="arrow-forward"
+          onPress={() => {
+            void setLocale(picked).then(() => {
+              if (canGoBack) navigation.goBack();
+            });
+          }}
+        />
       </CenteredColumn>
     </View>
   );
@@ -75,9 +88,10 @@ const styles = StyleSheet.create({
     ...type.body,
     color: colors.textMuted,
     marginTop: space.sm,
-    marginBottom: space.xxl,
+    marginBottom: space.lg,
   },
-  list: { gap: space.md, flex: 1 },
+  list: { flex: 1 },
+  listContent: { gap: space.md, paddingBottom: space.lg },
   row: {
     backgroundColor: colors.bgCard,
     borderRadius: radius.lg,
