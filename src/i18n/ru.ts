@@ -192,6 +192,7 @@ export const ru: Dictionary = {
   rateNow: "Сейчас",
   rateLater: "Позже",
   rateNever: "Больше не спрашивать",
+  rateTest: "Проверить оценку",
   newsAcquired: "{name} только что получил(а) новую фигурку {brand} из серии {series}: {figure}",
   newsTrade: "{name} выставил(а) {figure} ({series}) на обмен",
   newsAnnouncement: "Объявление",
@@ -216,6 +217,10 @@ export const ru: Dictionary = {
   adminInstalls: "Обнаруженные установки",
   adminInstallsHint:
     "Это не число загрузок из App Store или Play Store. Каждая установка один раз отправляет идентификатор.",
+  adminSignups7d: "Аккаунты за последние 7 дней",
+  adminAdmob7d: "Доход AdMob за 7 дней",
+  adminAdmobTotal: "Оценочный доход AdMob",
+  adminAdmobHint: "Оценочные суммы AdMob, тихоокеанское время. Реальная выплата приходит позже.",
   adminNoReports: "Нет сообщений",
   adminBugNew: "Новое",
   adminBugRead: "Прочитано",

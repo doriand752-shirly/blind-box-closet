@@ -22,6 +22,11 @@ async function openStoreReview() {
   await Linking.openURL(WRITE_REVIEW_URL);
 }
 
+/** Admin test: show the native rating sheet immediately. */
+export async function forceStoreReview() {
+  await StoreReview.requestReview();
+}
+
 export function startStoreReviewWatch(): () => void {
   if (Platform.OS !== "ios") return () => undefined;
 

@@ -192,6 +192,7 @@ export const sv: Dictionary = {
   rateNow: "Nu",
   rateLater: "Senare",
   rateNever: "Fråga mig inte igen",
+  rateTest: "Testa betyget",
   newsAcquired: "{name} har precis fått en ny {brand} från serien {series}: {figure}",
   newsTrade: "{name} har lagt upp {figure} ({series}) för byte",
   newsAnnouncement: "Meddelande",
@@ -216,6 +217,10 @@ export const sv: Dictionary = {
   adminInstalls: "Upptäckta installationer",
   adminInstallsHint:
     "Det här är inte antalet nedladdningar från App Store eller Play Store. Varje installation skickar ett id en gång.",
+  adminSignups7d: "Skapade konton, senaste 7 dagarna",
+  adminAdmob7d: "AdMob-intäkt, senaste 7 dagarna",
+  adminAdmobTotal: "Uppskattad AdMob-intäkt",
+  adminAdmobHint: "Uppskattade AdMob-belopp, Stillahavstid. Den riktiga utbetalningen kommer senare.",
   adminNoReports: "Inga rapporter",
   adminBugNew: "Ny",
   adminBugRead: "Läst",

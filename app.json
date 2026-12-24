@@ -2,7 +2,7 @@
   "expo": {
     "name": "Blind Box Closet",
     "slug": "blind-box-closet",
-    "version": "1.1.15",
+    "version": "1.1.16",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "54",
+      "buildNumber": "55",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",

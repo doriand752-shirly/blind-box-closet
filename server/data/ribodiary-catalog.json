@@ -1,0 +1,350 @@
+{
+  "brand": {
+    "slug": "ribodiary",
+    "name": "RiboDiary",
+    "name_ja": null,
+    "accent_color": "#E4F0DC",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-bearibo.jpg"
+  },
+  "series": [
+    {
+      "slug": "forest-gathering-day",
+      "name_en": "Forest Gathering Day",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-bearibo.jpg"
+        },
+        {
+          "name_en": "Iceymel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-iceymel.jpg"
+        },
+        {
+          "name_en": "Peippi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-peippi.jpg"
+        },
+        {
+          "name_en": "Furrychiii",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-furrychiii.jpg"
+        },
+        {
+          "name_en": "Memicchi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-memicchi.jpg"
+        },
+        {
+          "name_en": "Joeius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-joeius.jpg"
+        },
+        {
+          "name_en": "Candy Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-candy-bearibo.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "forest-gathering-day-hand-towel",
+      "name_en": "Forest Gathering Day Hand Towel",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 2,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Peippi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-peippi.jpg"
+        },
+        {
+          "name_en": "Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-bearibo.jpg"
+        },
+        {
+          "name_en": "Furrychiii",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-furrychiii.jpg"
+        },
+        {
+          "name_en": "Memicchi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-memicchi.jpg"
+        },
+        {
+          "name_en": "Iceymel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-iceymel.jpg"
+        },
+        {
+          "name_en": "Joeius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-joeius.jpg"
+        },
+        {
+          "name_en": "Candy Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-hand-towel-candy-bearibo.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "forest-gathering-day-plush-doll-pendant",
+      "name_en": "Forest Gathering Day Plush Doll Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 3,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-bearibo.jpg"
+        },
+        {
+          "name_en": "Peippi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-peippi.jpg"
+        },
+        {
+          "name_en": "Furrychiii",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-furrychiii.jpg"
+        },
+        {
+          "name_en": "Memicchi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-memicchi.jpg"
+        },
+        {
+          "name_en": "Iceymel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-iceymel.jpg"
+        },
+        {
+          "name_en": "Joeius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-joeius.jpg"
+        },
+        {
+          "name_en": "Candy Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-doll-pendant-candy-bearibo.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "forest-gathering-day-plush-mini-bag",
+      "name_en": "Forest Gathering Day Plush Mini Bag",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 4,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Furrychiii",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-furrychiii.jpg"
+        },
+        {
+          "name_en": "Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-bearibo.jpg"
+        },
+        {
+          "name_en": "Memicchi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-memicchi.jpg"
+        },
+        {
+          "name_en": "Joeius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-joeius.jpg"
+        },
+        {
+          "name_en": "Iceymel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-iceymel.jpg"
+        },
+        {
+          "name_en": "Peippi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-peippi.jpg"
+        },
+        {
+          "name_en": "Candy Bearibo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/ribodiary-forest-gathering-day-plush-mini-bag-candy-bearibo.jpg"
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:34:06.997Z",
+    "totalFigures": 28,
+    "withImages": 28,
+    "coveragePct": 100,
+    "missingCount": 0,
+    "filledAt": "2026-12-14T22:44:55.468Z",
+    "filled": 0,
+    "stillMissing": 0
+  }
+}

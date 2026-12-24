@@ -1,6 +1,7 @@
 import type { FastifyInstance } from "fastify";
 import { USER_SELECT, requireAdmin, requireUser, type AuthUser } from "./auth";
 import { ACTIVITY_VISIBLE_SQL } from "./activity";
+import { fetchAdmobRevenueLast7Days } from "./admob";
 import { query } from "./db";
 import { mergeAccountWishlistLikes, mergeInstallLikes } from "./likes";
 
@@ -441,7 +442,33 @@ export function registerSocialRoutes(app: FastifyInstance) {
            (SELECT COUNT(*)::int FROM users) AS accounts,
            (SELECT COUNT(*)::int FROM app_installs) AS installs_detected`,
       );
-      return result.rows[0];
+      const daily = await query<{ day: string; count: number }>(
+        `WITH days AS (
+           SELECT generate_series(
+             ((CURRENT_TIMESTAMP AT TIME ZONE 'Europe/Paris')::date - 6),
+             (CURRENT_TIMESTAMP AT TIME ZONE 'Europe/Paris')::date,
+             '1 day'::interval
+           )::date AS day
+         )
+         SELECT to_char(days.day, 'YYYY-MM-DD') AS day,
+                COUNT(users.id)::int AS count
+         FROM days
+         LEFT JOIN users
+           ON (users.created_at AT TIME ZONE 'Europe/Paris')::date = days.day
+         GROUP BY days.day
+         ORDER BY days.day`,
+      );
+      let admob = null;
+      try {
+        admob = await fetchAdmobRevenueLast7Days();
+      } catch (admobError) {
+        request.log.warn({ err: admobError }, "AdMob revenue unavailable");
+      }
+      return {
+        ...result.rows[0],
+        accounts_by_day: daily.rows,
+        admob,
+      };
     } catch (e: any) {
       return reply.code(e.statusCode || 401).send({ error: e.message });
     }

@@ -21,6 +21,7 @@ import {
   importCollectionFile,
 } from "../services/collectionTransfer";
 import { PRIVACY_URL, SUPPORT_URL } from "../services/links";
+import { forceStoreReview } from "../services/storeReview";
 import { colors, radius, space, type } from "../theme";
 
 const APP_VERSION = Constants.expoConfig?.version ?? null;
@@ -123,6 +124,13 @@ export function SettingsScreen() {
               label={t("adminUi")}
               icon="construct-outline"
               onPress={() => navigation.navigate("Admin")}
+            />
+            <SettingsRow
+              label={t("rateTest")}
+              icon="star-outline"
+              onPress={() => {
+                void forceStoreReview().catch(() => undefined);
+              }}
             />
           </View>
         ) : null}

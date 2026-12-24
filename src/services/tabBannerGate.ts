@@ -7,94 +7,127 @@ const UNLOCK_KEY = "bbc_tab_banner_unlocked";
 const LIMIT_MS = 5 * 60 * 1000;
 
 /**
- * First-time gate for the Home / Friends banner.
+ * First-time gate for every ad surface.
  * Usage is cumulative and pauses in the background. Once it reaches 5 minutes,
- * the banner stays allowed on later launches. Power users are filtered elsewhere.
+ * ads stay allowed on later launches. Power users are filtered elsewhere.
  */
-export function useTabBannerUnlocked(): boolean {
-  const [unlocked, setUnlocked] = useState(false);
+let unlocked = false;
+let stored = 0;
+let sessionStart: number | null = null;
+let timer: ReturnType<typeof setTimeout> | null = null;
+let watchers = 0;
+let hydrating: Promise<void> | null = null;
+let appSub: { remove: () => void } | null = null;
+const listeners = new Set<() => void>();
 
-  useEffect(() => {
-    let alive = true;
-    let done = false;
-    let stored = 0;
-    let sessionStart: number | null = null;
-    let timer: ReturnType<typeof setTimeout> | null = null;
+function emit() {
+  listeners.forEach((listener) => listener());
+}
 
-    const elapsed = () =>
-      stored + (sessionStart ? Math.max(0, Date.now() - sessionStart) : 0);
+function elapsed() {
+  return stored + (sessionStart ? Math.max(0, Date.now() - sessionStart) : 0);
+}
 
-    const persistUsage = () => {
-      if (sessionStart) {
-        stored += Math.max(0, Date.now() - sessionStart);
-        sessionStart = Date.now();
-      }
-      AsyncStorage.setItem(USAGE_KEY, String(stored)).catch(() => undefined);
-    };
+function persistUsage() {
+  if (sessionStart) {
+    stored += Math.max(0, Date.now() - sessionStart);
+    sessionStart = Date.now();
+  }
+  AsyncStorage.setItem(USAGE_KEY, String(stored)).catch(() => undefined);
+}
 
-    const unlock = () => {
-      if (!alive || done) return;
-      done = true;
-      setUnlocked(true);
-      persistUsage();
-      AsyncStorage.setItem(UNLOCK_KEY, "1").catch(() => undefined);
-      if (timer) {
-        clearTimeout(timer);
-        timer = null;
-      }
-    };
+function clearTimer() {
+  if (!timer) return;
+  clearTimeout(timer);
+  timer = null;
+}
 
-    const arm = () => {
-      if (done) return;
-      if (timer) clearTimeout(timer);
-      const left = LIMIT_MS - elapsed();
-      if (left <= 0) {
-        unlock();
-        return;
-      }
-      timer = setTimeout(unlock, left);
-    };
+function unlock() {
+  if (unlocked) return;
+  unlocked = true;
+  persistUsage();
+  AsyncStorage.setItem(UNLOCK_KEY, "1").catch(() => undefined);
+  clearTimer();
+  emit();
+}
 
-    const onChange = (state: string) => {
-      if (done) return;
-      if (state === "active") {
-        sessionStart = Date.now();
-        arm();
-        return;
-      }
-      if (!sessionStart) return;
-      stored += Math.max(0, Date.now() - sessionStart);
-      sessionStart = null;
-      AsyncStorage.setItem(USAGE_KEY, String(stored)).catch(() => undefined);
-      if (timer) {
-        clearTimeout(timer);
-        timer = null;
-      }
-    };
+function arm() {
+  if (unlocked || watchers === 0) return;
+  clearTimer();
+  const left = LIMIT_MS - elapsed();
+  if (left <= 0) {
+    unlock();
+    return;
+  }
+  timer = setTimeout(unlock, left);
+}
 
-    void (async () => {
+function onChange(state: string) {
+  if (unlocked || watchers === 0) return;
+  if (state === "active") {
+    sessionStart = Date.now();
+    arm();
+    return;
+  }
+  if (!sessionStart) return;
+  stored += Math.max(0, Date.now() - sessionStart);
+  sessionStart = null;
+  AsyncStorage.setItem(USAGE_KEY, String(stored)).catch(() => undefined);
+  clearTimer();
+}
+
+function hydrate(): Promise<void> {
+  if (!hydrating) {
+    hydrating = (async () => {
       const flag = await AsyncStorage.getItem(UNLOCK_KEY);
-      if (!alive) return;
       if (flag === "1") {
-        done = true;
-        setUnlocked(true);
+        unlocked = true;
+        emit();
         return;
       }
       const raw = await AsyncStorage.getItem(USAGE_KEY);
-      if (!alive || done) return;
       stored = Number(raw) || 0;
-      if (AppState.currentState === "active") sessionStart = Date.now();
-      arm();
     })();
+  }
+  return hydrating;
+}
 
-    const sub = AppState.addEventListener("change", onChange);
+function beginWatch() {
+  void hydrate().then(() => {
+    if (watchers === 0 || unlocked) return;
+    if (!appSub) appSub = AppState.addEventListener("change", onChange);
+    if (AppState.currentState === "active") sessionStart = Date.now();
+    arm();
+  });
+}
+
+function endWatch() {
+  if (!unlocked) persistUsage();
+  sessionStart = null;
+  clearTimer();
+  appSub?.remove();
+  appSub = null;
+}
+
+export function useAdsUnlocked(): boolean {
+  const [value, setValue] = useState(unlocked);
+
+  useEffect(() => {
+    const sync = () => setValue(unlocked);
+    listeners.add(sync);
+    watchers += 1;
+    if (watchers === 1) beginWatch();
+    sync();
     return () => {
-      alive = false;
-      if (!done) persistUsage();
-      if (timer) clearTimeout(timer);
-      sub.remove();
+      listeners.delete(sync);
+      watchers -= 1;
+      if (watchers === 0) endWatch();
     };
   }, []);
 
-  return unlocked;
+  return value;
+}
+
+export function useTabBannerUnlocked(): boolean {
+  return useAdsUnlocked();
 }

@@ -1,0 +1,2632 @@
+{
+  "brand": {
+    "slug": "sweet-bean",
+    "name": "Sweet Bean",
+    "name_ja": null,
+    "accent_color": "#F8E0E8",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-you-are-my-sweet-bean.jpg"
+  },
+  "series": [
+    {
+      "slug": "celebrate-ordinary-days",
+      "name_en": "Celebrate Ordinary Days",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Scene Sets You Are My Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-you-are-my-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Scene Sets Secret Sweet Dreams to You",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Scene Sets Destined to Meet You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-destined-to-meet-you.jpg"
+        },
+        {
+          "name_en": "Scene Sets Bubble Bath Summer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-bubble-bath-summer.jpg"
+        },
+        {
+          "name_en": "Scene Sets You Are My Only One",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-you-are-my-only-one.jpg"
+        },
+        {
+          "name_en": "Scene Sets Journey to the Cloud",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-journey-to-the-cloud.jpg"
+        },
+        {
+          "name_en": "Scene Sets Guard the Secret Base",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-guard-the-secret-base.jpg"
+        },
+        {
+          "name_en": "Scene Sets Bravery Challenge of the Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-bravery-challenge-of-the-day.jpg"
+        },
+        {
+          "name_en": "Scene Sets Rainbow Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-rainbow-hug.jpg"
+        },
+        {
+          "name_en": "Scene Sets Date with Autumn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-celebrate-ordinary-days-scene-sets-date-with-autumn.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "supermarket-2",
+      "name_en": "Supermarket 2",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Chocolate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-chocolate.jpg"
+        },
+        {
+          "name_en": "Crisp Pea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-crisp-pea.jpg"
+        },
+        {
+          "name_en": "Peach Biscuit Stick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-peach-biscuit-stick.jpg"
+        },
+        {
+          "name_en": "Sandwich Biscuit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-sandwich-biscuit.jpg"
+        },
+        {
+          "name_en": "Yakisoba Bread",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-yakisoba-bread.jpg"
+        },
+        {
+          "name_en": "Fried Chicken",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-fried-chicken.jpg"
+        },
+        {
+          "name_en": "Meat Bun",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-meat-bun.jpg"
+        },
+        {
+          "name_en": "Frozen Pizza",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-frozen-pizza.jpg"
+        },
+        {
+          "name_en": "Lemon Sparkling Water",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-lemon-sparkling-water.jpg"
+        },
+        {
+          "name_en": "Canned Coffee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-canned-coffee.jpg"
+        },
+        {
+          "name_en": "Rain Gear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-rain-gear.jpg"
+        },
+        {
+          "name_en": "Washing Liquid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-washing-liquid.jpg"
+        },
+        {
+          "name_en": "Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-blind-box.jpg"
+        },
+        {
+          "name_en": "Mascot Clerk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-supermarket-2-mascot-clerk.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "the-language-of-love",
+      "name_en": "The Language of Love",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Kiss",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-kiss.png"
+        },
+        {
+          "name_en": "I Believe in You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-i-believe-in-you.png"
+        },
+        {
+          "name_en": "Have a Great Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-have-a-great-day.png"
+        },
+        {
+          "name_en": "Let's Be Best Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-lets-be-best-friends.png"
+        },
+        {
+          "name_en": "Call Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-call-me.png"
+        },
+        {
+          "name_en": "You Are the Best",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-you-are-the-best.png"
+        },
+        {
+          "name_en": "I Need You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-i-need-you.png"
+        },
+        {
+          "name_en": "Morning",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-morning.jpg"
+        },
+        {
+          "name_en": "For You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-for-you.jpg"
+        },
+        {
+          "name_en": "Good Night",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-good-night.png"
+        },
+        {
+          "name_en": "Romantic Letter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-romantic-letter.png"
+        },
+        {
+          "name_en": "Can't Wait to See You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-the-language-of-love-cant-wait-to-see-you.png"
+        },
+        {
+          "name_en": "Forever Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "days-of-sparkles-blind-box",
+      "name_en": "Days of Sparkles Blind Box",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Yay Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Party Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Stage Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Adventure Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Playtime Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Make a Wish Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "I Like You Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Lucky Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Dreamy Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Wow Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Sweet Note Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        },
+        {
+          "name_en": "Sweet Memory Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Wander Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "frozen-time-dessert-box",
+      "name_en": "Frozen Time Dessert Box",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Buche De Noel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-buche-de-noel.jpg"
+        },
+        {
+          "name_en": "Hot Chocolate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-hot-chocolate.jpg"
+        },
+        {
+          "name_en": "Frosty Gingerbread House",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-frosty-gingerbread-house.jpg"
+        },
+        {
+          "name_en": "Bell Puff",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-bell-puff.jpg"
+        },
+        {
+          "name_en": "Red Velvet Cupcake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-red-velvet-cupcake.jpg"
+        },
+        {
+          "name_en": "Winter Marshmallow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-winter-marshmallow.jpg"
+        },
+        {
+          "name_en": "Cherry Chocolate Waffle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-cherry-chocolate-waffle.jpg"
+        },
+        {
+          "name_en": "Cream Cake Roll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-cream-cake-roll.jpg"
+        },
+        {
+          "name_en": "Cinnamon Butter Baked Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-cinnamon-butter-baked-apple.jpg"
+        },
+        {
+          "name_en": "Pink Blessing Jelly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-frozen-time-dessert-box-pink-blessing-jelly.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "fruit-world-adventure",
+      "name_en": "Fruit World Adventure",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Lemon Diver",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-lemon-diver.jpg"
+        },
+        {
+          "name_en": "Lazy Banana",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-lazy-banana.jpg"
+        },
+        {
+          "name_en": "Pear Runner",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-pear-runner.jpg"
+        },
+        {
+          "name_en": "Gardener Grapes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-gardener-grapes.jpg"
+        },
+        {
+          "name_en": "Watermelon Warrior",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-watermelon-warrior.jpg"
+        },
+        {
+          "name_en": "Hunter Penguin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-hunter-penguin.jpg"
+        },
+        {
+          "name_en": "Peach Princess",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-peach-princess.jpg"
+        },
+        {
+          "name_en": "Orange Alchemist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-orange-alchemist.jpg"
+        },
+        {
+          "name_en": "Strawberry Take Off",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-strawberry-take-off.jpg"
+        },
+        {
+          "name_en": "Cherry Treasure Hunter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-cherry-treasure-hunter.jpg"
+        },
+        {
+          "name_en": "Grass-skiing Lychee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-grass-skiing-lychee.jpg"
+        },
+        {
+          "name_en": "Rowing Pineapple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-rowing-pineapple.jpg"
+        },
+        {
+          "name_en": "Berry Tunes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-fruit-world-adventure-berry-tunes.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "growth-illustration",
+      "name_en": "Growth Illustration",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "My First Year",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-my-first-year.jpg"
+        },
+        {
+          "name_en": "Playing With Water",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-playing-with-water.jpg"
+        },
+        {
+          "name_en": "Learning To Walk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-learning-to-walk.jpg"
+        },
+        {
+          "name_en": "Musical Talent",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-musical-talent.jpg"
+        },
+        {
+          "name_en": "As If I'm Talking",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-as-if-im-talking.jpg"
+        },
+        {
+          "name_en": "Don't Want Milk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-dont-want-milk.jpg"
+        },
+        {
+          "name_en": "Don't Wanna Sleep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-dont-wanna-sleep.jpg"
+        },
+        {
+          "name_en": "Scary Scary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-growth-illustration-scary-scary.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "i-want-a-hug",
+      "name_en": "I Want a Hug",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 8,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "When l'm Sad",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-sad.png"
+        },
+        {
+          "name_en": "When l'm Sick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-sick.png"
+        },
+        {
+          "name_en": "When l Want a Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "When l'm in Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-in-love.png"
+        },
+        {
+          "name_en": "When l'm a Little Devil",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-a-little-devil.png"
+        },
+        {
+          "name_en": "When l Try to Be Good",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-l-try-to-be-good.png"
+        },
+        {
+          "name_en": "When l'm Sleeping",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-sleeping.png"
+        },
+        {
+          "name_en": "When l Don't Want to Get up",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-l-dont-want-to-get-up.png"
+        },
+        {
+          "name_en": "When l Get Something",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-l-get-something.png"
+        },
+        {
+          "name_en": "When l'm Ambitious",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-ambitious.png"
+        },
+        {
+          "name_en": "Beforel Became Numb",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-beforel-became-numb.png"
+        },
+        {
+          "name_en": "When l'm Angry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-lm-angry.png"
+        },
+        {
+          "name_en": "When l Feel Peaceful",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-i-want-a-hug-when-l-feel-peaceful.png"
+        }
+      ]
+    },
+    {
+      "slug": "spooky-tales",
+      "name_en": "Spooky Tales",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Mummy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-mummy.jpg"
+        },
+        {
+          "name_en": "Werewolf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-werewolf.jpg"
+        },
+        {
+          "name_en": "Skeleton Gentleman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-skeleton-gentleman.jpg"
+        },
+        {
+          "name_en": "Little Zombie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-little-zombie.jpg"
+        },
+        {
+          "name_en": "Forest Witch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-forest-witch.jpg"
+        },
+        {
+          "name_en": "Snow Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-snow-monster.jpg"
+        },
+        {
+          "name_en": "Pumpkin Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-pumpkin-monster.jpg"
+        },
+        {
+          "name_en": "Poisonous Mushroom Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-poisonous-mushroom-monster.jpg"
+        },
+        {
+          "name_en": "Cat Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-cat-monster.jpg"
+        },
+        {
+          "name_en": "Frankenstein",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-frankenstein.jpg"
+        },
+        {
+          "name_en": "Vampire",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-vampire.jpg"
+        },
+        {
+          "name_en": "Grim Reaper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-spooky-tales-grim-reaper.jpg"
+        },
+        {
+          "name_en": "Shackled Ghost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "24-hour-convenience-store",
+      "name_en": "24 Hour Convenience Store",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 10,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Sell Fast Food",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Checkout Cashier",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Breakfast Coffee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Shelves",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "In Shopping",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-24-hour-convenience-store-in-shopping.jpg"
+        },
+        {
+          "name_en": "Reuse Classification",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Cooking Food",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Iced Drinks",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Newspapers and Magazines",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Authentic Oden",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "i-am-here",
+      "name_en": "I Am Here",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 11,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Caravan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Computer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Refrigerator",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Washing Machine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Telephone Booth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "UFO Catcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Clock",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Electronic Pets",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Mobile Phone",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Doghouse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Gashapon Machine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        },
+        {
+          "name_en": "Sleeping Cabin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Vintage TV",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "instinctoy-sweet-together",
+      "name_en": "Instinctoy Sweet Together",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Vincent Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-vincent-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Liquid Box Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-liquid-box-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Halloween Inc Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-halloween-inc-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Monster Fluffy Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-monster-fluffy-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Ice Liquid Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-ice-liquid-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Liquid Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-liquid-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Liquid Stage Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-liquid-stage-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Boo Oma Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-boo-oma-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Milly Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-milly-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Curio Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-curio-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Snowy Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-snowy-sweet-bean.jpg"
+        },
+        {
+          "name_en": "Mucky Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Gyawo Sweet Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-instinctoy-sweet-together-gyawo-sweet-bean.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "your-exclusive-holiday",
+      "name_en": "Your Exclusive Holiday",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 13,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Snowflake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-snowflake.png"
+        },
+        {
+          "name_en": "Crystal Ball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Collecting Wishes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-collecting-wishes.png"
+        },
+        {
+          "name_en": "Gingerbread Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-gingerbread-friends.png"
+        },
+        {
+          "name_en": "Kitten and Yarn Ball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-kitten-and-yarn-ball.png"
+        },
+        {
+          "name_en": "Honey Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-honey-bear.png"
+        },
+        {
+          "name_en": "Ski Season",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-ski-season.png"
+        },
+        {
+          "name_en": "Star Wish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-star-wish.png"
+        },
+        {
+          "name_en": "Gift Delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Angel's Blessing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-angels-blessing.png"
+        },
+        {
+          "name_en": "Bear Bell",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-bear-bell.png"
+        },
+        {
+          "name_en": "Holiday Snowman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-holiday-snowman.png"
+        },
+        {
+          "name_en": "Snowman Bell",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-your-exclusive-holiday-snowman-bell.png"
+        }
+      ]
+    },
+    {
+      "slug": "afternoon-tea",
+      "name_en": "Afternoon Tea",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 14,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Heart Glow Desk Lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Pink Dream Candle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Love Train Candy Jar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Sweet Heart Suger Jar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Afternoon Tea Photo Frame",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Pink Dream Teapot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Spring Flower Tea Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Sweet Call",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "kitten Love Clock",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Little Wooden Horse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "ghosts",
+      "name_en": "Ghosts",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 15,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Yeti",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Werewolf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Demon Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Poisonous Mushroom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Mummy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Zombie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Vampire",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Frankenstein",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Pumpkin Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Skeleton Gentleman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Wizard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        },
+        {
+          "name_en": "Judge Angel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Ghost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "akihabara",
+      "name_en": "Akihabara",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 16,
+      "release_year": 2021,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Pain Car",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-pain-car.jpg"
+        },
+        {
+          "name_en": "UFO Catcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-ufo-catcher.jpg"
+        },
+        {
+          "name_en": "Arcade game",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-arcade-game.jpg"
+        },
+        {
+          "name_en": "Photo Sticker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-photo-sticker.jpg"
+        },
+        {
+          "name_en": "Cashapon Machine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Figure",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-figure.jpg"
+        },
+        {
+          "name_en": "Cyborg Soldier",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-cyborg-soldier.jpg"
+        },
+        {
+          "name_en": "Girl Group",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-girl-group.jpg"
+        },
+        {
+          "name_en": "Virtual Idol",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-virtual-idol.jpg"
+        },
+        {
+          "name_en": "Maid Cafe",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-maid-cafe.jpg"
+        },
+        {
+          "name_en": "Call Otaku",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-call-otaku.jpg"
+        },
+        {
+          "name_en": "Comic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-comic.jpg"
+        },
+        {
+          "name_en": "AKIBA Building",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-akihabara-akiba-building.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "animal-babies",
+      "name_en": "Animal Babies",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 17,
+      "release_year": 2021,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "The Frog Prince",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "The Octopus Baby Walker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Polar Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Chick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Bee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Kitten",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Snail",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Penguin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Unicorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Piglet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/sweetbean-animal-babies-piglet.jpg"
+        },
+        {
+          "name_en": "Sheep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Baby Mouse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "animals-play",
+      "name_en": "Animal's Play",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 18,
+      "release_year": 2021,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Feeder Tiger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Baby Hedgehog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Elephant Housekeeper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Plush Chick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Kitty Painter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Rabbit Drummer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Cheese Mouse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Bamboo Panda",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Flower Piggy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Cutie Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "supermarket-series-1",
+      "name_en": "Supermarket Series 1",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 19,
+      "release_year": 2020,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Coke",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Cup Noodles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Frozen Dumplings",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Grape Juice",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Jelly Bean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Jelly Ice Cream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Koala Cookies",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Popcorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Potato Chips",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Pots",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Strawberry Milk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        },
+        {
+          "name_en": "Tissue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Shopping Cart Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        },
+        {
+          "name_en": "Cashier",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "standalone-figures",
+      "name_en": "Standalone Figures",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 20,
+      "release_year": null,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Grow Up Quickly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Easter Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Bedtime Story",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Hot Spring Travel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Snowman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Mysgift",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Christmas Frosted Sugar Cookie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Water Dispenser Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:35:06.590Z",
+    "totalFigures": 237,
+    "withImages": 127,
+    "coveragePct": 54,
+    "missingCount": 164,
+    "filledAt": "2026-12-14T23:21:43.658Z",
+    "filled": 12,
+    "stillMissing": 110
+  }
+}

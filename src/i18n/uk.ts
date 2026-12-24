@@ -192,6 +192,7 @@ export const uk: Dictionary = {
   rateNow: "Зараз",
   rateLater: "Пізніше",
   rateNever: "Більше не питати",
+  rateTest: "Перевірити оцінку",
   newsAcquired: "{name} щойно має новий {brand} із серії {series}: {figure}",
   newsTrade: "{name} виставляє {figure} ({series}) на обмін",
   newsAnnouncement: "Оголошення",
@@ -216,6 +217,10 @@ export const uk: Dictionary = {
   adminInstalls: "Виявлені встановлення",
   adminInstallsHint:
     "Це не кількість завантажень з App Store чи Play Store. Кожне встановлення один раз надсилає ідентифікатор.",
+  adminSignups7d: "Облікові записи за 7 днів",
+  adminAdmob7d: "Дохід AdMob за 7 днів",
+  adminAdmobTotal: "Оціночний дохід AdMob",
+  adminAdmobHint: "Оціночні суми AdMob, тихоокеанський час. Реальна виплата надходить пізніше.",
   adminNoReports: "Немає повідомлень",
   adminBugNew: "Нове",
   adminBugRead: "Прочитано",

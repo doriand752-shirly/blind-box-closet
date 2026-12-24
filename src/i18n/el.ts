@@ -192,6 +192,7 @@ export const el: Dictionary = {
   rateNow: "Τώρα",
   rateLater: "Αργότερα",
   rateNever: "Να μην με ρωτήσεις ξανά",
+  rateTest: "Δοκιμή αξιολόγησης",
   newsAcquired: "{name} μόλις απέκτησε νέο {brand} από τη σειρά {series}: {figure}",
   newsTrade: "{name} έβαλε το {figure} ({series}) για ανταλλαγή",
   newsAnnouncement: "Ανακοίνωση",
@@ -216,6 +217,10 @@ export const el: Dictionary = {
   adminInstalls: "Εντοπισμένες εγκαταστάσεις",
   adminInstallsHint:
     "Αυτό δεν είναι ο αριθμός λήψεων από το App Store ή το Play Store. Κάθε εγκατάσταση στέλνει ένα αναγνωριστικό μία φορά.",
+  adminSignups7d: "Λογαριασμοί, τελευταίες 7 ημέρες",
+  adminAdmob7d: "Έσοδα AdMob, τελευταίες 7 ημέρες",
+  adminAdmobTotal: "Εκτιμώμενα έσοδα AdMob",
+  adminAdmobHint: "Εκτιμώμενα ποσά AdMob, ώρα Ειρηνικού. Η πραγματική πληρωμή έρχεται αργότερα.",
   adminNoReports: "Καμία αναφορά",
   adminBugNew: "Νέο",
   adminBugRead: "Διαβασμένο",

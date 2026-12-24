@@ -1,0 +1,3734 @@
+{
+  "brand": {
+    "slug": "nanci",
+    "name": "Nanci",
+    "name_ja": null,
+    "accent_color": "#FFF0CB",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-potted-plant.webp"
+  },
+  "series": [
+    {
+      "slug": "museum-of-fantasy",
+      "name_en": "Museum of Fantasy",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Potted Plant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-potted-plant.webp"
+        },
+        {
+          "name_en": "Crystal Muse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-crystal-muse.webp"
+        },
+        {
+          "name_en": "Clockwork Dancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-clockwork-dancer.webp"
+        },
+        {
+          "name_en": "Time Guardian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-time-guardian.webp"
+        },
+        {
+          "name_en": "Fairy Specimen",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-fairy-specimen.webp"
+        },
+        {
+          "name_en": "Raven",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-raven.webp"
+        },
+        {
+          "name_en": "Perfume Lady",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-perfume-lady.webp"
+        },
+        {
+          "name_en": "Collector",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-collector.webp"
+        },
+        {
+          "name_en": "Prayer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-prayer.webp"
+        },
+        {
+          "name_en": "Painting Escapee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-painting-escapee.webp"
+        },
+        {
+          "name_en": "Unicorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-unicorn.webp"
+        },
+        {
+          "name_en": "Puppet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-puppet.webp"
+        },
+        {
+          "name_en": "Mermaid Seashell",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-museum-of-fantasy-mermaid-seashell.webp"
+        }
+      ]
+    },
+    {
+      "slug": "chinese-poetry",
+      "name_en": "Chinese Poetry",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Play the Zither Quietly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-play-the-zither-quietly.webp"
+        },
+        {
+          "name_en": "Drink with the Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-drink-with-the-moon.webp"
+        },
+        {
+          "name_en": "Enjoy Chinese Natural View",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-enjoy-chinese-natural-view.webp"
+        },
+        {
+          "name_en": "Sleep in Loving Spring",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-sleep-in-loving-spring.webp"
+        },
+        {
+          "name_en": "Fly to the Sky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-fly-to-the-sky.webp"
+        },
+        {
+          "name_en": "Share Jumble Beads with Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-share-jumble-beads-with-friends.webp"
+        },
+        {
+          "name_en": "Walk Alone and Miss Home",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-walk-alone-and-miss-home.webp"
+        },
+        {
+          "name_en": "Enjoy the Beautiful View",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-enjoy-the-beautiful-view.webp"
+        },
+        {
+          "name_en": "Share the Amazing View with Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-share-the-amazing-view-with-friends.webp"
+        },
+        {
+          "name_en": "Willows Flutter with Spring Wind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-willows-flutter-with-spring-wind.webp"
+        },
+        {
+          "name_en": "Enjoy Maple Leaf of Autumn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-enjoy-maple-leaf-of-autumn.webp"
+        },
+        {
+          "name_en": "Remember the Past Time",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-remember-the-past-time.webp"
+        },
+        {
+          "name_en": "Raising Moon",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-poetry-raising-moon.webp"
+        }
+      ]
+    },
+    {
+      "slug": "sports-day",
+      "name_en": "Sports Day",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Tennis",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-tennis.webp"
+        },
+        {
+          "name_en": "Taekwondo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-taekwondo.webp"
+        },
+        {
+          "name_en": "Diving",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-diving.webp"
+        },
+        {
+          "name_en": "Rhythmic Eurhythmics",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-rhythmic-eurhythmics.webp"
+        },
+        {
+          "name_en": "Canoeing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-canoeing.webp"
+        },
+        {
+          "name_en": "Fencing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-fencing.webp"
+        },
+        {
+          "name_en": "Swimming",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-swimming.webp"
+        },
+        {
+          "name_en": "Volleyball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-volleyball.webp"
+        },
+        {
+          "name_en": "Basketball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-basketball.webp"
+        },
+        {
+          "name_en": "Table Tennis",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-table-tennis.webp"
+        },
+        {
+          "name_en": "Equestrian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-equestrian.webp"
+        },
+        {
+          "name_en": "Marathon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-marathon.webp"
+        },
+        {
+          "name_en": "Champion",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sports-day-champion.webp"
+        }
+      ]
+    },
+    {
+      "slug": "flower-stories",
+      "name_en": "Flower Stories",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Wisteria",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-wisteria.webp"
+        },
+        {
+          "name_en": "Trumpet Vine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-trumpet-vine.webp"
+        },
+        {
+          "name_en": "Hosta",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-hosta.webp"
+        },
+        {
+          "name_en": "Red Spider Lily",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-red-spider-lily.webp"
+        },
+        {
+          "name_en": "Fragrant Olive",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-fragrant-olive.webp"
+        },
+        {
+          "name_en": "Snow Lotus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-snow-lotus.webp"
+        },
+        {
+          "name_en": "Camellia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-camellia.webp"
+        },
+        {
+          "name_en": "Narcissus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-narcissus.webp"
+        },
+        {
+          "name_en": "Magnolia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-magnolia.webp"
+        },
+        {
+          "name_en": "Chinese Bellflower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-chinese-bellflower.webp"
+        },
+        {
+          "name_en": "Cherry Blossoms",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-cherry-blossoms.webp"
+        },
+        {
+          "name_en": "Gardenia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-gardenia.webp"
+        },
+        {
+          "name_en": "Epiphyllum",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-flower-stories-epiphyllum.webp"
+        }
+      ]
+    },
+    {
+      "slug": "poetic-beauty",
+      "name_en": "Poetic Beauty",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Shy Lotus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-shy-lotus.webp"
+        },
+        {
+          "name_en": "Milky Way Dream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-milky-way-dream.webp"
+        },
+        {
+          "name_en": "Butterfly Lingering",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-butterfly-lingering.webp"
+        },
+        {
+          "name_en": "Dusk Lake Harmony",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-dusk-lake-harmony.webp"
+        },
+        {
+          "name_en": "Rose Sniffing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-rose-sniffing.webp"
+        },
+        {
+          "name_en": "Farewell Drink",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-farewell-drink.webp"
+        },
+        {
+          "name_en": "Moonlit Paulownia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-moonlit-paulownia.webp"
+        },
+        {
+          "name_en": "Snow-like Plum",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-snow-like-plum.webp"
+        },
+        {
+          "name_en": "Returning Spring",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-returning-spring.webp"
+        },
+        {
+          "name_en": "Moonlit Pine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-moonlit-pine.webp"
+        },
+        {
+          "name_en": "Beauty by Lake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-beauty-by-lake.webp"
+        },
+        {
+          "name_en": "Head for Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-head-for-moon.webp"
+        },
+        {
+          "name_en": "Lantern Festival",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-poetic-beauty-lantern-festival.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fluffy-party",
+      "name_en": "Fluffy Party",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Elephant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-elephant.webp"
+        },
+        {
+          "name_en": "Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-rabbit.webp"
+        },
+        {
+          "name_en": "Frog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-frog.webp"
+        },
+        {
+          "name_en": "Calico Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-calico-cat.webp"
+        },
+        {
+          "name_en": "Koala",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-koala.webp"
+        },
+        {
+          "name_en": "Bee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-bee.webp"
+        },
+        {
+          "name_en": "Panda",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fluffy-party-panda.webp"
+        }
+      ]
+    },
+    {
+      "slug": "seatmates",
+      "name_en": "Seatmates",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Bunny Pink",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-bunny-pink.webp"
+        },
+        {
+          "name_en": "Butter Yellow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-butter-yellow.webp"
+        },
+        {
+          "name_en": "Lemon Green",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-lemon-green.webp"
+        },
+        {
+          "name_en": "Vibrant Cyan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-vibrant-cyan.webp"
+        },
+        {
+          "name_en": "Sky Blue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-sky-blue.webp"
+        },
+        {
+          "name_en": "Lilac Purple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-lilac-purple.webp"
+        },
+        {
+          "name_en": "Elegant Violet",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-seatmates-elegant-violet.webp"
+        }
+      ]
+    },
+    {
+      "slug": "colorful-chocolate-cutie-bears",
+      "name_en": "Colorful Chocolate Cutie Bears",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Purple Sweet Potato Cocoa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-purple-sweet-potato-cocoa.webp"
+        },
+        {
+          "name_en": "Strawberry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-strawberry.webp"
+        },
+        {
+          "name_en": "Matcha",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-matcha.webp"
+        },
+        {
+          "name_en": "Caramel Coffee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-caramel-coffee.webp"
+        },
+        {
+          "name_en": "Hazelnut Chocolate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-hazelnut-chocolate.webp"
+        },
+        {
+          "name_en": "Milk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-milk.webp"
+        },
+        {
+          "name_en": "Creamy Sakura",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-colorful-chocolate-cutie-bears-creamy-sakura.webp"
+        }
+      ]
+    },
+    {
+      "slug": "shining-bunny",
+      "name_en": "Shining Bunny",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Sweet Pink",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-sweet-pink.webp"
+        },
+        {
+          "name_en": "Leopard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-leopard.webp"
+        },
+        {
+          "name_en": "Sunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-sunny.webp"
+        },
+        {
+          "name_en": "Fluffy Elf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-fluffy-elf.webp"
+        },
+        {
+          "name_en": "Neon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-neon.webp"
+        },
+        {
+          "name_en": "Cutie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-cutie.webp"
+        },
+        {
+          "name_en": "Pearl Princess",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-shining-bunny-pearl-princess.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-nanci-fruits",
+      "name_en": "Baby Nanci Fruits",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Cantaloup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-cantaloup.webp"
+        },
+        {
+          "name_en": "Mangosteen",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-mangosteen.webp"
+        },
+        {
+          "name_en": "Orange",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-orange.webp"
+        },
+        {
+          "name_en": "Blueberry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-blueberry.webp"
+        },
+        {
+          "name_en": "Pineapple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-pineapple.webp"
+        },
+        {
+          "name_en": "Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-apple.webp"
+        },
+        {
+          "name_en": "Peach",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-baby-nanci-fruits-peach.webp"
+        }
+      ]
+    },
+    {
+      "slug": "milk-tea",
+      "name_en": "Milk Tea",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frost Milk Coffee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-frost-milk-coffee.webp"
+        },
+        {
+          "name_en": "Mint Green Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-mint-green-tea.webp"
+        },
+        {
+          "name_en": "Bamboo Oolong Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-bamboo-oolong-tea.webp"
+        },
+        {
+          "name_en": "Strawberry Milk Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-strawberry-milk-tea.webp"
+        },
+        {
+          "name_en": "Cheese Milk Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-cheese-milk-tea.webp"
+        },
+        {
+          "name_en": "Blueberry Milk Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-blueberry-milk-tea.webp"
+        },
+        {
+          "name_en": "Rainbow Candy",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-milk-tea-rainbow-candy.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fruit-mood",
+      "name_en": "Fruit Mood",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-apple.webp"
+        },
+        {
+          "name_en": "Pear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-pear.webp"
+        },
+        {
+          "name_en": "Strawberry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-strawberry.webp"
+        },
+        {
+          "name_en": "Orange",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-orange.webp"
+        },
+        {
+          "name_en": "Mangosteen",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-mangosteen.webp"
+        },
+        {
+          "name_en": "Lemon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-lemon.webp"
+        },
+        {
+          "name_en": "Cherry",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-fruit-mood-cherry.webp"
+        }
+      ]
+    },
+    {
+      "slug": "sweet-time",
+      "name_en": "Sweet Time",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 13,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Surprise Gift",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-surprise-gift.webp"
+        },
+        {
+          "name_en": "Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-hug.webp"
+        },
+        {
+          "name_en": "Cupid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-cupid.webp"
+        },
+        {
+          "name_en": "Fluffy Cloud",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-fluffy-cloud.webp"
+        },
+        {
+          "name_en": "Witch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-witch.webp"
+        },
+        {
+          "name_en": "Ghost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-ghost.webp"
+        },
+        {
+          "name_en": "Gift Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-gift-bag.webp"
+        },
+        {
+          "name_en": "Candy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-candy.webp"
+        },
+        {
+          "name_en": "Diva",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-diva.webp"
+        },
+        {
+          "name_en": "Kitty",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-kitty.webp"
+        },
+        {
+          "name_en": "Tea Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-tea-cup.webp"
+        },
+        {
+          "name_en": "Honey Air",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-honey-air.webp"
+        },
+        {
+          "name_en": "Bouquet",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-sweet-time-bouquet.webp"
+        }
+      ]
+    },
+    {
+      "slug": "best-wishes",
+      "name_en": "Best Wishes",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 14,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Test Victory",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-test-victory.webp"
+        },
+        {
+          "name_en": "Heian-chan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-heian-chan.webp"
+        },
+        {
+          "name_en": "Gold Fortune Pig",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-gold-fortune-pig.webp"
+        },
+        {
+          "name_en": "Gororin-chan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-gororin-chan.webp"
+        },
+        {
+          "name_en": "Suu-to Raku",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-suu-to-raku.webp"
+        },
+        {
+          "name_en": "Renpuku-chan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-renpuku-chan.webp"
+        },
+        {
+          "name_en": "Kaki Fuku-chan",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-best-wishes-kaki-fuku-chan.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tea-time-kitties",
+      "name_en": "Tea Time Kitties",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 15,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Caramel Gentleman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-caramel-gentleman.webp"
+        },
+        {
+          "name_en": "Pink Maid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-pink-maid.webp"
+        },
+        {
+          "name_en": "Midnight Sweet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-midnight-sweet.webp"
+        },
+        {
+          "name_en": "Frost Angel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-frost-angel.webp"
+        },
+        {
+          "name_en": "Mikan Bread",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-mikan-bread.webp"
+        },
+        {
+          "name_en": "Bonyari Cheese",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-bonyari-cheese.webp"
+        },
+        {
+          "name_en": "Mimi Lucky",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-tea-time-kitties-mimi-lucky.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twenty-four-solar-terms-i",
+      "name_en": "Nanci 24 Solar Terms I",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 16,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Start of Spring",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-start-of-spring.webp"
+        },
+        {
+          "name_en": "Rain Water",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-rain-water.webp"
+        },
+        {
+          "name_en": "Awakening of Insects",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-awakening-of-insects.webp"
+        },
+        {
+          "name_en": "Clear and Bright",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-clear-and-bright.webp"
+        },
+        {
+          "name_en": "Grain Rain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-grain-rain.webp"
+        },
+        {
+          "name_en": "Start of Summer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-start-of-summer.webp"
+        },
+        {
+          "name_en": "Lesser Fullness of Grain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-lesser-fullness-of-grain.webp"
+        },
+        {
+          "name_en": "Grain in Beard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-grain-in-beard.webp"
+        },
+        {
+          "name_en": "Minor Heat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-minor-heat.webp"
+        },
+        {
+          "name_en": "Major Heat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-major-heat.webp"
+        },
+        {
+          "name_en": "Spring Equinox (Day)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-spring-equinox-day.webp"
+        },
+        {
+          "name_en": "Spring Equinox (Night)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-spring-equinox-night.webp"
+        },
+        {
+          "name_en": "Summer Solstice",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-i-summer-solstice.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twenty-four-solar-terms-ii",
+      "name_en": "Nanci 24 Solar Terms II",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 17,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "White Dew",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-white-dew.webp"
+        },
+        {
+          "name_en": "Limit of Heat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-limit-of-heat.webp"
+        },
+        {
+          "name_en": "Major Cold",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-major-cold.webp"
+        },
+        {
+          "name_en": "Major Snow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-major-snow.webp"
+        },
+        {
+          "name_en": "Winter Solstice",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-winter-solstice.webp"
+        },
+        {
+          "name_en": "Cold Dew",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-cold-dew.webp"
+        },
+        {
+          "name_en": "Start of Winter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-start-of-winter.webp"
+        },
+        {
+          "name_en": "Start of Autumn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-start-of-autumn.webp"
+        },
+        {
+          "name_en": "Autumn Equinox (Night)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-autumn-equinox-night.webp"
+        },
+        {
+          "name_en": "Autumn Equinox (Day)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-autumn-equinox-day.webp"
+        },
+        {
+          "name_en": "Frost Descent",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-frost-descent.webp"
+        },
+        {
+          "name_en": "Minor Cold",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-minor-cold.webp"
+        },
+        {
+          "name_en": "Minor Snow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twenty-four-solar-terms-ii-minor-snow.webp"
+        }
+      ]
+    },
+    {
+      "slug": "at-the-age-of-twelve",
+      "name_en": "Nanci at the Age of Twelve",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 18,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Petting the Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-petting-the-cat.webp"
+        },
+        {
+          "name_en": "Having a Rest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-having-a-rest.webp"
+        },
+        {
+          "name_en": "Bathing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-bathing.webp"
+        },
+        {
+          "name_en": "Whispering at Night",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-whispering-at-night.webp"
+        },
+        {
+          "name_en": "Stealing Desserts",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-stealing-desserts.webp"
+        },
+        {
+          "name_en": "Morning Reading",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-morning-reading.webp"
+        },
+        {
+          "name_en": "Swing the Bunny Around",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-swing-the-bunny-around.webp"
+        },
+        {
+          "name_en": "Playing the Fish Lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-playing-the-fish-lamp.webp"
+        },
+        {
+          "name_en": "Catching Butterfly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-catching-butterfly.webp"
+        },
+        {
+          "name_en": "Putting on Make-up Secretly",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-putting-on-make-up-secretly.webp"
+        },
+        {
+          "name_en": "Dressing like a Warrior",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-dressing-like-a-warrior.webp"
+        },
+        {
+          "name_en": "Coming Home from School",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-coming-home-from-school.webp"
+        },
+        {
+          "name_en": "Shopping on a Fair",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-at-the-age-of-twelve-shopping-on-a-fair.webp"
+        }
+      ]
+    },
+    {
+      "slug": "nancis-dream",
+      "name_en": "Nanci's Dream",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 19,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Hug Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-hug-me.webp"
+        },
+        {
+          "name_en": "Funny Joker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-funny-joker.webp"
+        },
+        {
+          "name_en": "Counting Sheep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-counting-sheep.webp"
+        },
+        {
+          "name_en": "Bubble Bath",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-bubble-bath.webp"
+        },
+        {
+          "name_en": "Dreamy Mirror",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-dreamy-mirror.webp"
+        },
+        {
+          "name_en": "Dreamy Sofa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-dreamy-sofa.webp"
+        },
+        {
+          "name_en": "Dreamland Ferry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-dreamland-ferry.webp"
+        },
+        {
+          "name_en": "Nightmare",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-nightmare.webp"
+        },
+        {
+          "name_en": "Fallen Angel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-fallen-angel.webp"
+        },
+        {
+          "name_en": "Fairy Moth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-fairy-moth.webp"
+        },
+        {
+          "name_en": "Butterfly Specimen",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-butterfly-specimen.webp"
+        },
+        {
+          "name_en": "Sleepwalk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-sleepwalk.webp"
+        },
+        {
+          "name_en": "Sweet Dream",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-nancis-dream-sweet-dream.webp"
+        }
+      ]
+    },
+    {
+      "slug": "oriental-auspiciousness",
+      "name_en": "Oriental Auspiciousness",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 20,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Azure Dragon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-azure-dragon.webp"
+        },
+        {
+          "name_en": "White Tiger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-white-tiger.webp"
+        },
+        {
+          "name_en": "Vermilion Bird",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-vermilion-bird.webp"
+        },
+        {
+          "name_en": "Black Tortoise",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-black-tortoise.webp"
+        },
+        {
+          "name_en": "Kylin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-kylin.webp"
+        },
+        {
+          "name_en": "Bai Ze",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-bai-ze.webp"
+        },
+        {
+          "name_en": "Nine-tailed Fox",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-nine-tailed-fox.webp"
+        },
+        {
+          "name_en": "Mermaid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-mermaid.webp"
+        },
+        {
+          "name_en": "Bird Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-bird-messenger.webp"
+        },
+        {
+          "name_en": "Celestial Dog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-celestial-dog.webp"
+        },
+        {
+          "name_en": "Phoenix",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-phoenix.webp"
+        },
+        {
+          "name_en": "Nine-colored Deer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-nine-colored-deer.webp"
+        },
+        {
+          "name_en": "White Peacock",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-oriental-auspiciousness-white-peacock.webp"
+        }
+      ]
+    },
+    {
+      "slug": "secret-fantasy",
+      "name_en": "Secret Fantasy",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 21,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Silent Shell",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-silent-shell.webp"
+        },
+        {
+          "name_en": "Misty Butterfly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-misty-butterfly.webp"
+        },
+        {
+          "name_en": "Mushroom Spell",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-mushroom-spell.webp"
+        },
+        {
+          "name_en": "Venus Flytrap",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-venus-flytrap.webp"
+        },
+        {
+          "name_en": "Forest Fairy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-forest-fairy.webp"
+        },
+        {
+          "name_en": "Iris Venom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-iris-venom.webp"
+        },
+        {
+          "name_en": "Lost Castle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-lost-castle.webp"
+        },
+        {
+          "name_en": "Crystal Cobweb",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-crystal-cobweb.webp"
+        },
+        {
+          "name_en": "Rose Prison",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-rose-prison.webp"
+        },
+        {
+          "name_en": "Thorned Sonnet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-thorned-sonnet.webp"
+        },
+        {
+          "name_en": "Eden's Fruit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-edens-fruit.webp"
+        },
+        {
+          "name_en": "Night Lord",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-night-lord.webp"
+        },
+        {
+          "name_en": "Bone Queen",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-fantasy-bone-queen.webp"
+        }
+      ]
+    },
+    {
+      "slug": "christmas-gift-pzc13",
+      "name_en": "Christmas Gift Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 22,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Snowman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-christmas-gift-pzc13-snowman.webp"
+        },
+        {
+          "name_en": "Reindeer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-christmas-gift-pzc13-reindeer.webp"
+        },
+        {
+          "name_en": "Christmas Tree",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-christmas-gift-pzc13-christmas-tree.webp"
+        },
+        {
+          "name_en": "Candy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-christmas-gift-pzc13-candy.webp"
+        }
+      ]
+    },
+    {
+      "slug": "teatime",
+      "name_en": "Teatime",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 23,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Maid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-maid.webp"
+        },
+        {
+          "name_en": "Pastray Chef",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-pastray-chef.webp"
+        },
+        {
+          "name_en": "Poodle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-poodle.webp"
+        },
+        {
+          "name_en": "Macaron",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-macaron.webp"
+        },
+        {
+          "name_en": "Chocolate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-chocolate.webp"
+        },
+        {
+          "name_en": "Cupcake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-cupcake.webp"
+        },
+        {
+          "name_en": "Blueberry Pie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-blueberry-pie.webp"
+        },
+        {
+          "name_en": "Match Swiss Roll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-match-swiss-roll.webp"
+        },
+        {
+          "name_en": "Little Mango",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-little-mango.webp"
+        },
+        {
+          "name_en": "Strawberry Cake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-strawberry-cake.webp"
+        },
+        {
+          "name_en": "Ice-cream Cone",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-ice-cream-cone.webp"
+        },
+        {
+          "name_en": "Lemon Black Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-lemon-black-tea.webp"
+        },
+        {
+          "name_en": "Mint Smoothie",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-mint-smoothie.webp"
+        },
+        {
+          "name_en": "Lady Nanci",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-teatime-lady-nanci.webp"
+        }
+      ]
+    },
+    {
+      "slug": "elf-world",
+      "name_en": "Elf World",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 24,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Deer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-deer.webp"
+        },
+        {
+          "name_en": "Lotus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-lotus.webp"
+        },
+        {
+          "name_en": "Floera",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-floera.webp"
+        },
+        {
+          "name_en": "Snail",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-snail.webp"
+        },
+        {
+          "name_en": "Egret",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-egret.webp"
+        },
+        {
+          "name_en": "Petunia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-petunia.webp"
+        },
+        {
+          "name_en": "Koi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-koi.webp"
+        },
+        {
+          "name_en": "Begonia",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-begonia.webp"
+        },
+        {
+          "name_en": "Butterfly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-butterfly.webp"
+        },
+        {
+          "name_en": "Kitten",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-kitten.webp"
+        },
+        {
+          "name_en": "Daisy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-daisy.webp"
+        },
+        {
+          "name_en": "Jasmine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-jasmine.webp"
+        },
+        {
+          "name_en": "Fox",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-elf-world-fox.webp"
+        }
+      ]
+    },
+    {
+      "slug": "puppy-club",
+      "name_en": "Puppy Club",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 25,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Dachshund",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-dachshund.webp"
+        },
+        {
+          "name_en": "Corgi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-corgi.webp"
+        },
+        {
+          "name_en": "Husky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-husky.webp"
+        },
+        {
+          "name_en": "Border Collie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-border-collie.webp"
+        },
+        {
+          "name_en": "Teddy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-teddy.webp"
+        },
+        {
+          "name_en": "Samoyed",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-samoyed.webp"
+        },
+        {
+          "name_en": "Yorkie",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-puppy-club-yorkie.webp"
+        }
+      ]
+    },
+    {
+      "slug": "bear-inner-world",
+      "name_en": "Bear Inner World",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 26,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Determination",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-determination.webp"
+        },
+        {
+          "name_en": "Vitality",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-vitality.webp"
+        },
+        {
+          "name_en": "Inspiration",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-inspiration.webp"
+        },
+        {
+          "name_en": "Freedom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-freedom.webp"
+        },
+        {
+          "name_en": "Calmness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-calmness.webp"
+        },
+        {
+          "name_en": "Joy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-joy.webp"
+        },
+        {
+          "name_en": "Confidence",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-bear-inner-world-confidence.webp"
+        }
+      ]
+    },
+    {
+      "slug": "chinese-beauty",
+      "name_en": "Chinese Beauty",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 27,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Xi Shi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-xi-shi.webp"
+        },
+        {
+          "name_en": "Yang Yuhuan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-yang-yuhuan.webp"
+        },
+        {
+          "name_en": "Xiao Meiling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-xiao-meiling.webp"
+        },
+        {
+          "name_en": "Diao Chan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-diao-chan.webp"
+        },
+        {
+          "name_en": "Li Qingzhao",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-li-qingzhao.webp"
+        },
+        {
+          "name_en": "Wu Zetian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-wu-zetian.webp"
+        },
+        {
+          "name_en": "Wang Zhaojun",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-wang-zhaojun.webp"
+        },
+        {
+          "name_en": "Hua Mulan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-hua-mulan.webp"
+        },
+        {
+          "name_en": "Wei Zifu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-wei-zifu.webp"
+        },
+        {
+          "name_en": "Fucha",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-fucha.webp"
+        },
+        {
+          "name_en": "Cai Wenji",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-cai-wenji.webp"
+        },
+        {
+          "name_en": "Mi Yue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-mi-yue.webp"
+        },
+        {
+          "name_en": "Chang’e",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-chinese-beauty-change.webp"
+        }
+      ]
+    },
+    {
+      "slug": "prosperous-tang-dynasty",
+      "name_en": "Prosperous Tang Dynasty",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 28,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Flowery Lady",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-flowery-lady.webp"
+        },
+        {
+          "name_en": "Drinking Poet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-drinking-poet.webp"
+        },
+        {
+          "name_en": "Exotic Dancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-exotic-dancer.webp"
+        },
+        {
+          "name_en": "Instrument Performer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-instrument-performer.webp"
+        },
+        {
+          "name_en": "Delightful Drummer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-delightful-drummer.webp"
+        },
+        {
+          "name_en": "Naughty Princess",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-naughty-princess.webp"
+        },
+        {
+          "name_en": "Graceful Dancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-graceful-dancer.webp"
+        },
+        {
+          "name_en": "Polo Player",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-polo-player.webp"
+        },
+        {
+          "name_en": "Foreign Envoy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-foreign-envoy.webp"
+        },
+        {
+          "name_en": "Wine Drinker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-wine-drinker.webp"
+        },
+        {
+          "name_en": "Lazy Maid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-lazy-maid.webp"
+        },
+        {
+          "name_en": "Swinging Girl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-swinging-girl.webp"
+        },
+        {
+          "name_en": "Jewelry Beauty",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-prosperous-tang-dynasty-jewelry-beauty.webp"
+        }
+      ]
+    },
+    {
+      "slug": "secret-garden",
+      "name_en": "Secret Garden",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 29,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Forever Summer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-forever-summer.webp"
+        },
+        {
+          "name_en": "Multi Flora",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-multi-flora.webp"
+        },
+        {
+          "name_en": "Little Pool",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-little-pool.webp"
+        },
+        {
+          "name_en": "Lucky Clover",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-lucky-clover.webp"
+        },
+        {
+          "name_en": "Lily",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-lily.webp"
+        },
+        {
+          "name_en": "Smug Gardener",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-smug-gardener.webp"
+        },
+        {
+          "name_en": "Corn Poppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-corn-poppy.webp"
+        },
+        {
+          "name_en": "Fountain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-fountain.webp"
+        },
+        {
+          "name_en": "Iron Artwork",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-iron-artwork.webp"
+        },
+        {
+          "name_en": "Statue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-statue.webp"
+        },
+        {
+          "name_en": "Tulip",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-tulip.webp"
+        },
+        {
+          "name_en": "Viola Cornuta",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-viola-cornuta.webp"
+        },
+        {
+          "name_en": "Rose Queen",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-rose-queen.webp"
+        },
+        {
+          "name_en": "Breeze",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-secret-garden-breeze.webp"
+        }
+      ]
+    },
+    {
+      "slug": "twelve-chinese-zodiac",
+      "name_en": "Twelve Chinese Zodiac",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 30,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-rat.webp"
+        },
+        {
+          "name_en": "Cattle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-cattle.webp"
+        },
+        {
+          "name_en": "Tiger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-tiger.webp"
+        },
+        {
+          "name_en": "Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-rabbit.webp"
+        },
+        {
+          "name_en": "Dragon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-dragon.webp"
+        },
+        {
+          "name_en": "Snake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-snake.webp"
+        },
+        {
+          "name_en": "Horse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-horse.webp"
+        },
+        {
+          "name_en": "Sheep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-sheep.webp"
+        },
+        {
+          "name_en": "Monkey",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-monkey.webp"
+        },
+        {
+          "name_en": "Fowl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-fowl.webp"
+        },
+        {
+          "name_en": "Dog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-dog.webp"
+        },
+        {
+          "name_en": "Pig",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-pig.webp"
+        },
+        {
+          "name_en": "Phenix",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-twelve-chinese-zodiac-phenix.webp"
+        }
+      ]
+    },
+    {
+      "slug": "qingpingyue",
+      "name_en": "Qingpingyue",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 31,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Song Renzong",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-song-renzong.webp"
+        },
+        {
+          "name_en": "Cao Danshu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-cao-danshu.webp"
+        },
+        {
+          "name_en": "Zhang Bihan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-zhang-bihan.webp"
+        },
+        {
+          "name_en": "Han Qi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-han-qi.webp"
+        },
+        {
+          "name_en": "Hui Rou",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-hui-rou.webp"
+        },
+        {
+          "name_en": "Huaiji",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-huaiji.webp"
+        },
+        {
+          "name_en": "Song Renzong (Chengtian Crown)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-qingpingyue-song-renzong-chengtian-crown.webp"
+        }
+      ]
+    },
+    {
+      "slug": "literati-aesthetics",
+      "name_en": "Literati Aesthetics",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 32,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Calligraphy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-calligraphy.webp"
+        },
+        {
+          "name_en": "Writing Brush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-writing-brush.webp"
+        },
+        {
+          "name_en": "Inkstone",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-inkstone.webp"
+        },
+        {
+          "name_en": "Tea (Secret)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-tea-secret.webp"
+        },
+        {
+          "name_en": "Plum Blossom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-plum-blossom.webp"
+        },
+        {
+          "name_en": "Orchid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-orchid.webp"
+        },
+        {
+          "name_en": "Bamboo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-bamboo.webp"
+        },
+        {
+          "name_en": "Chrysanthemum",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-chrysanthemum.webp"
+        },
+        {
+          "name_en": "Inkstick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-inkstick.webp"
+        },
+        {
+          "name_en": "Paper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-paper.webp"
+        },
+        {
+          "name_en": "Guqin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-guqin.webp"
+        },
+        {
+          "name_en": "Go",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-go.webp"
+        },
+        {
+          "name_en": "Painting",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nanci-literati-aesthetics-painting.webp"
+        }
+      ]
+    }
+  ]
+}

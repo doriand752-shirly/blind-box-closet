@@ -1,0 +1,734 @@
+{
+  "brand": {
+    "slug": "chaka",
+    "name": "Chaka",
+    "name_ja": null,
+    "accent_color": "#F5E6D0",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-yarn-chaser.jpg"
+  },
+  "series": [
+    {
+      "slug": "stitch-by-stitch",
+      "name_en": "Stitch by Stitch",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Yarn Chaser",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-yarn-chaser.jpg"
+        },
+        {
+          "name_en": "Needle & Thread",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-needle-thread.jpg"
+        },
+        {
+          "name_en": "Precise Cutting",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-precise-cutting.jpg"
+        },
+        {
+          "name_en": "Wandering Line",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-wandering-line.jpg"
+        },
+        {
+          "name_en": "Dream in Embroidery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-dream-in-embroidery.jpg"
+        },
+        {
+          "name_en": "Granny's Glasses",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-grannys-glasses.jpg"
+        },
+        {
+          "name_en": "Thimble Fort",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-thimble-fort.jpg"
+        },
+        {
+          "name_en": "Time Iron",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-time-iron.jpg"
+        },
+        {
+          "name_en": "Click-Clack Time Machine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-click-clack-time-machine.jpg"
+        },
+        {
+          "name_en": "Lady Model",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-lady-model.jpg"
+        },
+        {
+          "name_en": "The Perfect Button",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-the-perfect-button.jpg"
+        },
+        {
+          "name_en": "Safety Pin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-safety-pin.jpg"
+        },
+        {
+          "name_en": "Spinning Glamour",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-stitch-by-stitch-spinning-glamour.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "candlelit-wander",
+      "name_en": "Candlelit Wander",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Candlelit Dinner",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-candlelit-dinner.jpg"
+        },
+        {
+          "name_en": "Blessings from Auditorium",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-blessings-from-auditorium.jpg"
+        },
+        {
+          "name_en": "Runaway Princess",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-runaway-princess.jpg"
+        },
+        {
+          "name_en": "Starry Conductor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-starry-conductor.jpg"
+        },
+        {
+          "name_en": "Moonlight Serenade",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-moonlight-serenade.jpg"
+        },
+        {
+          "name_en": "Milky Way Weaver",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-milky-way-weaver.jpg"
+        },
+        {
+          "name_en": "Fortune's Elixir",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-fortunes-elixir.jpg"
+        },
+        {
+          "name_en": "Voyage Through Pages",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candlelit-wander-voyage-through-pages.jpg"
+        },
+        {
+          "name_en": "Rise and Shine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "luminous-reverie",
+      "name_en": "Luminous Reverie",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Ripple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-ripple.jpg"
+        },
+        {
+          "name_en": "Feather",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-feather.jpg"
+        },
+        {
+          "name_en": "Grand Display",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-grand-display.jpg"
+        },
+        {
+          "name_en": "Honeyed Dawn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-honeyed-dawn.jpg"
+        },
+        {
+          "name_en": "Tea Break",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-tea-break.jpg"
+        },
+        {
+          "name_en": "In a Ginkgo Breeze",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-in-a-ginkgo-breeze.jpg"
+        },
+        {
+          "name_en": "Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-messenger.jpg"
+        },
+        {
+          "name_en": "Echoes On The Vines",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-echoes-on-the-vines.jpg"
+        },
+        {
+          "name_en": "Spinning",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-spinning.jpg"
+        },
+        {
+          "name_en": "Brief Embrace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-brief-embrace.jpg"
+        },
+        {
+          "name_en": "Glide With Grace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-glide-with-grace.jpg"
+        },
+        {
+          "name_en": "Guidance",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-luminous-reverie-guidance.jpg"
+        },
+        {
+          "name_en": "At First Sight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "candle-whisper",
+      "name_en": "Candle Whisper",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Render Guidance",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Dispel Confusion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-dispel-confusion.jpg"
+        },
+        {
+          "name_en": "Revelry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-revelry.jpg"
+        },
+        {
+          "name_en": "Order",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-order.jpg"
+        },
+        {
+          "name_en": "Brimming with Hope",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-brimming-with-hope.jpg"
+        },
+        {
+          "name_en": "Restrain your Desire",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-restrain-your-desire.jpg"
+        },
+        {
+          "name_en": "Float",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-float.jpg"
+        },
+        {
+          "name_en": "Sink",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-sink.jpg"
+        },
+        {
+          "name_en": "Bloom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-bloom.jpg"
+        },
+        {
+          "name_en": "Wither",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-wither.jpg"
+        },
+        {
+          "name_en": "Soft Embrace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-soft-embrace.jpg"
+        },
+        {
+          "name_en": "Stiff Resistance",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-candle-whisper-stiff-resistance.jpg"
+        },
+        {
+          "name_en": "Unity",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "light-sprite",
+      "name_en": "Light Sprite",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Candlelight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-candlelight.jpg"
+        },
+        {
+          "name_en": "Wave",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-wave.jpg"
+        },
+        {
+          "name_en": "Rainbow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-rainbow.jpg"
+        },
+        {
+          "name_en": "Shadow of the Trees",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-shadow-of-the-trees.jpg"
+        },
+        {
+          "name_en": "Lightning",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-lightning.jpg"
+        },
+        {
+          "name_en": "Sunset Glow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-sunset-glow.jpg"
+        },
+        {
+          "name_en": "Fireworks",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-fireworks.jpg"
+        },
+        {
+          "name_en": "Aurora",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-aurora.jpg"
+        },
+        {
+          "name_en": "Under the Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-under-the-moon.jpg"
+        },
+        {
+          "name_en": "Meteor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-meteor.jpg"
+        },
+        {
+          "name_en": "Firefly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-firefly.jpg"
+        },
+        {
+          "name_en": "Firewood",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-firewood.jpg"
+        },
+        {
+          "name_en": "Smolder",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-light-sprite-smolder.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "standalone-figures",
+      "name_en": "Standalone Figures",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Anemones In The Wind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Moon Gazing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Granny's Glasses Felt Pendant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/chaka-standalone-figures-grannys-glasses-felt-pendant.jpg"
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:36:09.126Z",
+    "totalFigures": 64,
+    "withImages": 58,
+    "coveragePct": 91,
+    "missingCount": 33,
+    "filledAt": "2026-12-14T23:12:38.537Z",
+    "filled": 0,
+    "stillMissing": 6
+  }
+}

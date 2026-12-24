@@ -192,6 +192,7 @@ export const cs: Dictionary = {
   rateNow: "Teď",
   rateLater: "Později",
   rateNever: "Už se mě neptej",
+  rateTest: "Otestovat hodnocení",
   newsAcquired: "{name} právě má nový {brand} ze série {series}: {figure}",
   newsTrade: "{name} nabízí {figure} ({series}) k výměně",
   newsAnnouncement: "Oznámení",
@@ -216,6 +217,10 @@ export const cs: Dictionary = {
   adminInstalls: "Zjištěné instalace",
   adminInstallsHint:
     "Toto není počet stažení z App Storu ani Play Storu. Každá instalace jednou odešle identifikátor.",
+  adminSignups7d: "Vytvořené účty, posledních 7 dní",
+  adminAdmob7d: "Příjmy AdMob, posledních 7 dní",
+  adminAdmobTotal: "Odhadované příjmy AdMob",
+  adminAdmobHint: "Odhadované částky AdMob, pacifický čas. Skutečná výplata přijde později.",
   adminNoReports: "Žádná hlášení",
   adminBugNew: "Nové",
   adminBugRead: "Přečtené",

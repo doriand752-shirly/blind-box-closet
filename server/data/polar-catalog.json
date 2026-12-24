@@ -1,0 +1,774 @@
+{
+  "brand": {
+    "slug": "polar",
+    "name": "Polar",
+    "name_ja": null,
+    "accent_color": "#DCEAF4",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-snowbound-yukiri.jpg"
+  },
+  "series": [
+    {
+      "slug": "snow-city-residents-season-4",
+      "name_en": "Snow City Residents Season 4",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Snowbound Yukiri",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-snowbound-yukiri.jpg"
+        },
+        {
+          "name_en": "Restless Poff",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-restless-poff.jpg"
+        },
+        {
+          "name_en": "Quiet Digitoki",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-quiet-digitoki.jpg"
+        },
+        {
+          "name_en": "Noisy Wio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-noisy-wio.jpg"
+        },
+        {
+          "name_en": "Lamplit Pipiboo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-lamplit-pipiboo.jpg"
+        },
+        {
+          "name_en": "Sluggish Adimin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-sluggish-adimin.jpg"
+        },
+        {
+          "name_en": "Collector Tubora",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-collector-tubora.jpg"
+        },
+        {
+          "name_en": "Anxious Humu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-anxious-humu.jpg"
+        },
+        {
+          "name_en": "Toasty Pookoo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-toasty-pookoo.jpg"
+        },
+        {
+          "name_en": "Jumpy Kugoomu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-jumpy-kugoomu.jpg"
+        },
+        {
+          "name_en": "Frosty Chiruko",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-frosty-chiruko.jpg"
+        },
+        {
+          "name_en": "Grubby Doomdoolo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-grubby-doomdoolo.jpg"
+        },
+        {
+          "name_en": "Shadow Pailo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-shadow-pailo.jpg"
+        },
+        {
+          "name_en": "Mimic Cabiro",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-snow-city-residents-season-4-mimic-cabiro.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "smudge-puff",
+      "name_en": "Smudge Puff",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Sleepwalk Oops",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-sleepwalk-oops.jpg"
+        },
+        {
+          "name_en": "Jam Ambush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-jam-ambush.jpg"
+        },
+        {
+          "name_en": "Muddy Ninja",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-muddy-ninja.jpg"
+        },
+        {
+          "name_en": "Greedy Grub",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-greedy-grub.jpg"
+        },
+        {
+          "name_en": "Clingy Spore",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-clingy-spore.jpg"
+        },
+        {
+          "name_en": "Noiseeds",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-noiseeds.jpg"
+        },
+        {
+          "name_en": "Captain Smudge",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-smudge-puff-captain-smudge.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "polar-in-monster-village-season-3",
+      "name_en": "Polar In Monster Village Season 3",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Qeyes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-qeyes.jpg"
+        },
+        {
+          "name_en": "Nmenber",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-nmenber.jpg"
+        },
+        {
+          "name_en": "Erios",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-erios.jpg"
+        },
+        {
+          "name_en": "Leeboo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-leeboo.jpg"
+        },
+        {
+          "name_en": "Leybo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-leybo.jpg"
+        },
+        {
+          "name_en": "Gambit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-gambit.jpg"
+        },
+        {
+          "name_en": "Mingoo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-mingoo.jpg"
+        },
+        {
+          "name_en": "Dingo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-dingo.jpg"
+        },
+        {
+          "name_en": "Cooper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-cooper.jpg"
+        },
+        {
+          "name_en": "Villio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-villio.jpg"
+        },
+        {
+          "name_en": "Snuggo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-snuggo.jpg"
+        },
+        {
+          "name_en": "Hob & Pip",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-polar-in-monster-village-season-3-hob-pip.jpg"
+        },
+        {
+          "name_en": "Trickkey",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "monster-baby-plush-pendant",
+      "name_en": "Monster Baby Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 4,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Buboo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-buboo.jpg"
+        },
+        {
+          "name_en": "Snokm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-snokm.jpg"
+        },
+        {
+          "name_en": "Pipifoo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-pipifoo.jpg"
+        },
+        {
+          "name_en": "Pipooo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-pipooo.jpg"
+        },
+        {
+          "name_en": "Powa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-powa.jpg"
+        },
+        {
+          "name_en": "Goolili",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-goolili.jpg"
+        },
+        {
+          "name_en": "Buboo (Black)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-buboo-black.jpg"
+        },
+        {
+          "name_en": "Pooda Pooda",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-monster-baby-plush-pendant-pooda-pooda.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-forest-path",
+      "name_en": "Hidden Forest Path",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Color Change 404",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-color-change-404.jpg"
+        },
+        {
+          "name_en": "Whizzy Liolio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-whizzy-liolio.jpg"
+        },
+        {
+          "name_en": "Not Your Jar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-not-your-jar.jpg"
+        },
+        {
+          "name_en": "Mark Mark",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-mark-mark.jpg"
+        },
+        {
+          "name_en": "Hug Bugsy Gaga",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-hug-bugsy-gaga.jpg"
+        },
+        {
+          "name_en": "Which Way Polar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-which-way-polar.jpg"
+        },
+        {
+          "name_en": "Bread Kiloo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-bread-kiloo.jpg"
+        },
+        {
+          "name_en": "Let's Go",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-lets-go.jpg"
+        },
+        {
+          "name_en": "Yap Yap Glove",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-yap-yap-glove.jpg"
+        },
+        {
+          "name_en": "The Hollow's",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-the-hollows.jpg"
+        },
+        {
+          "name_en": "The Forgotten Lab",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-the-forgotten-lab.jpg"
+        },
+        {
+          "name_en": "Gotcha Wobbling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hidden-forest-path-gotcha-wobbling.jpg"
+        },
+        {
+          "name_en": "House of Light",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "hello-polar-season-1",
+      "name_en": "Hello Polar Season 1",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Good Morning!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-good-morning.jpg"
+        },
+        {
+          "name_en": "A~ Wake Up",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-a-wake-up.jpg"
+        },
+        {
+          "name_en": "Ready! Let's Go!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-ready-lets-go.jpg"
+        },
+        {
+          "name_en": "Haha, I Win.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-haha-i-win.jpg"
+        },
+        {
+          "name_en": "Oops!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-oops.jpg"
+        },
+        {
+          "name_en": "Somezzz...",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-somezzz.jpg"
+        },
+        {
+          "name_en": "Yum-Yum!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-yum-yum.jpg"
+        },
+        {
+          "name_en": "Yeah! Gotcha!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-yeah-gotcha.jpg"
+        },
+        {
+          "name_en": "Em...Mushrooming!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-em-mushrooming.jpg"
+        },
+        {
+          "name_en": "Who's There?",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-whos-there.jpg"
+        },
+        {
+          "name_en": "Bedtime Story",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-bedtime-story.jpg"
+        },
+        {
+          "name_en": "Bubble Pop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-bubble-pop.jpg"
+        },
+        {
+          "name_en": "Aha! I'm back.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/polar-hello-polar-season-1-aha-im-back.jpg"
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:33:58.423Z",
+    "totalFigures": 68,
+    "withImages": 66,
+    "coveragePct": 97,
+    "missingCount": 38,
+    "filledAt": "2026-12-14T23:15:01.418Z",
+    "filled": 0,
+    "stillMissing": 2
+  }
+}

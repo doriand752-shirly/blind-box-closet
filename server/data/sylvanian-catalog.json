@@ -1,0 +1,2542 @@
+{
+  "brand": {
+    "slug": "sylvanian",
+    "name": "Sylvanian Families",
+    "name_ja": null,
+    "accent_color": "#EEE8F8",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-latte-cat-baby-with-a-flower-crown.webp"
+  },
+  "series": [
+    {
+      "slug": "baby-woodland-fairy-costume",
+      "name_en": "Baby Woodland Fairy Costume",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Latte Cat Baby with a flower crown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-latte-cat-baby-with-a-flower-crown.webp"
+        },
+        {
+          "name_en": "Seal Baby (crawling) with a frog hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-seal-baby-crawling-with-a-frog-hat.webp"
+        },
+        {
+          "name_en": "Latte Cat Cradled Baby with a snail costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-latte-cat-cradled-baby-with-a-snail-costume.webp"
+        },
+        {
+          "name_en": "Sea Otter Cradled Baby with a rock costume and Rock Friend",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-sea-otter-cradled-baby-with-a-rock-costume-and-rock-friend.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby (sitting) with a mushroom umbrella",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-walnut-squirrel-baby-sitting-with-a-mushroom-umbrella.webp"
+        },
+        {
+          "name_en": "Deer Cradled Baby with a flower poncho and hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-deer-cradled-baby-with-a-flower-poncho-and-hat.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby (sitting) with a gemstone ear decoration",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-chocolate-rabbit-baby-sitting-with-a-gemstone-ear-decoration.webp"
+        },
+        {
+          "name_en": "Persian Cat Baby",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-woodland-fairy-costume-persian-cat-baby.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-band",
+      "name_en": "Baby Band",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Chocolate Rabbit Baby with violin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-chocolate-rabbit-baby-with-violin.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby with tambourine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-walnut-squirrel-baby-with-tambourine.webp"
+        },
+        {
+          "name_en": "Maple Cat Baby with trumpet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-maple-cat-baby-with-trumpet.webp"
+        },
+        {
+          "name_en": "Bear Baby (sitting) with cymbals",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-bear-baby-sitting-with-cymbals.webp"
+        },
+        {
+          "name_en": "Tuxedo Cat Baby (sitting) with piano",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-tuxedo-cat-baby-sitting-with-piano.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Baby with drum and sticks",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-milk-rabbit-baby-with-drum-and-sticks.webp"
+        },
+        {
+          "name_en": "Toy Poodle Baby with accordion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-toy-poodle-baby-with-accordion.webp"
+        },
+        {
+          "name_en": "Yellow Labrador Baby (sitting) with xylophone and mallets",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-band-yellow-labrador-baby-sitting-with-xylophone-and-mallets.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cutie-collectibles-very-berry-babies",
+      "name_en": "Very Berry Babies",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Fennec Fox Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-fennec-fox-baby.webp"
+        },
+        {
+          "name_en": "Deer Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-deer-baby.webp"
+        },
+        {
+          "name_en": "Koala Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-koala-baby.webp"
+        },
+        {
+          "name_en": "Fennec Fox Baby (crawling)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-fennec-fox-baby-crawling.webp"
+        },
+        {
+          "name_en": "Highbranch Giraffe Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-highbranch-giraffe-baby.webp"
+        },
+        {
+          "name_en": "Bubblebrook Elephant Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-very-berry-babies-bubblebrook-elephant-baby.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cutie-collectibles-colourful-bunny-costume-babies",
+      "name_en": "Colourful Bunny Costume Babies",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Chocolate Rabbit Baby (red rabbit costume)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-colourful-bunny-costume-babies-chocolate-rabbit-baby-red-rabbit-costume.webp"
+        },
+        {
+          "name_en": "Cottontail Rabbit Baby (green rabbit costume)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-colourful-bunny-costume-babies-cottontail-rabbit-baby-green-rabbit-costume.webp"
+        },
+        {
+          "name_en": "Marguerite Rabbit Baby (yellow rabbit costume)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-colourful-bunny-costume-babies-marguerite-rabbit-baby-yellow-rabbit-costume.webp"
+        },
+        {
+          "name_en": "Brown Rabbit Baby (purple rabbit costume)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-colourful-bunny-costume-babies-brown-rabbit-baby-purple-rabbit-costume.webp"
+        },
+        {
+          "name_en": "Flora Rabbit Baby (pink rabbit costume)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-cutie-collectibles-colourful-bunny-costume-babies-flora-rabbit-baby-pink-rabbit-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_fruit_party",
+      "name_en": "Doki Doki Fruit Party",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Giraffe Baby with pear costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-giraffe-baby-with-pear-costume.webp"
+        },
+        {
+          "name_en": "Husky Baby with apple costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-husky-baby-with-apple-costume.webp"
+        },
+        {
+          "name_en": "Labrador Baby with lemon costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-labrador-baby-with-lemon-costume.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby (crawling) with banana costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-chocolate-rabbit-baby-crawling-with-banana-costume.webp"
+        },
+        {
+          "name_en": "Persian Cat Cradled Baby with yellow cherry costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-persian-cat-cradled-baby-with-yellow-cherry-costume.webp"
+        },
+        {
+          "name_en": "Persian Cat Cradled Baby with pink cherry costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party-persian-cat-cradled-baby-with-pink-cherry-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_fruit_party_2",
+      "name_en": "Doki Doki Fruit Party 2",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Elephant Baby with lime costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-elephant-baby-with-lime-costume.webp"
+        },
+        {
+          "name_en": "Toy Poodle Baby with orange costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-toy-poodle-baby-with-orange-costume.webp"
+        },
+        {
+          "name_en": "Starry Cat Cradled Baby with blueberry costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-starry-cat-cradled-baby-with-blueberry-costume.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Baby with peach costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-milk-rabbit-baby-with-peach-costume.webp"
+        },
+        {
+          "name_en": "Bear Baby with watermelon costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-bear-baby-with-watermelon-costume.webp"
+        },
+        {
+          "name_en": "Maple Cat Baby (crawling) with melon costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_fruit_party_2-maple-cat-baby-crawling-with-melon-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_dreamy_marine",
+      "name_en": "Doki Doki Dreamy Marine",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "White Rabbit Cradled Baby in a green seaweed costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-white-rabbit-cradled-baby-in-a-green-seaweed-costume.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Cradled Baby in a pink shell costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-marshmallow-mouse-cradled-baby-in-a-pink-shell-costume.webp"
+        },
+        {
+          "name_en": "Tabby Cat Baby (sitting) in a purple clam costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-tabby-cat-baby-sitting-in-a-purple-clam-costume.webp"
+        },
+        {
+          "name_en": "Otter Cradled Baby in a blue fish costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-otter-cradled-baby-in-a-blue-fish-costume.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby in a pink octopus costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-walnut-squirrel-baby-in-a-pink-octopus-costume.webp"
+        },
+        {
+          "name_en": "Husky Baby (crawling) in a clownfish costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_dreamy_marine-husky-baby-crawling-in-a-clownfish-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_milky_way",
+      "name_en": "Doki Doki Milky Way",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Starry Cat Cradled Baby in a dark moon costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-starry-cat-cradled-baby-in-a-dark-moon-costume.webp"
+        },
+        {
+          "name_en": "Fennec Fox Baby with a star hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-fennec-fox-baby-with-a-star-hat.webp"
+        },
+        {
+          "name_en": "Persian Cat Baby in a crescent moon costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-persian-cat-baby-in-a-crescent-moon-costume.webp"
+        },
+        {
+          "name_en": "Husky Baby in a starry hood",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-husky-baby-in-a-starry-hood.webp"
+        },
+        {
+          "name_en": "Latte Cat Baby with a star prop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-latte-cat-baby-with-a-star-prop.webp"
+        },
+        {
+          "name_en": "Sheep Baby in a starry cape",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_milky_way-sheep-baby-in-a-starry-cape.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_tea_time",
+      "name_en": "Doki Doki Tea Time",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Deer Baby with cupcake costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-deer-baby-with-cupcake-costume.webp"
+        },
+        {
+          "name_en": "Giraffe Baby with tea tin costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-giraffe-baby-with-tea-tin-costume.webp"
+        },
+        {
+          "name_en": "Koala Baby with blueberry cake costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-koala-baby-with-blueberry-cake-costume.webp"
+        },
+        {
+          "name_en": "Deer Baby in a teacup costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-deer-baby-in-a-teacup-costume.webp"
+        },
+        {
+          "name_en": "Elephant Baby in a teapot costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-elephant-baby-in-a-teapot-costume.webp"
+        },
+        {
+          "name_en": "Fennec Fox Baby with strawberry cake costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_tea_time-fennec-fox-baby-with-strawberry-cake-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_hamburger_shop",
+      "name_en": "Doki Doki Hamburger Shop",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Deer Baby (crawling) with a nugget costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-deer-baby-crawling-with-a-nugget-costume.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby in a hamburger costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-walnut-squirrel-baby-in-a-hamburger-costume.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby as a shop attendant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-chocolate-rabbit-baby-as-a-shop-attendant.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Cradled Baby in fries costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-milk-rabbit-cradled-baby-in-fries-costume.webp"
+        },
+        {
+          "name_en": "Husky Cradled Baby in a drink costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-husky-cradled-baby-in-a-drink-costume.webp"
+        },
+        {
+          "name_en": "Latte Cat Baby in a large hamburger costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_hamburger_shop-latte-cat-baby-in-a-large-hamburger-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_space_costume",
+      "name_en": "Doki Doki Space Costume",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Sheep Baby in a rocket costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-sheep-baby-in-a-rocket-costume.webp"
+        },
+        {
+          "name_en": "Persian Cat Cradled Baby in a UFO costume with light beam",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-persian-cat-cradled-baby-in-a-ufo-costume-with-light-beam.webp"
+        },
+        {
+          "name_en": "Panda Baby in a planet costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-panda-baby-in-a-planet-costume.webp"
+        },
+        {
+          "name_en": "Tabby Cat Baby (sitting) in a UFO costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-tabby-cat-baby-sitting-in-a-ufo-costume.webp"
+        },
+        {
+          "name_en": "White Rabbit Baby in a space-print costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-white-rabbit-baby-in-a-space-print-costume.webp"
+        },
+        {
+          "name_en": "Husky Baby (sitting) in a cute alien costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_space_costume-husky-baby-sitting-in-a-cute-alien-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "doki_doki_aqua_parade",
+      "name_en": "Doki Doki Aqua Parade",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Silk Cat Baby (crawling) with a light blue fish hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-silk-cat-baby-crawling-with-a-light-blue-fish-hat.webp"
+        },
+        {
+          "name_en": "Silk Cat Baby (sitting) with a jellyfish hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-silk-cat-baby-sitting-with-a-jellyfish-hat.webp"
+        },
+        {
+          "name_en": "Bear Baby (crawling) with a purple fish hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-bear-baby-crawling-with-a-purple-fish-hat.webp"
+        },
+        {
+          "name_en": "Bear Baby (sitting) with a light blue crab hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-bear-baby-sitting-with-a-light-blue-crab-hat.webp"
+        },
+        {
+          "name_en": "Chiffon Dog Baby (crawling) with a pink crab hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-chiffon-dog-baby-crawling-with-a-pink-crab-hat.webp"
+        },
+        {
+          "name_en": "Chiffon Dog Baby (sitting) with a yellow fish hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-doki_doki_aqua_parade-chiffon-dog-baby-sitting-with-a-yellow-fish-hat.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby_furniture_dreamy_mermaid",
+      "name_en": "Baby Furniture Dreamy Mermaid",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 13,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Chocolate Rabbit Baby with mermaid sofa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-chocolate-rabbit-baby-with-mermaid-sofa.webp"
+        },
+        {
+          "name_en": "Sea Otter Baby with shell bed",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-sea-otter-baby-with-shell-bed.webp"
+        },
+        {
+          "name_en": "Husky Baby with shell table",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-husky-baby-with-shell-table.webp"
+        },
+        {
+          "name_en": "Latte Cat Baby with mermaid chest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-latte-cat-baby-with-mermaid-chest.webp"
+        },
+        {
+          "name_en": "Seal Baby with couch sofa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-seal-baby-with-couch-sofa.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Cradled Baby with shell bed and partition",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby_furniture_dreamy_mermaid-milk-rabbit-cradled-baby-with-shell-bed-and-partition.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-furniture-strawberry-2026",
+      "name_en": "Baby Furniture Strawberry",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 14,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Chocolate Rabbit Baby with strawberry costume and table",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-chocolate-rabbit-baby-with-strawberry-costume-and-table.webp"
+        },
+        {
+          "name_en": "Snow Leopard Baby with red strawberry chair",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-snow-leopard-baby-with-red-strawberry-chair.webp"
+        },
+        {
+          "name_en": "Biscuit Bear Baby with tea set and strawberry mat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-biscuit-bear-baby-with-tea-set-and-strawberry-mat.webp"
+        },
+        {
+          "name_en": "Toy Poodle Baby with pink strawberry chair",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-toy-poodle-baby-with-pink-strawberry-chair.webp"
+        },
+        {
+          "name_en": "Long Tailed Tit Baby with strawberry standing lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-long-tailed-tit-baby-with-strawberry-standing-lamp.webp"
+        },
+        {
+          "name_en": "Long Tailed Tit Cradled Baby with strawberry high chair",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-furniture-strawberry-2026-long-tailed-tit-cradled-baby-with-strawberry-high-chair.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-treats",
+      "name_en": "Baby Treats Series",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 15,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Milk Rabbit Baby with waffle and plate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-milk-rabbit-baby-with-waffle-and-plate.webp"
+        },
+        {
+          "name_en": "Bear Baby with doughnut",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-bear-baby-with-doughnut.webp"
+        },
+        {
+          "name_en": "Striped Cat Baby with muffin and cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-striped-cat-baby-with-muffin-and-cup.webp"
+        },
+        {
+          "name_en": "Panda Baby with pancakes and plate",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-panda-baby-with-pancakes-and-plate.webp"
+        },
+        {
+          "name_en": "Koala Baby with blue ice cream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-koala-baby-with-blue-ice-cream.webp"
+        },
+        {
+          "name_en": "Deer Baby with pink lollipop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-deer-baby-with-pink-lollipop.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Baby with cake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-marshmallow-mouse-baby-with-cake.webp"
+        },
+        {
+          "name_en": "Otter Baby with sweets and tray",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-treats-otter-baby-with-sweets-and-tray.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-costume",
+      "name_en": "Baby Costume Series",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 16,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Chocolate Rabbit Baby (sitting) in a mermaid costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-chocolate-rabbit-baby-sitting-in-a-mermaid-costume.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby in a pirate costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-walnut-squirrel-baby-in-a-pirate-costume.webp"
+        },
+        {
+          "name_en": "Charcoal Cat Baby in a princess costume with tiara",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-charcoal-cat-baby-in-a-princess-costume-with-tiara.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Baby with crown and cape",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-milk-rabbit-baby-with-crown-and-cape.webp"
+        },
+        {
+          "name_en": "Goat Baby with a fairy wand",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-goat-baby-with-a-fairy-wand.webp"
+        },
+        {
+          "name_en": "Deer Baby with a witch hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-deer-baby-with-a-witch-hat.webp"
+        },
+        {
+          "name_en": "Persian Cat Cradled Baby in a white ghost costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-persian-cat-cradled-baby-in-a-white-ghost-costume.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Cradled Baby in a white ghost costume",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-costume-chocolate-rabbit-cradled-baby-in-a-white-ghost-costume.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-mystic-magicians",
+      "name_en": "Baby Mystic Magicians",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 17,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Starry Cat Baby with magic wand",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-starry-cat-baby-with-magic-wand.webp"
+        },
+        {
+          "name_en": "Snow Leopard Baby with flask",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-snow-leopard-baby-with-flask.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby with flying broom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-chocolate-rabbit-baby-with-flying-broom.webp"
+        },
+        {
+          "name_en": "Flora Rabbit Baby sitting on a magic carpet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-flora-rabbit-baby-sitting-on-a-magic-carpet.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Baby sitting with a star-catching net",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-milk-rabbit-baby-sitting-with-a-star-catching-net.webp"
+        },
+        {
+          "name_en": "Starry Cat Cradled Baby in an owl costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-starry-cat-cradled-baby-in-an-owl-costume.webp"
+        },
+        {
+          "name_en": "Polar Bear Baby with magic equipment",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-polar-bear-baby-with-magic-equipment.webp"
+        },
+        {
+          "name_en": "Secret (Unrevealed)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-mystic-magicians-secret-unrevealed.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-adventure",
+      "name_en": "Baby Adventure",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 18,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Tiger Baby with cowboy hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-tiger-baby-with-cowboy-hat.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby with tiara",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-chocolate-rabbit-baby-with-tiara.webp"
+        },
+        {
+          "name_en": "Latte Cat Cradled Baby in a mine cart with helmet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-latte-cat-cradled-baby-in-a-mine-cart-with-helmet.webp"
+        },
+        {
+          "name_en": "Seal Baby crawling in a crocodile costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-seal-baby-crawling-in-a-crocodile-costume.webp"
+        },
+        {
+          "name_en": "Panda Cradled Baby in a bandage costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-panda-cradled-baby-in-a-bandage-costume.webp"
+        },
+        {
+          "name_en": "Husky Baby with pickaxe",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-husky-baby-with-pickaxe.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Cradled Baby in a cactus costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-milk-rabbit-cradled-baby-in-a-cactus-costume.webp"
+        },
+        {
+          "name_en": "Persian Cat Baby (crawling) with cobra and egg",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-adventure-persian-cat-baby-crawling-with-cobra-and-egg.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-crafting",
+      "name_en": "Baby Crafting",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 19,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Walnut Squirrel Baby with big hammer and sun visor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-walnut-squirrel-baby-with-big-hammer-and-sun-visor.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby with mini table and hammer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-chocolate-rabbit-baby-with-mini-table-and-hammer.webp"
+        },
+        {
+          "name_en": "Persian Cat Baby with handmade cat toy and hammer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-persian-cat-baby-with-handmade-cat-toy-and-hammer.webp"
+        },
+        {
+          "name_en": "Husky Baby with bench and sign",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-husky-baby-with-bench-and-sign.webp"
+        },
+        {
+          "name_en": "Giraffe Baby with paint roller and paint",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-giraffe-baby-with-paint-roller-and-paint.webp"
+        },
+        {
+          "name_en": "Flora Rabbit Baby with toolbox and wrench",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-flora-rabbit-baby-with-toolbox-and-wrench.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Cradled Baby in a paint can with brush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-milk-rabbit-cradled-baby-in-a-paint-can-with-brush.webp"
+        },
+        {
+          "name_en": "Latte Cat Cradled Baby with handmade cat toy",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-crafting-latte-cat-cradled-baby-with-handmade-cat-toy.webp"
+        }
+      ]
+    },
+    {
+      "slug": "blooming-baby-friends",
+      "name_en": "Blooming Baby Friends",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 20,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Baby with pink tulip umbrella and blue flower outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-with-pink-tulip-umbrella-and-blue-flower-outfit.webp"
+        },
+        {
+          "name_en": "Baby with watering can and flower skirt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-with-watering-can-and-flower-skirt.webp"
+        },
+        {
+          "name_en": "Deer Baby with purple tulip",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-deer-baby-with-purple-tulip.webp"
+        },
+        {
+          "name_en": "Baby with pink flower and cloud stand",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-with-pink-flower-and-cloud-stand.webp"
+        },
+        {
+          "name_en": "Baby in mint flower-wing costume on a cloud stand",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-in-mint-flower-wing-costume-on-a-cloud-stand.webp"
+        },
+        {
+          "name_en": "Baby in a green tree-trunk costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-in-a-green-tree-trunk-costume.webp"
+        },
+        {
+          "name_en": "Baby with pink flower cap and cream outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-baby-with-pink-flower-cap-and-cream-outfit.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Cradled Baby sleeping in tulip chair",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-blooming-baby-friends-milk-rabbit-cradled-baby-sleeping-in-tulip-chair.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baking-baby-party",
+      "name_en": "Baking Baby Party",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 21,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Gray Cat Baby with pink fork wand and cake dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-gray-cat-baby-with-pink-fork-wand-and-cake-dress.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with teapot hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-rabbit-baby-with-teapot-hat.webp"
+        },
+        {
+          "name_en": "Baby crawling in a pink cake hat and dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-baby-crawling-in-a-pink-cake-hat-and-dress.webp"
+        },
+        {
+          "name_en": "Baby crawling in a blue cupcake costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-baby-crawling-in-a-blue-cupcake-costume.webp"
+        },
+        {
+          "name_en": "Baby with teacup hat and blue outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-baby-with-teacup-hat-and-blue-outfit.webp"
+        },
+        {
+          "name_en": "Rabbit Baby in a pink roll-cake car",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-rabbit-baby-in-a-pink-roll-cake-car.webp"
+        },
+        {
+          "name_en": "Gray Cat Baby in a pink cake dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-gray-cat-baby-in-a-pink-cake-dress.webp"
+        },
+        {
+          "name_en": "Husky Cradled Baby with pink cake hat and dress",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baking-baby-party-husky-cradled-baby-with-pink-cake-hat-and-dress.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-forest-costume",
+      "name_en": "Baby Forest Costume",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 22,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Deer Baby with apple hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-deer-baby-with-apple-hat.webp"
+        },
+        {
+          "name_en": "Silk Cat Baby with mushroom hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-silk-cat-baby-with-mushroom-hat.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby with acorn hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-walnut-squirrel-baby-with-acorn-hat.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Cradled Baby with leaf boat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-marshmallow-mouse-cradled-baby-with-leaf-boat.webp"
+        },
+        {
+          "name_en": "Koala Baby with ladybug wings and headband",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-koala-baby-with-ladybug-wings-and-headband.webp"
+        },
+        {
+          "name_en": "Husky Cradled Baby with leaf umbrella",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-husky-cradled-baby-with-leaf-umbrella.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Cradled Baby with lily-of-the-valley costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-chocolate-rabbit-cradled-baby-with-lily-of-the-valley-costume.webp"
+        },
+        {
+          "name_en": "Tuxedo Cat Baby with green leaf mask",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-forest-costume-tuxedo-cat-baby-with-green-leaf-mask.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-seashore-friends",
+      "name_en": "Baby Seashore Friends",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 23,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Baby in an orange sea-creature costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-baby-in-an-orange-sea-creature-costume.webp"
+        },
+        {
+          "name_en": "Baby with a green shell backpack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-baby-with-a-green-shell-backpack.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with blue shell bag and pink dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-rabbit-baby-with-blue-shell-bag-and-pink-dress.webp"
+        },
+        {
+          "name_en": "Baby with pink sea-themed bag and lilac outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-baby-with-pink-sea-themed-bag-and-lilac-outfit.webp"
+        },
+        {
+          "name_en": "Gray Cat Baby with pink sea toy and mint outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-gray-cat-baby-with-pink-sea-toy-and-mint-outfit.webp"
+        },
+        {
+          "name_en": "Rabbit Baby in a blue whale float",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-rabbit-baby-in-a-blue-whale-float.webp"
+        },
+        {
+          "name_en": "Baby in an orange crab costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-baby-in-an-orange-crab-costume.webp"
+        },
+        {
+          "name_en": "Fennec Fox Cradled Baby with gold crown",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-seashore-friends-fennec-fox-cradled-baby-with-gold-crown.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-fun-hair",
+      "name_en": "Baby Fun Hair",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 24,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rabbit Baby with pink hairpiece and lace dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-rabbit-baby-with-pink-hairpiece-and-lace-dress.webp"
+        },
+        {
+          "name_en": "Silk Cat Baby with blonde braided ponytail wig",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-silk-cat-baby-with-blonde-braided-ponytail-wig.webp"
+        },
+        {
+          "name_en": "Brown Rabbit Baby with unicorn headband",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-brown-rabbit-baby-with-unicorn-headband.webp"
+        },
+        {
+          "name_en": "Baby crawling with orange braided hairpiece",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-baby-crawling-with-orange-braided-hairpiece.webp"
+        },
+        {
+          "name_en": "Koala Baby with pink hairbrush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-koala-baby-with-pink-hairbrush.webp"
+        },
+        {
+          "name_en": "Sheep Baby with star mirror",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-sheep-baby-with-star-mirror.webp"
+        },
+        {
+          "name_en": "Baby with pink bow hairpiece and pink outfit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-baby-with-pink-bow-hairpiece-and-pink-outfit.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Cradled Baby with purple afro wig",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fun-hair-marshmallow-mouse-cradled-baby-with-purple-afro-wig.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-camping",
+      "name_en": "Baby Camping",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 25,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rabbit Baby with frying pan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-rabbit-baby-with-frying-pan.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby with guitar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-walnut-squirrel-baby-with-guitar.webp"
+        },
+        {
+          "name_en": "Tuxedo Cat Baby with camping bucket",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-tuxedo-cat-baby-with-camping-bucket.webp"
+        },
+        {
+          "name_en": "Bear Baby with corn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-bear-baby-with-corn.webp"
+        },
+        {
+          "name_en": "Deer Baby with binoculars",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-deer-baby-with-binoculars.webp"
+        },
+        {
+          "name_en": "Cottontail Rabbit Baby with bandana",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-cottontail-rabbit-baby-with-bandana.webp"
+        },
+        {
+          "name_en": "Persian Cat Baby with lantern",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-persian-cat-baby-with-lantern.webp"
+        },
+        {
+          "name_en": "Baby with bonfire and logs",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-baby-with-bonfire-and-logs.webp"
+        },
+        {
+          "name_en": "Persian Cat Cradled Baby in cat-shaped sleeping bag",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-camping-persian-cat-cradled-baby-in-cat-shaped-sleeping-bag.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-fairytale",
+      "name_en": "Baby Fairytale",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 26,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rabbit Baby with red apple and blue fairy dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-rabbit-baby-with-red-apple-and-blue-fairy-dress.webp"
+        },
+        {
+          "name_en": "Walnut Squirrel Baby in green costume with turquoise hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-walnut-squirrel-baby-in-green-costume-with-turquoise-hat.webp"
+        },
+        {
+          "name_en": "Bear Baby with genie costume and lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-bear-baby-with-genie-costume-and-lamp.webp"
+        },
+        {
+          "name_en": "Striped Cat Baby in a red princess dress",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-striped-cat-baby-in-a-red-princess-dress.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with feathered turban and pink skirt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-rabbit-baby-with-feathered-turban-and-pink-skirt.webp"
+        },
+        {
+          "name_en": "Rabbit Baby in a purple fairy-wing costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-rabbit-baby-in-a-purple-fairy-wing-costume.webp"
+        },
+        {
+          "name_en": "Baby in a red cap and blue costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-baby-in-a-red-cap-and-blue-costume.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Cradled Baby with red tulip seat",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-fairytale-marshmallow-mouse-cradled-baby-with-red-tulip-seat.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-outdoor",
+      "name_en": "Baby Outdoor",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 27,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rabbit Baby with red exploration flag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-rabbit-baby-with-red-exploration-flag.webp"
+        },
+        {
+          "name_en": "Baby with fishing rod",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-baby-with-fishing-rod.webp"
+        },
+        {
+          "name_en": "Baby with blue water flask",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-baby-with-blue-water-flask.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with treasure chest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-rabbit-baby-with-treasure-chest.webp"
+        },
+        {
+          "name_en": "Koala Baby with blue backpack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-koala-baby-with-blue-backpack.webp"
+        },
+        {
+          "name_en": "Mouse Baby with marshmallow on a stick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-mouse-baby-with-marshmallow-on-a-stick.webp"
+        },
+        {
+          "name_en": "Baby with yellow helmet and red scooter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-baby-with-yellow-helmet-and-red-scooter.webp"
+        },
+        {
+          "name_en": "Baby with yellow helmet and map",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-baby-with-yellow-helmet-and-map.webp"
+        },
+        {
+          "name_en": "Striped Cat Baby with fishing rod and blue boot",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-outdoor-striped-cat-baby-with-fishing-rod-and-blue-boot.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-party",
+      "name_en": "Baby Party",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 28,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rabbit Baby with party hat and ring toy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-rabbit-baby-with-party-hat-and-ring-toy.webp"
+        },
+        {
+          "name_en": "Bear Baby with ring toy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-bear-baby-with-ring-toy.webp"
+        },
+        {
+          "name_en": "Striped Cat Baby with flower toy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-striped-cat-baby-with-flower-toy.webp"
+        },
+        {
+          "name_en": "White Cat Baby with cake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-white-cat-baby-with-cake.webp"
+        },
+        {
+          "name_en": "Baby sitting at a pink piano",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-baby-sitting-at-a-pink-piano.webp"
+        },
+        {
+          "name_en": "Tuxedo Cat Baby with bowling ball and pin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-tuxedo-cat-baby-with-bowling-ball-and-pin.webp"
+        },
+        {
+          "name_en": "White Baby with pink toy and box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-white-baby-with-pink-toy-and-box.webp"
+        },
+        {
+          "name_en": "Baby with star balloon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-baby-with-star-balloon.webp"
+        },
+        {
+          "name_en": "Otter Cradled Baby in gift box holding blue fish",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-party-otter-cradled-baby-in-gift-box-holding-blue-fish.webp"
+        }
+      ]
+    },
+    {
+      "slug": "magical-baby",
+      "name_en": "Magical Baby Series",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 29,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Baby with wand and purple cape",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-baby-with-wand-and-purple-cape.webp"
+        },
+        {
+          "name_en": "Milk Rabbit Baby with cauldron and ladle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-milk-rabbit-baby-with-cauldron-and-ladle.webp"
+        },
+        {
+          "name_en": "Dalmatian Baby with magic lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-dalmatian-baby-with-magic-lamp.webp"
+        },
+        {
+          "name_en": "Midnight Cat Baby with pointed hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-midnight-cat-baby-with-pointed-hat.webp"
+        },
+        {
+          "name_en": "Midnight Cat Cradled Baby with pointed hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-midnight-cat-cradled-baby-with-pointed-hat.webp"
+        },
+        {
+          "name_en": "Dog Baby with flying broom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-dog-baby-with-flying-broom.webp"
+        },
+        {
+          "name_en": "Chocolate Rabbit Baby with spell book",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-chocolate-rabbit-baby-with-spell-book.webp"
+        },
+        {
+          "name_en": "Mole Baby with red and purple mushroom",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-magical-baby-mole-baby-with-red-and-purple-mushroom.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-shopping",
+      "name_en": "Baby Shopping (5382 & 5794)",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 30,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Baby with shopping cart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-baby-with-shopping-cart.webp"
+        },
+        {
+          "name_en": "Koala Baby with shopping bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-koala-baby-with-shopping-bag.webp"
+        },
+        {
+          "name_en": "Baby at cash register",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-baby-at-cash-register.webp"
+        },
+        {
+          "name_en": "Baby with ice cream cone",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-baby-with-ice-cream-cone.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with baguette",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-rabbit-baby-with-baguette.webp"
+        },
+        {
+          "name_en": "Tuxedo Cat Baby with shopping cart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-tuxedo-cat-baby-with-shopping-cart.webp"
+        },
+        {
+          "name_en": "Panda Baby with popcorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-panda-baby-with-popcorn.webp"
+        },
+        {
+          "name_en": "Rabbit Baby with eggs and juice",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-rabbit-baby-with-eggs-and-juice.webp"
+        },
+        {
+          "name_en": "Marshmallow Mouse Baby with pizza and pink tray",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-marshmallow-mouse-baby-with-pizza-and-pink-tray.webp"
+        },
+        {
+          "name_en": "Striped Cat Baby with cash register",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/sylvanian-baby-shopping-striped-cat-baby-with-cash-register.webp"
+        }
+      ]
+    }
+  ]
+}

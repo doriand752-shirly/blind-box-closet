@@ -1,0 +1,854 @@
+{
+  "brand": {
+    "slug": "duckoo",
+    "name": "Duckoo",
+    "name_ja": null,
+    "accent_color": "#FFF0C8",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-baseball.jpg"
+  },
+  "series": [
+    {
+      "slug": "ball-club",
+      "name_en": "Ball Club",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Baseball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-baseball.jpg"
+        },
+        {
+          "name_en": "Football",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-football.jpg"
+        },
+        {
+          "name_en": "Basketball",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-basketball.jpg"
+        },
+        {
+          "name_en": "Billiards",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-billiards.jpg"
+        },
+        {
+          "name_en": "Curling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "American Football",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-american-football.jpg"
+        },
+        {
+          "name_en": "Tennis",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-tennis.jpg"
+        },
+        {
+          "name_en": "Water Polo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-water-polo.jpg"
+        },
+        {
+          "name_en": "Ping-Pong",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-ping-pong.jpg"
+        },
+        {
+          "name_en": "Golf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-golf.jpg"
+        },
+        {
+          "name_en": "Bowling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-bowling.jpg"
+        },
+        {
+          "name_en": "Polo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-polo.jpg"
+        },
+        {
+          "name_en": "Cheerleader",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-ball-club-cheerleader.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "citywalk",
+      "name_en": "Citywalk",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Traffic Lights",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-traffic-lights.jpg"
+        },
+        {
+          "name_en": "Traffic Cones",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-traffic-cones.jpg"
+        },
+        {
+          "name_en": "Trash Bags",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-trash-bags.jpg"
+        },
+        {
+          "name_en": "Drink Crates",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-drink-crates.jpg"
+        },
+        {
+          "name_en": "Fire Hydrant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-fire-hydrant.jpg"
+        },
+        {
+          "name_en": "Mailbox",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-mailbox.jpg"
+        },
+        {
+          "name_en": "Lucky Bush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-lucky-bush.jpg"
+        },
+        {
+          "name_en": "Street Lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-street-lamp.jpg"
+        },
+        {
+          "name_en": "Park Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-park-friends.jpg"
+        },
+        {
+          "name_en": "Fountain Party",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-fountain-party.jpg"
+        },
+        {
+          "name_en": "Graffiti Artists",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-graffiti-artists.jpg"
+        },
+        {
+          "name_en": "Mirror Selfie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-citywalk-mirror-selfie.jpg"
+        },
+        {
+          "name_en": "Vending Machine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "the-grand-duckoo-hotel",
+      "name_en": "The Grand Duckoo Hotel",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Doorman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-doorman.jpg"
+        },
+        {
+          "name_en": "Lobby Boy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-lobby-boy.jpg"
+        },
+        {
+          "name_en": "Bellboy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-bellboy.jpg"
+        },
+        {
+          "name_en": "Concierge",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-concierge.jpg"
+        },
+        {
+          "name_en": "Rich Woman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-rich-woman.jpg"
+        },
+        {
+          "name_en": "Rich Man",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-rich-man.jpg"
+        },
+        {
+          "name_en": "Suitcase Kid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-suitcase-kid.jpg"
+        },
+        {
+          "name_en": "Sunbed",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-sunbed.jpg"
+        },
+        {
+          "name_en": "Do Not Disturb",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-do-not-disturb.jpg"
+        },
+        {
+          "name_en": "Traveler",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-traveler.jpg"
+        },
+        {
+          "name_en": "Maid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-maid.jpg"
+        },
+        {
+          "name_en": "Founder",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-founder.jpg"
+        },
+        {
+          "name_en": "Fountain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-the-grand-duckoo-hotel-fountain.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "music-festival",
+      "name_en": "Music Festival",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Beerholic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-beerholic.jpg"
+        },
+        {
+          "name_en": "Hippy Girl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-hippy-girl.jpg"
+        },
+        {
+          "name_en": "Flag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-flag.jpg"
+        },
+        {
+          "name_en": "Rock",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-rock.jpg"
+        },
+        {
+          "name_en": "Edm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-edm.jpg"
+        },
+        {
+          "name_en": "Pop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-pop.jpg"
+        },
+        {
+          "name_en": "Classic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-classic.jpg"
+        },
+        {
+          "name_en": "Hiphop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-hiphop.jpg"
+        },
+        {
+          "name_en": "K-Pop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-k-pop.jpg"
+        },
+        {
+          "name_en": "Drummer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-music-festival-drummer.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "farm",
+      "name_en": "Farm",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Farmer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-farmer.jpg"
+        },
+        {
+          "name_en": "Gardener",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-gardener.jpg"
+        },
+        {
+          "name_en": "Sprayer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-sprayer.jpg"
+        },
+        {
+          "name_en": "Pig",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-pig.jpg"
+        },
+        {
+          "name_en": "Lop-Eared Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-lop-eared-rabbit.jpg"
+        },
+        {
+          "name_en": "Scarecrow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-scarecrow.jpg"
+        },
+        {
+          "name_en": "Rice Sack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-rice-sack.jpg"
+        },
+        {
+          "name_en": "Digger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-digger.jpg"
+        },
+        {
+          "name_en": "Peach",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-peach.jpg"
+        },
+        {
+          "name_en": "Beetroot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-beetroot.jpg"
+        },
+        {
+          "name_en": "Orange",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-orange.jpg"
+        },
+        {
+          "name_en": "Potato",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-potato.jpg"
+        },
+        {
+          "name_en": "Wheelbarrow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-farm-wheelbarrow.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "in-the-kitchen",
+      "name_en": "In The Kitchen",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Mama Chef",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-mama-chef.jpg"
+        },
+        {
+          "name_en": "Korean Chef",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-korean-chef.jpg"
+        },
+        {
+          "name_en": "Tomahawk Steak",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-tomahawk-steak.jpg"
+        },
+        {
+          "name_en": "Toast",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-toast.jpg"
+        },
+        {
+          "name_en": "Pancake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-pancake.jpg"
+        },
+        {
+          "name_en": "Baguette",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-baguette.jpg"
+        },
+        {
+          "name_en": "Egg Delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-egg-delivery.jpg"
+        },
+        {
+          "name_en": "Mushroom Soup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-mushroom-soup.jpg"
+        },
+        {
+          "name_en": "Cereal",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-cereal.jpg"
+        },
+        {
+          "name_en": "Lemonade",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-lemonade.jpg"
+        },
+        {
+          "name_en": "Ketchup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-ketchup.jpg"
+        },
+        {
+          "name_en": "Strawberry Jam",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/duckoo-in-the-kitchen-strawberry-jam.jpg"
+        },
+        {
+          "name_en": "Mustard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        },
+        {
+          "name_en": "Sugar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": null
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:35:29.137Z",
+    "totalFigures": 76,
+    "withImages": 72,
+    "coveragePct": 95,
+    "missingCount": 28,
+    "filledAt": "2026-12-14T23:04:11.532Z",
+    "filled": 12,
+    "stillMissing": 4
+  }
+}

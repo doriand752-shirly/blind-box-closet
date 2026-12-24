@@ -192,6 +192,7 @@ export const hr: Dictionary = {
   rateNow: "Sada",
   rateLater: "Kasnije",
   rateNever: "Ne pitaj me više",
+  rateTest: "Testiraj ocjenu",
   newsAcquired: "{name} upravo ima novi {brand} iz serije {series}: {figure}",
   newsTrade: "{name} stavlja {figure} ({series}) na razmjenu",
   newsAnnouncement: "Objava",
@@ -216,6 +217,10 @@ export const hr: Dictionary = {
   adminInstalls: "Otkrivene instalacije",
   adminInstallsHint:
     "Ovo nije broj preuzimanja s App Storea ili Play Storea. Svaka instalacija šalje ID jednom.",
+  adminSignups7d: "Izrađeni računi, zadnjih 7 dana",
+  adminAdmob7d: "AdMob prihod, zadnjih 7 dana",
+  adminAdmobTotal: "Procijenjeni AdMob prihod",
+  adminAdmobHint: "Procijenjeni AdMob iznosi, pacifičko vrijeme. Stvarna isplata stiže kasnije.",
   adminNoReports: "Nema prijava",
   adminBugNew: "Novo",
   adminBugRead: "Pročitano",

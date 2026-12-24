@@ -6,7 +6,6 @@ import { SoftPressable } from "./ui/SoftPressable";
 import { useRewardedWeek } from "../hooks/useRewardedWeek";
 import { useShowAds } from "../hooks/useShowAds";
 import { useLocale } from "../i18n/LocaleContext";
-import { useTabBannerUnlocked } from "../services/tabBannerGate";
 import { colors, fonts, radius, space, type } from "../theme";
 
 const DISMISS_KEY = "bbc_ad_free_home_chip_dismissed";
@@ -14,7 +13,6 @@ const DISMISS_KEY = "bbc_ad_free_home_chip_dismissed";
 export function HomeAdFreeChip() {
   const { t } = useLocale();
   const showAds = useShowAds();
-  const unlocked = useTabBannerUnlocked();
   const rewarded = useRewardedWeek();
   const [dismissed, setDismissed] = useState(true);
 
@@ -28,7 +26,7 @@ export function HomeAdFreeChip() {
     };
   }, []);
 
-  if (!showAds || !unlocked || dismissed || !rewarded.available) return null;
+  if (!showAds || dismissed || !rewarded.available) return null;
 
   return (
     <View style={styles.chip}>

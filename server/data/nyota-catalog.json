@@ -1,0 +1,748 @@
+{
+  "brand": {
+    "slug": "nyota",
+    "name": "Nyota",
+    "name_ja": null,
+    "accent_color": "#F8E6DA",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-unknown-road.webp"
+  },
+  "series": [
+    {
+      "slug": "fluffy-life",
+      "name_en": "Fluffy Life",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Unknown Road",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-unknown-road.webp"
+        },
+        {
+          "name_en": "Brave Together",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-brave-together.webp"
+        },
+        {
+          "name_en": "Warm Sunlight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-warm-sunlight.webp"
+        },
+        {
+          "name_en": "Calling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-calling.webp"
+        },
+        {
+          "name_en": "See Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-see-love.webp"
+        },
+        {
+          "name_en": "Our Secret",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-our-secret.webp"
+        },
+        {
+          "name_en": "Daze",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-daze.webp"
+        },
+        {
+          "name_en": "A Brief Escape",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-a-brief-escape.webp"
+        },
+        {
+          "name_en": "Kitten Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-kitten-hug.webp"
+        },
+        {
+          "name_en": "Lost Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-lost-star.webp"
+        },
+        {
+          "name_en": "Home",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-home.webp"
+        },
+        {
+          "name_en": "Little Mountain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-little-mountain.webp"
+        },
+        {
+          "name_en": "Cotton Candy Daydream",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-fluffy-life-cotton-candy-daydream.webp"
+        }
+      ]
+    },
+    {
+      "slug": "growing-up-by-your-way",
+      "name_en": "Growing Up by Your Way",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Growing Up",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-growing-up.webp"
+        },
+        {
+          "name_en": "Hidden Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-hidden-love.webp"
+        },
+        {
+          "name_en": "Time",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-time.webp"
+        },
+        {
+          "name_en": "Childhood",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-childhood.webp"
+        },
+        {
+          "name_en": "Poem",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-poem.webp"
+        },
+        {
+          "name_en": "Hi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-hi.webp"
+        },
+        {
+          "name_en": "Dream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-dream.webp"
+        },
+        {
+          "name_en": "Into My Heart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-into-my-heart.webp"
+        },
+        {
+          "name_en": "Friends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-friends.webp"
+        },
+        {
+          "name_en": "Feeling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-feeling.webp"
+        },
+        {
+          "name_en": "Thinking",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-thinking.webp"
+        },
+        {
+          "name_en": "Road",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-road.webp"
+        },
+        {
+          "name_en": "Fly to Your Own Mountain",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-growing-up-by-your-way-fly-to-your-own-mountain.webp"
+        }
+      ]
+    },
+    {
+      "slug": "i-am-the-seasons",
+      "name_en": "I Am the Seasons",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Autumn Glow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-autumn-glow.webp"
+        },
+        {
+          "name_en": "Snowfall Bliss",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-snowfall-bliss.webp"
+        },
+        {
+          "name_en": "Cloudwatcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-cloudwatcher.webp"
+        },
+        {
+          "name_en": "Forest Tapestry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-forest-tapestry.webp"
+        },
+        {
+          "name_en": "Hidden in Autumn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-hidden-in-autumn.webp"
+        },
+        {
+          "name_en": "Life of Leisure",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-life-of-leisure.webp"
+        },
+        {
+          "name_en": "Blue Skies Ahead",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-blue-skies-ahead.webp"
+        },
+        {
+          "name_en": "Summer Murmurs",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-summer-murmurs.webp"
+        },
+        {
+          "name_en": "Sunseeker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-sunseeker.webp"
+        },
+        {
+          "name_en": "Spring Wisteria",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-spring-wisteria.webp"
+        },
+        {
+          "name_en": "Bamboo After Rain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-bamboo-after-rain.webp"
+        },
+        {
+          "name_en": "Genesis",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-genesis.webp"
+        },
+        {
+          "name_en": "Walking into Spring",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-i-am-the-seasons-walking-into-spring.webp"
+        }
+      ]
+    },
+    {
+      "slug": "we-are-all-stars",
+      "name_en": "We Are All Stars",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Sanctuary Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-sanctuary-star.webp"
+        },
+        {
+          "name_en": "Reminiscence Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-reminiscence-star.webp"
+        },
+        {
+          "name_en": "Meteor Shower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-meteor-shower.webp"
+        },
+        {
+          "name_en": "Mirrorlight Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-mirrorlight-star.webp"
+        },
+        {
+          "name_en": "Nightlight Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-nightlight-star.webp"
+        },
+        {
+          "name_en": "Wishing Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-wishing-star.webp"
+        },
+        {
+          "name_en": "Wayfinder Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-wayfinder-star.webp"
+        },
+        {
+          "name_en": "Fable Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-fable-star.webp"
+        },
+        {
+          "name_en": "Bounty Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-bounty-star.webp"
+        },
+        {
+          "name_en": "Life-bearing Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-life-bearing-star.webp"
+        },
+        {
+          "name_en": "Halo Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-halo-star.webp"
+        },
+        {
+          "name_en": "Melody Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-melody-star.webp"
+        },
+        {
+          "name_en": "Dreamcatcher Star",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-we-are-all-stars-dreamcatcher-star.webp"
+        }
+      ]
+    },
+    {
+      "slug": "designer-figures",
+      "name_en": "Designer Figures",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Love Comes with the Wind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-designer-figures-love-comes-with-the-wind.webp"
+        },
+        {
+          "name_en": "Love is Armor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-designer-figures-love-is-armor.webp"
+        }
+      ]
+    },
+    {
+      "slug": "chibi-maruko-chan",
+      "name_en": "Chibi Maruko Chan",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "My Name is Maruko",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-my-name-is-maruko.webp"
+        },
+        {
+          "name_en": "Rest Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-rest-day.webp"
+        },
+        {
+          "name_en": "My No.1 Friend",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-my-no-1-friend.webp"
+        },
+        {
+          "name_en": "Eat Well",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-eat-well.webp"
+        },
+        {
+          "name_en": "The Best Grandpa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-the-best-grandpa.webp"
+        },
+        {
+          "name_en": "Daydreaming",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-daydreaming.webp"
+        },
+        {
+          "name_en": "I'm Rich",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-im-rich.webp"
+        },
+        {
+          "name_en": "Focus on Sleep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-focus-on-sleep.webp"
+        },
+        {
+          "name_en": "Sooo Lucky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-sooo-lucky.webp"
+        },
+        {
+          "name_en": "Grow Taller",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-grow-taller.webp"
+        },
+        {
+          "name_en": "That's My Sister",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-thats-my-sister.webp"
+        },
+        {
+          "name_en": "Marathons Are the Worst",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-marathons-are-the-worst.webp"
+        },
+        {
+          "name_en": "Here Comes the Wind",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/nyota-chibi-maruko-chan-here-comes-the-wind.webp"
+        }
+      ]
+    }
+  ]
+}

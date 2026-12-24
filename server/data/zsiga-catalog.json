@@ -1,0 +1,1718 @@
+{
+  "brand": {
+    "slug": "zsiga",
+    "name": "Zsiga",
+    "name_ja": null,
+    "accent_color": "#E8DFF0",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-its-okay.jpg"
+  },
+  "series": [
+    {
+      "slug": "life-is-a-show",
+      "name_en": "Life is a Show",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "It's Okay",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-its-okay.jpg"
+        },
+        {
+          "name_en": "Something to Hope For",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-something-to-hope-for.jpg"
+        },
+        {
+          "name_en": "Sealed Happiness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-sealed-happiness.jpg"
+        },
+        {
+          "name_en": "A Busy Mind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-a-busy-mind.jpg"
+        },
+        {
+          "name_en": "The Unspoken",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-the-unspoken.jpg"
+        },
+        {
+          "name_en": "After the Rain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-after-the-rain.jpg"
+        },
+        {
+          "name_en": "Cuteness Overload",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-cuteness-overload.jpg"
+        },
+        {
+          "name_en": "Sleepy Pillow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-sleepy-pillow.jpg"
+        },
+        {
+          "name_en": "Finding My Way",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-life-is-a-show-finding-my-way.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "care-bears",
+      "name_en": "Care Bears",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Grumpy bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-grumpy-bear.png"
+        },
+        {
+          "name_en": "Bedtime bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-bedtime-bear.png"
+        },
+        {
+          "name_en": "Good luck bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-good-luck-bear.png"
+        },
+        {
+          "name_en": "Love-a-lot bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-love-a-lot-bear.png"
+        },
+        {
+          "name_en": "Share bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-share-bear.png"
+        },
+        {
+          "name_en": "Cheer bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-cheer-bear.png"
+        },
+        {
+          "name_en": "Zsiga and Grumpy bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-zsiga-and-grumpy-bear.png"
+        },
+        {
+          "name_en": "Work of heart bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-work-of-heart-bear.png"
+        },
+        {
+          "name_en": "True heart bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-true-heart-bear.png"
+        },
+        {
+          "name_en": "Dream bright bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-dream-bright-bear.png"
+        },
+        {
+          "name_en": "Tenderheart bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-tenderheart-bear.png"
+        },
+        {
+          "name_en": "Always there bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-always-there-bear.png"
+        },
+        {
+          "name_en": "Funshine bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-care-bears-funshine-bear.png"
+        }
+      ]
+    },
+    {
+      "slug": "take-it-slow",
+      "name_en": "Take It Slow",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Playful Sprites",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-playful-sprites.jpg"
+        },
+        {
+          "name_en": "Walking in the Meadow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-walking-in-the-meadow.jpg"
+        },
+        {
+          "name_en": "Camping Night",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-camping-night.jpg"
+        },
+        {
+          "name_en": "Afternoon at the Ranch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-afternoon-at-the-ranch.jpg"
+        },
+        {
+          "name_en": "Wind's kiss",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-winds-kiss.jpg"
+        },
+        {
+          "name_en": "Building Sandcastles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-building-sandcastles.jpg"
+        },
+        {
+          "name_en": "Lying in the Clouds",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-lying-in-the-clouds.jpg"
+        },
+        {
+          "name_en": "Line Up",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-line-up.jpg"
+        },
+        {
+          "name_en": "The Scarecrow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-the-scarecrow.jpg"
+        },
+        {
+          "name_en": "Sunflower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Drying Clothes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-drying-clothes.jpg"
+        },
+        {
+          "name_en": "Blowing Waves",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-blowing-waves.jpg"
+        },
+        {
+          "name_en": "Protecting the Water",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-take-it-slow-protecting-the-water.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "borderline-drifter",
+      "name_en": "Borderline Drifter",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "The Archer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-the-archer.png"
+        },
+        {
+          "name_en": "Silent Park",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-silent-park.png"
+        },
+        {
+          "name_en": "Leverage for Growth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-leverage-for-growth.png"
+        },
+        {
+          "name_en": "Diary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Falling Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-falling-apple.png"
+        },
+        {
+          "name_en": "The Forest Hat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-the-forest-hat.png"
+        },
+        {
+          "name_en": "Pocketful of Wind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-pocketful-of-wind.png"
+        },
+        {
+          "name_en": "Bird Above the Rooftop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-bird-above-the-rooftop.png"
+        },
+        {
+          "name_en": "Clutching Blue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-clutching-blue.png"
+        },
+        {
+          "name_en": "The City Head",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-the-city-head.png"
+        },
+        {
+          "name_en": "The Felled Tree",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-the-felled-tree.png"
+        },
+        {
+          "name_en": "Resting Boots",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-resting-boots.png"
+        },
+        {
+          "name_en": "Traveler's Parcel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-borderline-drifter-travelers-parcel.png"
+        }
+      ]
+    },
+    {
+      "slug": "im-zsiga",
+      "name_en": "I'm Zsiga",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Shy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-shy.jpg"
+        },
+        {
+          "name_en": "Frank",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-frank.jpg"
+        },
+        {
+          "name_en": "Free-spirited",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-free-spirited.jpg"
+        },
+        {
+          "name_en": "Veiled",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-veiled.jpg"
+        },
+        {
+          "name_en": "Sincere",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-sincere.jpg"
+        },
+        {
+          "name_en": "Strong-willed",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-strong-willed.jpg"
+        },
+        {
+          "name_en": "Fearless",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-im-zsiga-fearless.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "we-all-are-kids",
+      "name_en": "We All Are Kids",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Bull's Eye",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-bulls-eye.jpg"
+        },
+        {
+          "name_en": "Observer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-observer.jpg"
+        },
+        {
+          "name_en": "Outer Form",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-outer-form.jpg"
+        },
+        {
+          "name_en": "Opening Act",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-opening-act.jpg"
+        },
+        {
+          "name_en": "Shielding",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-shielding.jpg"
+        },
+        {
+          "name_en": "Pretending to Be Bad",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-pretending-to-be-bad.jpg"
+        },
+        {
+          "name_en": "Healing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-healing.jpg"
+        },
+        {
+          "name_en": "On Guard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-on-guard.jpg"
+        },
+        {
+          "name_en": "Losing Control",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-losing-control.jpg"
+        },
+        {
+          "name_en": "Walking Hazard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-walking-hazard.jpg"
+        },
+        {
+          "name_en": "Balloon Brake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-balloon-brake.jpg"
+        },
+        {
+          "name_en": "Watch out for the Bad Guys",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-watch-out-for-the-bad-guys.jpg"
+        },
+        {
+          "name_en": "New Clothes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-we-all-are-kids-new-clothes.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "let-it-be",
+      "name_en": "Let it Be",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Not Just Cute",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-not-just-cute.jpg"
+        },
+        {
+          "name_en": "Tears",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-tears.jpg"
+        },
+        {
+          "name_en": "Budding Life",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-budding-life.jpg"
+        },
+        {
+          "name_en": "I Choose Silence",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-i-choose-silence.jpg"
+        },
+        {
+          "name_en": "Don't Be Shy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-dont-be-shy.jpg"
+        },
+        {
+          "name_en": "Dreaming of the Sky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-dreaming-of-the-sky.jpg"
+        },
+        {
+          "name_en": "Keeping Company",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-keeping-company.jpg"
+        },
+        {
+          "name_en": "Do Not Touch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-do-not-touch.jpg"
+        },
+        {
+          "name_en": "Tame Me Not",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-tame-me-not.jpg"
+        },
+        {
+          "name_en": "Silly Disguise",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-silly-disguise.jpg"
+        },
+        {
+          "name_en": "Curing Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-curing-hug.jpg"
+        },
+        {
+          "name_en": "Moment of Peace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-moment-of-peace.jpg"
+        },
+        {
+          "name_en": "Planting Hope",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-let-it-be-planting-hope.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "twins",
+      "name_en": "Twins",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 8,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Cherry Contest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-cherry-contest.jpg"
+        },
+        {
+          "name_en": "Hug Anxiety",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-hug-anxiety.jpg"
+        },
+        {
+          "name_en": "Obsession",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-obsession.jpg"
+        },
+        {
+          "name_en": "Daily Ritual",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-daily-ritual.jpg"
+        },
+        {
+          "name_en": "Liar's Garland",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-liars-garland.jpg"
+        },
+        {
+          "name_en": "Antagonism",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-antagonism.jpg"
+        },
+        {
+          "name_en": "Melted Mask",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-melted-mask.jpg"
+        },
+        {
+          "name_en": "United Strike",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-united-strike.jpg"
+        },
+        {
+          "name_en": "Misjudgment",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Timid Probe",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-twins-timid-probe.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "were-so-cute",
+      "name_en": "We're So Cute",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Rabbit on the Range",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Sleepy Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Ugly Duckling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Futious Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Alert Elephant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Trapped Frog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Bored Puppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Wealthy Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Bear in the window",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Escaped Wolf Cub",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "Misidentified Panda",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        },
+        {
+          "name_en": "Free Bird",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": null
+        },
+        {
+          "name_en": "Dream Made of Paper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "the-winter-of-gifts",
+      "name_en": "The Winter of Gifts",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 10,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Tug presents",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-tug-presents.png"
+        },
+        {
+          "name_en": "The Hustling Guardians",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Midnight chime",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-midnight-chime.png"
+        },
+        {
+          "name_en": "Hatful of surprises",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-hatful-of-surprises.png"
+        },
+        {
+          "name_en": "Snow cedar",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-snow-cedar.png"
+        },
+        {
+          "name_en": "Gingerbear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-gingerbear.jpg"
+        },
+        {
+          "name_en": "Ready to ring",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-ready-to-ring.png"
+        },
+        {
+          "name_en": "Special delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-special-delivery.png"
+        },
+        {
+          "name_en": "Rolling winter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-rolling-winter.png"
+        },
+        {
+          "name_en": "Cozy flame",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-cozy-flame.png"
+        },
+        {
+          "name_en": "The last lap",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-the-last-lap.png"
+        },
+        {
+          "name_en": "The musician",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-the-musician.png"
+        },
+        {
+          "name_en": "Dressed up",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-the-winter-of-gifts-dressed-up.png"
+        }
+      ]
+    },
+    {
+      "slug": "under-the-sun-blind-box",
+      "name_en": "Under The Sun Blind Box",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 11,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "LONG HAIR",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-long-hair.jpg"
+        },
+        {
+          "name_en": "THE COMPANION",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-companion.jpg"
+        },
+        {
+          "name_en": "THE TRICKSTER",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-trickster.jpg"
+        },
+        {
+          "name_en": "THE WAIT",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-wait.jpg"
+        },
+        {
+          "name_en": "SOLITUDE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-solitude.jpg"
+        },
+        {
+          "name_en": "THE HEADLINES",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "THE ANSWER",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-answer.jpg"
+        },
+        {
+          "name_en": "WOBBLING",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-wobbling.jpg"
+        },
+        {
+          "name_en": "THE DECISION",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-decision.jpg"
+        },
+        {
+          "name_en": "HURRY!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-hurry.jpg"
+        },
+        {
+          "name_en": "THE KNOCKOUT",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-knockout.jpg"
+        },
+        {
+          "name_en": "THE BAIT",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-the-bait.jpg"
+        },
+        {
+          "name_en": "BRAIN FIGHT",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-under-the-sun-blind-box-brain-fight.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "walking-into-the-forest",
+      "name_en": "Walking Into The Forest",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": 2021,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Little Grey Wolf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-little-grey-wolf.jpg"
+        },
+        {
+          "name_en": "Big Ear Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-big-ear-rabbit.jpg"
+        },
+        {
+          "name_en": "Mushroom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-mushroom.jpg"
+        },
+        {
+          "name_en": "Fox",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-fox.jpg"
+        },
+        {
+          "name_en": "Spreuting",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-spreuting.jpg"
+        },
+        {
+          "name_en": "Siver Crown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Timid Hunter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-timid-hunter.jpg"
+        },
+        {
+          "name_en": "Grewing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-grewing.jpg"
+        },
+        {
+          "name_en": "Paper Crane",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-paper-crane.jpg"
+        },
+        {
+          "name_en": "Chilly Tree",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-chilly-tree.jpg"
+        },
+        {
+          "name_en": "Branch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-branch.jpg"
+        },
+        {
+          "name_en": "Get Lost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-get-lost.jpg"
+        },
+        {
+          "name_en": "Time Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/zsiga-walking-into-the-forest-time-messenger.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "standalone-figures",
+      "name_en": "Standalone Figures",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 13,
+      "release_year": null,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "I'm Angry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Guard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Fussy Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Through Another Window",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Cherry Blossoms' Gift to the Earth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "I'm a Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Romantic Greetings",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Emotion Pockets",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Life is a Show Soft-Face Plush Doll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Right on Time Action Figure",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        },
+        {
+          "name_en": "The Duel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": null
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:33:41.857Z",
+    "totalFigures": 154,
+    "withImages": 124,
+    "coveragePct": 81,
+    "missingCount": 89,
+    "filledAt": "2026-12-14T23:10:06.641Z",
+    "filled": 0,
+    "stillMissing": 30
+  }
+}

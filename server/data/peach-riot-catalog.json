@@ -1,0 +1,1672 @@
+{
+  "brand": {
+    "slug": "peach-riot",
+    "name": "Peach Riot",
+    "name_ja": null,
+    "accent_color": "#F7E8E5",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-poppy-baddie-on-bass.webp"
+  },
+  "series": [
+    {
+      "slug": "rise-up",
+      "name_en": "Rise Up",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Poppy Baddie on Bass",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-poppy-baddie-on-bass.webp"
+        },
+        {
+          "name_en": "Gigi Lil' Lead",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-gigi-lil-lead.webp"
+        },
+        {
+          "name_en": "Frankie Sick Beats",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-frankie-sick-beats.webp"
+        },
+        {
+          "name_en": "Poppy Business",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-poppy-business.webp"
+        },
+        {
+          "name_en": "Gigi Brain Stormer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-gigi-brain-stormer.webp"
+        },
+        {
+          "name_en": "Frankie The Boss",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-frankie-the-boss.webp"
+        },
+        {
+          "name_en": "Poppy Cutie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-poppy-cutie.webp"
+        },
+        {
+          "name_en": "Gigi Pop Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-gigi-pop-star.webp"
+        },
+        {
+          "name_en": "Frankie Diva",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-frankie-diva.webp"
+        },
+        {
+          "name_en": "Poppy Electric Funk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-poppy-electric-funk.webp"
+        },
+        {
+          "name_en": "Gigi The Singer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-gigi-the-singer.webp"
+        },
+        {
+          "name_en": "Frankie The Rhythm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-frankie-the-rhythm.webp"
+        },
+        {
+          "name_en": "Gigi The Gleeman",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rise-up-gigi-the-gleeman.webp"
+        }
+      ]
+    },
+    {
+      "slug": "lil-loading",
+      "name_en": "Lil Peach Riot: Loading!",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie-Dancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-frankie-dancer.webp"
+        },
+        {
+          "name_en": "Gigi-Fire",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-gigi-fire.webp"
+        },
+        {
+          "name_en": "Poppy-Valkyrie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-poppy-valkyrie.webp"
+        },
+        {
+          "name_en": "Frankie-Scout",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-frankie-scout.webp"
+        },
+        {
+          "name_en": "Gigi-Darkness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-gigi-darkness.webp"
+        },
+        {
+          "name_en": "Poppy-Princess",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-poppy-princess.webp"
+        },
+        {
+          "name_en": "Frankie-Knight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-frankie-knight.webp"
+        },
+        {
+          "name_en": "Gigi-Thief",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-gigi-thief.webp"
+        },
+        {
+          "name_en": "Poppy-Saint",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-poppy-saint.webp"
+        },
+        {
+          "name_en": "Frankie-Mage",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-frankie-mage.webp"
+        },
+        {
+          "name_en": "Gigi-Cheerleader",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-gigi-cheerleader.webp"
+        },
+        {
+          "name_en": "Poppy-Starlight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-poppy-starlight.webp"
+        },
+        {
+          "name_en": "Gigi-Stylist",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-lil-loading-gigi-stylist.webp"
+        }
+      ]
+    },
+    {
+      "slug": "sleepover",
+      "name_en": "Lil Peach Riot Sleepover",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Gigi-Brush Teeth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-gigi-brush-teeth.webp"
+        },
+        {
+          "name_en": "Poppy-Yawn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-poppy-yawn.webp"
+        },
+        {
+          "name_en": "Frankie-Night Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-frankie-night-tea.webp"
+        },
+        {
+          "name_en": "Gigi-Prank Call",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-gigi-prank-call.webp"
+        },
+        {
+          "name_en": "Poppy-Face Mask",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-poppy-face-mask.webp"
+        },
+        {
+          "name_en": "Frankie-Pillow Fight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-frankie-pillow-fight.webp"
+        },
+        {
+          "name_en": "Gigi-Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-gigi-star.webp"
+        },
+        {
+          "name_en": "Poppy-Cloud",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-poppy-cloud.webp"
+        },
+        {
+          "name_en": "Frankie-Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-frankie-moon.webp"
+        },
+        {
+          "name_en": "Gigi-Alarm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-gigi-alarm.webp"
+        },
+        {
+          "name_en": "Poppy-Breakfast",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-poppy-breakfast.webp"
+        },
+        {
+          "name_en": "Frankie-Morning Coffee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-frankie-morning-coffee.webp"
+        },
+        {
+          "name_en": "Poppy-Dream",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-sleepover-poppy-dream.webp"
+        }
+      ]
+    },
+    {
+      "slug": "holiday-mixtape",
+      "name_en": "Lil Peach Riot Holiday Mixtape",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie-Make My Wish Come True",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-frankie-make-my-wish-come-true.webp"
+        },
+        {
+          "name_en": "Poppy-Angry Bells",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-poppy-angry-bells.webp"
+        },
+        {
+          "name_en": "Gigi-All is Calm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-gigi-all-is-calm.webp"
+        },
+        {
+          "name_en": "Frankie-I Gave You My Heart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-frankie-i-gave-you-my-heart.webp"
+        },
+        {
+          "name_en": "Poppy-Check Off My Holiday List",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-poppy-check-off-my-holiday-list.webp"
+        },
+        {
+          "name_en": "Gigi-Rock the Night Away",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-gigi-rock-the-night-away.webp"
+        },
+        {
+          "name_en": "Frankie-It’s Snowing!",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-holiday-mixtape-frankie-its-snowing.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rush-hour",
+      "name_en": "Rush Hour",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Gigi Diner",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-gigi-diner.webp"
+        },
+        {
+          "name_en": "Frankie Barista",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-frankie-barista.webp"
+        },
+        {
+          "name_en": "Poppy Ice Cream Parlor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-poppy-ice-cream-parlor.webp"
+        },
+        {
+          "name_en": "Gigi HouseKeeping",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-gigi-housekeeping.webp"
+        },
+        {
+          "name_en": "Frankie Autoshop",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-frankie-autoshop.webp"
+        },
+        {
+          "name_en": "Poppy Scientist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-poppy-scientist.webp"
+        },
+        {
+          "name_en": "Gigi Mail Delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-gigi-mail-delivery.webp"
+        },
+        {
+          "name_en": "Frankie Tutor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-frankie-tutor.webp"
+        },
+        {
+          "name_en": "Poppy Receptionist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-poppy-receptionist.webp"
+        },
+        {
+          "name_en": "Gigi Cat Walker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-gigi-cat-walker.webp"
+        },
+        {
+          "name_en": "Frankie Camp Counselor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-frankie-camp-counselor.webp"
+        },
+        {
+          "name_en": "Poppy Life Guard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-poppy-life-guard.webp"
+        },
+        {
+          "name_en": "Frankie Streamer",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-frankie-streamer.webp"
+        }
+      ]
+    },
+    {
+      "slug": "power-chords",
+      "name_en": "Power Chords",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Poppy The Guardian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-poppy-the-guardian.webp"
+        },
+        {
+          "name_en": "Gigi The Anthem",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-gigi-the-anthem.webp"
+        },
+        {
+          "name_en": "Frankie The Forger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-frankie-the-forger.webp"
+        },
+        {
+          "name_en": "Poppy The Poet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-poppy-the-poet.webp"
+        },
+        {
+          "name_en": "Frankie The Harvest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-frankie-the-harvest.webp"
+        },
+        {
+          "name_en": "Gigi The Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-gigi-the-messenger.webp"
+        },
+        {
+          "name_en": "Gigi The Hunt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-gigi-the-hunt.webp"
+        },
+        {
+          "name_en": "Frankie The Strategist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-frankie-the-strategist.webp"
+        },
+        {
+          "name_en": "Poppy The Beauty",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-poppy-the-beauty.webp"
+        },
+        {
+          "name_en": "Gigi The Celebration",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-gigi-the-celebration.webp"
+        },
+        {
+          "name_en": "Frankie The Thunder",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-frankie-the-thunder.webp"
+        },
+        {
+          "name_en": "Poppy The Sea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-poppy-the-sea.webp"
+        },
+        {
+          "name_en": "Gigi The Underworld",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-power-chords-gigi-the-underworld.webp"
+        }
+      ]
+    },
+    {
+      "slug": "punk-fairy",
+      "name_en": "Punk Fairy",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Poppy Daisy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-poppy-daisy.webp"
+        },
+        {
+          "name_en": "Gigi Sweet Pea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-gigi-sweet-pea.webp"
+        },
+        {
+          "name_en": "Frankie Sunflower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-frankie-sunflower.webp"
+        },
+        {
+          "name_en": "Poppy Tree Stump",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-poppy-tree-stump.webp"
+        },
+        {
+          "name_en": "Gigi Mushroom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-gigi-mushroom.webp"
+        },
+        {
+          "name_en": "Frankie Lily Pad",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-frankie-lily-pad.webp"
+        },
+        {
+          "name_en": "Poppy Acorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-poppy-acorn.webp"
+        },
+        {
+          "name_en": "Gigi Leaf",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-gigi-leaf.webp"
+        },
+        {
+          "name_en": "Frankie Rainstorm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-frankie-rainstorm.webp"
+        },
+        {
+          "name_en": "Poppy Morning Dew",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-poppy-morning-dew.webp"
+        },
+        {
+          "name_en": "Gigi Ice",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-gigi-ice.webp"
+        },
+        {
+          "name_en": "Frankie Moonrise",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-frankie-moonrise.webp"
+        },
+        {
+          "name_en": "Poppy-Strawberry",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-punk-fairy-poppy-strawberry.webp"
+        }
+      ]
+    },
+    {
+      "slug": "carry-the-music",
+      "name_en": "Carry the Music Block Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Poppy Cozy Nook",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-poppy-cozy-nook.webp"
+        },
+        {
+          "name_en": "Poppy Producer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-poppy-producer.webp"
+        },
+        {
+          "name_en": "Frankie Day Off",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-frankie-day-off.webp"
+        },
+        {
+          "name_en": "Frankie Jam Sesh",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-frankie-jam-sesh.webp"
+        },
+        {
+          "name_en": "Gigi After Hours",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-gigi-after-hours.webp"
+        },
+        {
+          "name_en": "Gigi in the Studio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-gigi-in-the-studio.webp"
+        },
+        {
+          "name_en": "Poppy Chill Weekend",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-carry-the-music-poppy-chill-weekend.webp"
+        }
+      ]
+    },
+    {
+      "slug": "winter-break-ootd",
+      "name_en": "Winter Break OOTD 1/8 Action Figure",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Gigi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-winter-break-ootd-gigi.webp"
+        },
+        {
+          "name_en": "Poppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-winter-break-ootd-poppy.webp"
+        },
+        {
+          "name_en": "Frankie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-winter-break-ootd-frankie.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rush-hour-mini-bags",
+      "name_en": "Rush Hour Mini Bag Blind Box",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie Barista",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-frankie-barista.webp"
+        },
+        {
+          "name_en": "Frankie Tutor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-frankie-tutor.webp"
+        },
+        {
+          "name_en": "Gigi Mail Delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-gigi-mail-delivery.webp"
+        },
+        {
+          "name_en": "Poppy Receptionist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-poppy-receptionist.webp"
+        },
+        {
+          "name_en": "Frankie Streamer",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-frankie-streamer.webp"
+        },
+        {
+          "name_en": "Gigi Diner",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-gigi-diner.webp"
+        },
+        {
+          "name_en": "Poppy Ice Cream Parlor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-mini-bags-poppy-ice-cream-parlor.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rush-hour-pendants",
+      "name_en": "Rush Hour Pendant Blind Box",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Pendant Design 1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-1.webp"
+        },
+        {
+          "name_en": "Pendant Design 2",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-2.webp"
+        },
+        {
+          "name_en": "Pendant Design 3",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-3.webp"
+        },
+        {
+          "name_en": "Pendant Design 4",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-4.webp"
+        },
+        {
+          "name_en": "Pendant Design 5",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-5.webp"
+        },
+        {
+          "name_en": "Pendant Design 6",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-6.webp"
+        },
+        {
+          "name_en": "Pendant Design 7",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-7.webp"
+        },
+        {
+          "name_en": "Pendant Design 8",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-8.webp"
+        },
+        {
+          "name_en": "Pendant Design 9",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-pendant-design-9.webp"
+        },
+        {
+          "name_en": "Secret",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-pendants-secret.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rush-hour-magnets",
+      "name_en": "Rush Hour Fridge Magnet Blind Box",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Fridge Magnet Design 1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-1.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 2",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-2.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 3",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-3.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 4",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-4.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 5",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-5.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 6",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-6.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 7",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-7.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 8",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-8.webp"
+        },
+        {
+          "name_en": "Fridge Magnet Design 9",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-fridge-magnet-design-9.webp"
+        },
+        {
+          "name_en": "Secret",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rush-hour-magnets-secret.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rainbow-riot",
+      "name_en": "Rainbow Riot",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 13,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Rainbow Riot Gigi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rainbow-riot-rainbow-riot-gigi.webp"
+        },
+        {
+          "name_en": "Rainbow Riot Frankie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rainbow-riot-rainbow-riot-frankie.webp"
+        },
+        {
+          "name_en": "Rainbow Riot Poppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-rainbow-riot-rainbow-riot-poppy.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fruit-punch",
+      "name_en": "Fruit Punch Plush Doll Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 14,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Fruit Punch Poppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-fruit-punch-fruit-punch-poppy.webp"
+        },
+        {
+          "name_en": "Fruit Punch Gigi",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-fruit-punch-fruit-punch-gigi.webp"
+        },
+        {
+          "name_en": "Fruit Punch Frankie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-fruit-punch-fruit-punch-frankie.webp"
+        }
+      ]
+    },
+    {
+      "slug": "celebrating-moment-pendant",
+      "name_en": "Celebrating the Moment Pendant (Peach Riot)",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 15,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Celebrating the Moment Pendant (Peach Riot)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-celebrating-moment-pendant-celebrating-the-moment-pendant-peach-riot.webp"
+        }
+      ]
+    },
+    {
+      "slug": "loading-pins",
+      "name_en": "Lil Peach Riot Loading! Pins",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 16,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie Pin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-pins-frankie-pin.webp"
+        },
+        {
+          "name_en": "Gigi Pin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-pins-gigi-pin.webp"
+        },
+        {
+          "name_en": "Poppy Pin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-pins-poppy-pin.webp"
+        }
+      ]
+    },
+    {
+      "slug": "loading-keychains",
+      "name_en": "Lil Peach Riot Loading! Keychains",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 17,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Poppy Keychain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-keychains-poppy-keychain.webp"
+        },
+        {
+          "name_en": "Gigi Keychain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-keychains-gigi-keychain.webp"
+        },
+        {
+          "name_en": "Frankie Keychain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-loading-keychains-frankie-keychain.webp"
+        }
+      ]
+    },
+    {
+      "slug": "western-riot",
+      "name_en": "Lil Peach Riot Western Riot",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 18,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie Western Riot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-western-riot-frankie-western-riot.webp"
+        },
+        {
+          "name_en": "Gigi Western Riot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-western-riot-gigi-western-riot.webp"
+        },
+        {
+          "name_en": "Poppy Western Riot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-western-riot-poppy-western-riot.webp"
+        }
+      ]
+    },
+    {
+      "slug": "a-la-mode",
+      "name_en": "Peach Riot À La Mode",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 19,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie À La Mode",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-a-la-mode-frankie-a-la-mode.webp"
+        },
+        {
+          "name_en": "Gigi À La Mode",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-a-la-mode-gigi-a-la-mode.webp"
+        },
+        {
+          "name_en": "Poppy À La Mode",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-a-la-mode-poppy-a-la-mode.webp"
+        }
+      ]
+    },
+    {
+      "slug": "bloody-valentine",
+      "name_en": "Peach Riot Bloody Valentine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 20,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Frankie Bloody Valentine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-bloody-valentine-frankie-bloody-valentine.webp"
+        },
+        {
+          "name_en": "Gigi Bloody Valentine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-bloody-valentine-gigi-bloody-valentine.webp"
+        },
+        {
+          "name_en": "Poppy Bloody Valentine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/peachriot-bloody-valentine-poppy-bloody-valentine.webp"
+        }
+      ]
+    }
+  ]
+}

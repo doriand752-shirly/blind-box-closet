@@ -14,6 +14,7 @@ import {
 import { Image } from "expo-image";
 import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { AdminSignupChart } from "../components/admin/AdminSignupChart";
 import { BackButton } from "../components/ui/BackButton";
 import { CenteredColumn } from "../components/ui/CenteredColumn";
 import { SegmentedControl } from "../components/ui/SegmentedControl";
@@ -366,6 +367,39 @@ export function AdminScreen() {
                 <Text style={styles.statLabel}>{t("adminInstalls")}</Text>
                 <Text style={styles.meta}>{t("adminInstallsHint")}</Text>
               </View>
+              {stats.accounts_by_day?.length ? (
+                <AdminSignupChart
+                  days={stats.accounts_by_day}
+                  locale={locale || "fr"}
+                  title={t("adminSignups7d")}
+                />
+              ) : null}
+              {stats.admob ? (
+                <>
+                  <View style={styles.statCard}>
+                    <Text style={styles.statValue}>
+                      {stats.admob.total.toLocaleString(locale || "fr", {
+                        style: "currency",
+                        currency: stats.admob.currency || "EUR",
+                      })}
+                    </Text>
+                    <Text style={styles.statLabel}>{t("adminAdmobTotal")}</Text>
+                    <Text style={styles.meta}>{t("adminAdmobHint")}</Text>
+                  </View>
+                  <AdminSignupChart
+                    days={stats.admob.days.map((item) => ({ day: item.day, count: item.amount }))}
+                    locale={locale || "fr"}
+                    title={t("adminAdmob7d")}
+                    formatValue={(value) =>
+                      value.toLocaleString(locale || "fr", {
+                        style: "currency",
+                        currency: stats.admob?.currency || "EUR",
+                        maximumFractionDigits: 2,
+                      })
+                    }
+                  />
+                </>
+              ) : null}
             </>
           ) : null}
         </View>

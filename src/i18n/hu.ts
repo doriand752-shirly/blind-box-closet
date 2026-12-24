@@ -192,6 +192,7 @@ export const hu: Dictionary = {
   rateNow: "Most",
   rateLater: "Később",
   rateNever: "Ne kérdezd meg újra",
+  rateTest: "Értékelés tesztelése",
   newsAcquired: "{name} új {brand} figurát kapott a {series} sorozatból: {figure}",
   newsTrade: "{name} cserére kínálja: {figure} ({series})",
   newsAnnouncement: "Közlemény",
@@ -216,6 +217,10 @@ export const hu: Dictionary = {
   adminInstalls: "Észlelt telepítések",
   adminInstallsHint:
     "Ez nem az App Store vagy a Play Store letöltésszáma. Minden telepítés egyszer küld egy azonosítót.",
+  adminSignups7d: "Létrehozott fiókok, elmúlt 7 nap",
+  adminAdmob7d: "AdMob bevétel, elmúlt 7 nap",
+  adminAdmobTotal: "Becsült AdMob bevétel",
+  adminAdmobHint: "Becsült AdMob összegek, csendes-óceáni idő. A tényleges kifizetés később jön.",
   adminNoReports: "Nincs jelentés",
   adminBugNew: "Új",
   adminBugRead: "Olvasott",

@@ -1,0 +1,1104 @@
+{
+  "brand": {
+    "slug": "kubo",
+    "name": "Kubo",
+    "name_ja": null,
+    "accent_color": "#E8E2D6",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-speeding-along.webp"
+  },
+  "series": [
+    {
+      "slug": "walks-of-life",
+      "name_en": "Walks of Life",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Speeding Along",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-speeding-along.webp"
+        },
+        {
+          "name_en": "Muse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-muse.webp"
+        },
+        {
+          "name_en": "Lifeline",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-lifeline.webp"
+        },
+        {
+          "name_en": "Gentleman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-gentleman.webp"
+        },
+        {
+          "name_en": "Find Your Way",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-find-your-way.webp"
+        },
+        {
+          "name_en": "Click-click",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-click-click.webp"
+        },
+        {
+          "name_en": "Toughness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-toughness.webp"
+        },
+        {
+          "name_en": "On a Mission",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-on-a-mission.webp"
+        },
+        {
+          "name_en": "Cowboy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-cowboy.webp"
+        },
+        {
+          "name_en": "Vagabond",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-vagabond.webp"
+        },
+        {
+          "name_en": "Judgement",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-judgement.webp"
+        },
+        {
+          "name_en": "Order",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-order.webp"
+        },
+        {
+          "name_en": "Victor",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-walks-of-life-victor.webp"
+        }
+      ]
+    },
+    {
+      "slug": "select-your-character",
+      "name_en": "Select Your Character",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Light Rider",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-light-rider.webp"
+        },
+        {
+          "name_en": "Dreamcatcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-dreamcatcher.webp"
+        },
+        {
+          "name_en": "Alchemist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-alchemist.webp"
+        },
+        {
+          "name_en": "Flaming Fist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-flaming-fist.webp"
+        },
+        {
+          "name_en": "Source Code",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-source-code.webp"
+        },
+        {
+          "name_en": "Codebreaker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-codebreaker.webp"
+        },
+        {
+          "name_en": "Falcon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-falcon.webp"
+        },
+        {
+          "name_en": "NO.330",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-no-330.webp"
+        },
+        {
+          "name_en": "Future Warrior",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-future-warrior.webp"
+        },
+        {
+          "name_en": "Doombringer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-doombringer.webp"
+        },
+        {
+          "name_en": "KUBO OL",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-kubo-ol.webp"
+        },
+        {
+          "name_en": "Captain K",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-captain-k.webp"
+        },
+        {
+          "name_en": "Player",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-select-your-character-player.webp"
+        }
+      ]
+    },
+    {
+      "slug": "breathing-in",
+      "name_en": "Breathing In",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Laurel Whispers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-laurel-whispers.webp"
+        },
+        {
+          "name_en": "Sands of Time",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-sands-of-time.webp"
+        },
+        {
+          "name_en": "Sea of Oblivion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-sea-of-oblivion.webp"
+        },
+        {
+          "name_en": "Nightmare",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-nightmare.webp"
+        },
+        {
+          "name_en": "Flipped",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-flipped.webp"
+        },
+        {
+          "name_en": "Endless Summer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-endless-summer.webp"
+        },
+        {
+          "name_en": "Misty",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-misty.webp"
+        },
+        {
+          "name_en": "Tonight or Never",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-tonight-or-never.webp"
+        },
+        {
+          "name_en": "Winter's Clarity",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-winters-clarity.webp"
+        },
+        {
+          "name_en": "Soft Embrace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-soft-embrace.webp"
+        },
+        {
+          "name_en": "Eternal Amber",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-eternal-amber.webp"
+        },
+        {
+          "name_en": "The Final Rose",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-the-final-rose.webp"
+        },
+        {
+          "name_en": "Someone Like You",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-breathing-in-someone-like-you.webp"
+        }
+      ]
+    },
+    {
+      "slug": "247-you",
+      "name_en": "24/7 YOU",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Loyal KUBO",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-loyal-kubo.webp"
+        },
+        {
+          "name_en": "Wishing You Joy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-wishing-you-joy.webp"
+        },
+        {
+          "name_en": "Sharing Music With You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-sharing-music-with-you.webp"
+        },
+        {
+          "name_en": "Crushing On You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-crushing-on-you.webp"
+        },
+        {
+          "name_en": "Romance",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-romance.webp"
+        },
+        {
+          "name_en": "Creamy Trap",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-creamy-trap.webp"
+        },
+        {
+          "name_en": "Racing Pulse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-racing-pulse.webp"
+        },
+        {
+          "name_en": "Can't Let Go",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-cant-let-go.webp"
+        },
+        {
+          "name_en": "Full Sweetness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-full-sweetness.webp"
+        },
+        {
+          "name_en": "Summer Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-summer-love.webp"
+        },
+        {
+          "name_en": "Bedtime Story",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-bedtime-story.webp"
+        },
+        {
+          "name_en": "See You At 5:20PM",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-see-you-at-5-20pm.webp"
+        },
+        {
+          "name_en": "Baby Keeper",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-247-you-baby-keeper.webp"
+        }
+      ]
+    },
+    {
+      "slug": "city-of-sunset",
+      "name_en": "City of Sunset",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Drift Together",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-drift-together.webp"
+        },
+        {
+          "name_en": "Corrosion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-corrosion.webp"
+        },
+        {
+          "name_en": "Dreamscaper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-dreamscaper.webp"
+        },
+        {
+          "name_en": "Eons Ago",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-eons-ago.webp"
+        },
+        {
+          "name_en": "Era Replica",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-era-replica.webp"
+        },
+        {
+          "name_en": "New Oasis",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-new-oasis.webp"
+        },
+        {
+          "name_en": "Love That Heals",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-love-that-heals.webp"
+        },
+        {
+          "name_en": "Pulse Warning",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-pulse-warning.webp"
+        },
+        {
+          "name_en": "Apocalyptic Quest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-apocalyptic-quest.webp"
+        },
+        {
+          "name_en": "Weakening Signals",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-weakening-signals.webp"
+        },
+        {
+          "name_en": "Absolute Obedience",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-absolute-obedience.webp"
+        },
+        {
+          "name_en": "Forgotten Promises",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-forgotten-promises.webp"
+        },
+        {
+          "name_en": "Vita",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-city-of-sunset-vita.webp"
+        }
+      ]
+    },
+    {
+      "slug": "angels-poem",
+      "name_en": "Angel's Poem",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Blooming Melody",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-blooming-melody.webp"
+        },
+        {
+          "name_en": "Fading Melody",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-fading-melody.webp"
+        },
+        {
+          "name_en": "Love Makes Me Shine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-love-makes-me-shine.webp"
+        },
+        {
+          "name_en": "Love Makes Me Afraid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-love-makes-me-afraid.webp"
+        },
+        {
+          "name_en": "Stabbing the Soft Heart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-stabbing-the-soft-heart.webp"
+        },
+        {
+          "name_en": "Burning Rage",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-burning-rage.webp"
+        },
+        {
+          "name_en": "Indulge in Temptation",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-indulge-in-temptation.webp"
+        },
+        {
+          "name_en": "Woven Lies",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-woven-lies.webp"
+        },
+        {
+          "name_en": "Obsessive Domination",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-obsessive-domination.webp"
+        },
+        {
+          "name_en": "Tangled Thoughts",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-tangled-thoughts.webp"
+        },
+        {
+          "name_en": "Prayer of Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-prayer-of-love.webp"
+        },
+        {
+          "name_en": "Let Time Speak",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-let-time-speak.webp"
+        },
+        {
+          "name_en": "Myself & I",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-angels-poem-myself-i.webp"
+        }
+      ]
+    },
+    {
+      "slug": "love-still",
+      "name_en": "Love, Still",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Ashes of a Secret",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-ashes-of-a-secret.webp"
+        },
+        {
+          "name_en": "Build Our Home",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-build-our-home.webp"
+        },
+        {
+          "name_en": "Visit with Flowers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-visit-with-flowers.webp"
+        },
+        {
+          "name_en": "Catch the Bloom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-catch-the-bloom.webp"
+        },
+        {
+          "name_en": "To: You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-to-you.webp"
+        },
+        {
+          "name_en": "April Shower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-april-shower.webp"
+        },
+        {
+          "name_en": "Before it Ends",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-before-it-ends.webp"
+        },
+        {
+          "name_en": "First Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-first-love.webp"
+        },
+        {
+          "name_en": "Butterflies in My Stomach",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-butterflies-in-my-stomach.webp"
+        },
+        {
+          "name_en": "Love is Blind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-love-is-blind.webp"
+        },
+        {
+          "name_en": "Early Summer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-early-summer.webp"
+        },
+        {
+          "name_en": "Dreams of You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-dreams-of-you.webp"
+        },
+        {
+          "name_en": "Folded Wishes",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-still-folded-wishes.webp"
+        }
+      ]
+    },
+    {
+      "slug": "joker",
+      "name_en": "The Joker KUBO Figurine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "The Joker KUBO Figurine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-joker-the-joker-kubo-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "superman",
+      "name_en": "Superman KUBO Figurine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Superman KUBO Figurine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-superman-superman-kubo-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "love-wins",
+      "name_en": "KUBO LOVE WINS Figurine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "KUBO LOVE WINS Figurine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-love-wins-kubo-love-wins-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "count-dracula",
+      "name_en": "KUBO COUNT DRACULA Figurine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "KUBO COUNT DRACULA Figurine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-count-dracula-kubo-count-dracula-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mvp",
+      "name_en": "KUBO MVP Figurine",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "KUBO MVP Figurine",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/kubo-mvp-kubo-mvp-figurine.webp"
+        }
+      ]
+    }
+  ]
+}

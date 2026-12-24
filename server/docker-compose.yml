@@ -5,10 +5,12 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_USER: bbc
-      POSTGRES_PASSWORD: bbc
+      # Only used on first volume init. Runtime password is rotated on the server.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bbc}
       POSTGRES_DB: blindboxcloset
+    # Bind to localhost only — never expose Postgres on the public interface.
     ports:
-      - "5433:5432"
+      - "127.0.0.1:5433:5432"
     volumes:
       - bbc_pgdata:/var/lib/postgresql/data
 

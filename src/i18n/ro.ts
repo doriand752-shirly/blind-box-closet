@@ -192,6 +192,7 @@ export const ro: Dictionary = {
   rateNow: "Acum",
   rateLater: "Mai târziu",
   rateNever: "Nu mă mai întreba",
+  rateTest: "Testează evaluarea",
   newsAcquired: "{name} tocmai a primit un {brand} nou din seria {series}: {figure}",
   newsTrade: "{name} a pus {figure} ({series}) la schimb",
   newsAnnouncement: "Anunț",
@@ -216,6 +217,10 @@ export const ro: Dictionary = {
   adminInstalls: "Instalări detectate",
   adminInstallsHint:
     "Acesta nu este numărul de descărcări din App Store sau Play Store. Fiecare instalare trimite un id o singură dată.",
+  adminSignups7d: "Conturi create, ultimele 7 zile",
+  adminAdmob7d: "Venit AdMob, ultimele 7 zile",
+  adminAdmobTotal: "Venit AdMob estimat",
+  adminAdmobHint: "Sume estimate de AdMob, ora Pacificului. Plata reală vine mai târziu.",
   adminNoReports: "Niciun raport",
   adminBugNew: "Nou",
   adminBugRead: "Citit",

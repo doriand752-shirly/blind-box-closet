@@ -192,6 +192,7 @@ export const tr: Dictionary = {
   rateNow: "Şimdi",
   rateLater: "Sonra",
   rateNever: "Bir daha sorma",
+  rateTest: "Puanlamayı dene",
   newsAcquired: "{name} az önce {series} serisinden yeni bir {brand} aldı: {figure}",
   newsTrade: "{name}, {figure} ({series}) figürünü takasa koydu",
   newsAnnouncement: "Duyuru",
@@ -216,6 +217,10 @@ export const tr: Dictionary = {
   adminInstalls: "Tespit edilen kurulumlar",
   adminInstallsHint:
     "Bu, App Store veya Play Store indirme sayısı değildir. Her kurulum bir kez bir kimlik gönderir.",
+  adminSignups7d: "Son 7 günde oluşturulan hesaplar",
+  adminAdmob7d: "AdMob geliri, son 7 gün",
+  adminAdmobTotal: "Tahmini AdMob geliri",
+  adminAdmobHint: "AdMob tahmini tutarlar, Pasifik saati. Gerçek ödeme daha sonra gelir.",
   adminNoReports: "Bildirim yok",
   adminBugNew: "Yeni",
   adminBugRead: "Okundu",

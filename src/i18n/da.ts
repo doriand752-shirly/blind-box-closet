@@ -192,6 +192,7 @@ export const da: Dictionary = {
   rateNow: "Nu",
   rateLater: "Senere",
   rateNever: "Spørg mig ikke igen",
+  rateTest: "Test bedømmelse",
   newsAcquired: "{name} har lige fået en ny {brand} fra serien {series}: {figure}",
   newsTrade: "{name} har sat {figure} ({series}) til bytte",
   newsAnnouncement: "Meddelelse",
@@ -216,6 +217,10 @@ export const da: Dictionary = {
   adminInstalls: "Registrerede installationer",
   adminInstallsHint:
     "Dette er ikke antallet af downloads fra App Store eller Play Store. Hver installation sender et id én gang.",
+  adminSignups7d: "Oprettede konti, seneste 7 dage",
+  adminAdmob7d: "AdMob-indtægt, seneste 7 dage",
+  adminAdmobTotal: "Anslået AdMob-indtægt",
+  adminAdmobHint: "Anslåede AdMob-beløb, stillehavstid. Den rigtige udbetaling kommer senere.",
   adminNoReports: "Ingen rapporter",
   adminBugNew: "Ny",
   adminBugRead: "Læst",

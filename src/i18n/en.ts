@@ -192,6 +192,7 @@ export const en: Dictionary = {
   rateNow: "Now",
   rateLater: "Later",
   rateNever: "Don’t ask me again",
+  rateTest: "Test rating",
   newsAcquired: "{name} just got a new {brand} from the {series} series: {figure}",
   newsTrade: "{name} listed {figure} ({series}) for trade",
   newsAnnouncement: "Announcement",
@@ -216,6 +217,10 @@ export const en: Dictionary = {
   adminInstalls: "Detected installs",
   adminInstallsHint:
     "This is not the App Store or Play Store download count. Each install sends an id once.",
+  adminSignups7d: "Accounts created, last 7 days",
+  adminAdmob7d: "AdMob revenue, last 7 days",
+  adminAdmobTotal: "Estimated AdMob revenue",
+  adminAdmobHint: "Estimated AdMob amounts, Pacific time. Actual payment comes later.",
   adminNoReports: "No reports",
   adminBugNew: "New",
   adminBugRead: "Read",

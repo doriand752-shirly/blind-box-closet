@@ -1611,7 +1611,7 @@
           "is_bonus": false,
           "is_duo": false,
           "sort_order": 7,
-          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-secret.webp"
+          "image_source": "http://83.149.90.247:8787/media/figures/smiski-construction-secret.webp?v=2"
         }
       ],
       "cover_image_url": "http://83.149.90.247:8787/media/series/cover-smiski-construction.png"

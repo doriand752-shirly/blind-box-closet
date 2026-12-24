@@ -30,7 +30,6 @@ import { BugReportScreen } from "../screens/BugReportScreen";
 import { TabBanner } from "../components/TabBanner";
 import { useLayout } from "../hooks/useLayout";
 import { useShowAds } from "../hooks/useShowAds";
-import { useTabBannerUnlocked } from "../services/tabBannerGate";
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -155,12 +154,11 @@ function TabsWithBanner({
   ...props
 }: BottomTabBarProps & { closed: boolean; onClose: () => void }) {
   const showAds = useShowAds();
-  const unlocked = useTabBannerUnlocked();
   const { showCommunityTab } = useCommunityTab();
   const { width, height, split } = useLayout();
   const insets = useSafeAreaInsets();
   const [keyboard, setKeyboard] = useState(false);
-  const visible = showAds && unlocked && !closed && !keyboard;
+  const visible = showAds && !closed && !keyboard;
   const currentTab = props.state.routes[props.state.index]?.name;
   const bannerKey = `${Math.round(width)}x${Math.round(height)}`;
 

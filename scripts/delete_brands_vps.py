@@ -21,6 +21,8 @@ PREFIX = {
     "dimoo": "dimoo",
     "mofusand": "mofusand",
     "animal-bakery": "animalbakery",
+    "molly": "molly",
+    "crybaby": "crybaby",
 }
 HOST = os.environ.get("VPS_IP", "83.149.90.247")
 PASSWORD = os.environ.get("VPS_PASSWORD")

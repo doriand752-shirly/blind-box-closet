@@ -192,6 +192,7 @@ export const sl: Dictionary = {
   rateNow: "Zdaj",
   rateLater: "Pozneje",
   rateNever: "Ne sprašuj me več",
+  rateTest: "Preizkusi oceno",
   newsAcquired: "{name} ima nov {brand} iz serije {series}: {figure}",
   newsTrade: "{name} ponuja {figure} ({series}) za menjavo",
   newsAnnouncement: "Obvestilo",
@@ -216,6 +217,10 @@ export const sl: Dictionary = {
   adminInstalls: "Zaznane namestitve",
   adminInstallsHint:
     "To ni število prenosov iz App Store ali Play Store. Vsaka namestitev enkrat pošlje identifikator.",
+  adminSignups7d: "Ustvarjeni računi, zadnjih 7 dni",
+  adminAdmob7d: "Prihodek AdMob, zadnjih 7 dni",
+  adminAdmobTotal: "Ocenjeni prihodek AdMob",
+  adminAdmobHint: "Ocenjeni zneski AdMob, pacifiški čas. Dejansko izplačilo pride kasneje.",
   adminNoReports: "Ni prijav",
   adminBugNew: "Novo",
   adminBugRead: "Prebrano",

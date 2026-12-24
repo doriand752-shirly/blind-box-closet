@@ -1,0 +1,1961 @@
+{
+  "brand": {
+    "slug": "crybaby",
+    "name": "Crybaby",
+    "name_ja": null,
+    "accent_color": "#E4D4F0",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-blossom.webp"
+  },
+  "series": [
+    {
+      "slug": "powerpuff-girls",
+      "name_en": "Powerpuff Girls",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Blossom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-blossom.webp"
+        },
+        {
+          "name_en": "Buttercup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-buttercup.webp"
+        },
+        {
+          "name_en": "Mojo Jojo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-mojo-jojo.webp"
+        },
+        {
+          "name_en": "Bunny Bubbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-bunny-bubbles.webp"
+        },
+        {
+          "name_en": "Bunny Blossom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-bunny-blossom.webp"
+        },
+        {
+          "name_en": "Bunny Buttercup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-bunny-buttercup.webp"
+        },
+        {
+          "name_en": "Professor Utonium",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-professor-utonium.webp"
+        },
+        {
+          "name_en": "Brushing Teeth Blossom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-brushing-teeth-blossom.webp"
+        },
+        {
+          "name_en": "Sleep Buttercup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-sleep-buttercup.webp"
+        },
+        {
+          "name_en": "Mayor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-mayor.webp"
+        },
+        {
+          "name_en": "Bedtime Bubbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-bedtime-bubbles.webp"
+        },
+        {
+          "name_en": "Bubbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-bubbles.webp"
+        },
+        {
+          "name_en": "Princess Morbucks Battle Suit",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-powerpuff-girls-princess-morbucks-battle-suit.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cry-me-an-ocean",
+      "name_en": "Cry Me an Ocean",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "The Whale",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-whale.webp"
+        },
+        {
+          "name_en": "The Shark",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-shark.webp"
+        },
+        {
+          "name_en": "The Jellyfish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-jellyfish.webp"
+        },
+        {
+          "name_en": "The Walrus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-walrus.webp"
+        },
+        {
+          "name_en": "The Sea Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-sea-bunny.webp"
+        },
+        {
+          "name_en": "The Pufferfish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-pufferfish.webp"
+        },
+        {
+          "name_en": "The Octopus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-octopus.webp"
+        },
+        {
+          "name_en": "The Anglerfish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-anglerfish.webp"
+        },
+        {
+          "name_en": "The Manta Ray",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-manta-ray.webp"
+        },
+        {
+          "name_en": "The Sea Turtle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-sea-turtle.webp"
+        },
+        {
+          "name_en": "The Blob Fish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-blob-fish.webp"
+        },
+        {
+          "name_en": "The Narwhal",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-narwhal.webp"
+        },
+        {
+          "name_en": "The Whale Shark",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-whale-shark.webp"
+        },
+        {
+          "name_en": "The Sea Otter",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-cry-me-an-ocean-the-sea-otter.webp"
+        }
+      ]
+    },
+    {
+      "slug": "crying-again",
+      "name_en": "Crying Again",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Baby Brown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-baby-brown.webp"
+        },
+        {
+          "name_en": "Baby Blonde",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-baby-blonde.webp"
+        },
+        {
+          "name_en": "Heartless Girl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-heartless-girl.webp"
+        },
+        {
+          "name_en": "Star Boy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-star-boy.webp"
+        },
+        {
+          "name_en": "Love Is Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-love-is-love.webp"
+        },
+        {
+          "name_en": "The Robber",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-the-robber.webp"
+        },
+        {
+          "name_en": "She's Alice",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-shes-alice.webp"
+        },
+        {
+          "name_en": "Love Makes Us Cry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-love-makes-us-cry.webp"
+        },
+        {
+          "name_en": "I'll Give You All My Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-ill-give-you-all-my-love.webp"
+        },
+        {
+          "name_en": "I'll Bring You a Flower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-ill-bring-you-a-flower.webp"
+        },
+        {
+          "name_en": "What a Frog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-what-a-frog.webp"
+        },
+        {
+          "name_en": "Duck You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-duck-you.webp"
+        },
+        {
+          "name_en": "She's Alice Halloween Ver.",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-shes-alice-halloween-ver.webp"
+        },
+        {
+          "name_en": "The Robber Red Ver.",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-the-robber-red-ver.webp"
+        },
+        {
+          "name_en": "The Queen of Broken Heart",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 15,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-again-the-queen-of-broken-heart.webp"
+        }
+      ]
+    },
+    {
+      "slug": "crying-for-love",
+      "name_en": "Crying For Love",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Classic Rose",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-classic-rose.webp"
+        },
+        {
+          "name_en": "Unlock Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-unlock-me.webp"
+        },
+        {
+          "name_en": "Heart Broken",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-heart-broken.webp"
+        },
+        {
+          "name_en": "Stolen Heart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-stolen-heart.webp"
+        },
+        {
+          "name_en": "Love You Cherry Much",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-love-you-cherry-much.webp"
+        },
+        {
+          "name_en": "You're Purr-Fect",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-youre-purr-fect.webp"
+        },
+        {
+          "name_en": "Puppy Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-puppy-love.webp"
+        },
+        {
+          "name_en": "Stupid Cupid",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-stupid-cupid.webp"
+        },
+        {
+          "name_en": "Sweet Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-sweet-baby.webp"
+        },
+        {
+          "name_en": "Jar of Hearts",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-jar-of-hearts.webp"
+        },
+        {
+          "name_en": "Kiss Kiss-Devil Vers.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-kiss-kiss-devil-vers.webp"
+        },
+        {
+          "name_en": "Kiss Kiss-Angel Vers.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-kiss-kiss-angel-vers.webp"
+        },
+        {
+          "name_en": "Be Mine",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-be-mine.webp"
+        },
+        {
+          "name_en": "Sparkling Love",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-for-love-sparkling-love.webp"
+        }
+      ]
+    },
+    {
+      "slug": "crying-to-the-moon",
+      "name_en": "Crying to the Moon",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "The Dancing Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-dancing-star.webp"
+        },
+        {
+          "name_en": "The Half Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-half-moon.webp"
+        },
+        {
+          "name_en": "The Outsider",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-outsider.webp"
+        },
+        {
+          "name_en": "The Moon Traveller",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-moon-traveller.webp"
+        },
+        {
+          "name_en": "The Rabbit on the Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-rabbit-on-the-moon.webp"
+        },
+        {
+          "name_en": "The Sleepy Sunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-sleepy-sunny.webp"
+        },
+        {
+          "name_en": "The Space Traveller",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-space-traveller.webp"
+        },
+        {
+          "name_en": "The Night Sky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-night-sky.webp"
+        },
+        {
+          "name_en": "The Full Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-full-moon.webp"
+        },
+        {
+          "name_en": "The Moon Catcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-moon-catcher.webp"
+        },
+        {
+          "name_en": "The Moon Lover",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-moon-lover.webp"
+        },
+        {
+          "name_en": "The First Boy on the Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-first-boy-on-the-moon.webp"
+        },
+        {
+          "name_en": "The Wishing Star",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-the-wishing-star.webp"
+        }
+      ]
+    },
+    {
+      "slug": "crying-to-the-moon-sitting",
+      "name_en": "Crying to the Moon Sitting",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "The Dancing Star-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-dancing-star-mini.webp"
+        },
+        {
+          "name_en": "The Half Moon-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-half-moon-mini.webp"
+        },
+        {
+          "name_en": "The Outsider-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-outsider-mini.webp"
+        },
+        {
+          "name_en": "The First Boy on the Moon-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-first-boy-on-the-moon-mini.webp"
+        },
+        {
+          "name_en": "The Rabbit on the Moon-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-rabbit-on-the-moon-mini.webp"
+        },
+        {
+          "name_en": "The Sleepy Sunny-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-sleepy-sunny-mini.webp"
+        },
+        {
+          "name_en": "The Space Traveller-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-space-traveller-mini.webp"
+        },
+        {
+          "name_en": "The Night Sky-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-night-sky-mini.webp"
+        },
+        {
+          "name_en": "The Full Moon-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-full-moon-mini.webp"
+        },
+        {
+          "name_en": "The Moon Catcher-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-moon-catcher-mini.webp"
+        },
+        {
+          "name_en": "The Moon Lover-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-moon-lover-mini.webp"
+        },
+        {
+          "name_en": "The Moon Traveller-Mini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-moon-traveller-mini.webp"
+        },
+        {
+          "name_en": "The Wishing Star-Mini",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-to-the-moon-sitting-the-wishing-star-mini.webp"
+        }
+      ]
+    },
+    {
+      "slug": "care-bears",
+      "name_en": "Care Bears",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Cheer Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-cheer-bear.webp"
+        },
+        {
+          "name_en": "Always There Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-always-there-bear.webp"
+        },
+        {
+          "name_en": "Friend Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-friend-bear.webp"
+        },
+        {
+          "name_en": "Funshine Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-funshine-bear.webp"
+        },
+        {
+          "name_en": "Good Luck Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-good-luck-bear.webp"
+        },
+        {
+          "name_en": "Wish Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-wish-bear.webp"
+        },
+        {
+          "name_en": "Bedtime Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-bedtime-bear.webp"
+        },
+        {
+          "name_en": "Grumpy Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-grumpy-bear.webp"
+        },
+        {
+          "name_en": "Share Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-share-bear.webp"
+        },
+        {
+          "name_en": "Work of Heart Bear",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-care-bears-work-of-heart-bear.webp"
+        }
+      ]
+    },
+    {
+      "slug": "official-extras",
+      "name_en": "Official Extras",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Powerpuff Girls Series-Phone Charm Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-phone-charm-blind-box.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-TV Set Luminous Display Container",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-tv-set-luminous-display-container.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Vinyl Face Plush Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-vinyl-face-plush-blind-box.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Bracelet Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-bracelet-blind-box.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Canvas Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-canvas-bag.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Plush Doll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-plush-doll.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Coconut Figure-Brown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-coconut-figure-brown.webp"
+        },
+        {
+          "name_en": "Coconut Figure-Green",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-coconut-figure-green.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series - 2-in-1 Neck Pillow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-2-in-1-neck-pillow.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series - Multi-functional Storage Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-multi-functional-storage-bag.webp"
+        },
+        {
+          "name_en": "Cry Me An Ocean Series - Vinyl Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-vinyl-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series 3-in-1 Detachable Phone Charm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-3-in-1-detachable-phone-charm.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series Earphone Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-earphone-bag.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series Fridge Magnet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 15,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-fridge-magnet.webp"
+        },
+        {
+          "name_en": "Cry Me an Ocean Series Lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 16,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cry-me-an-ocean-series-lamp.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Big Head Bag(I'll Bring You a Flower)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 17,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-big-head-bag-ill-bring-you-a-flower.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Card Holder Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 18,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-card-holder-blind-box.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Earphone Case",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 19,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-earphone-case.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Phone Case",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 20,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-phone-case.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Vinyl Face Plush Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 21,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-vinyl-face-plush-blind-box.webp"
+        },
+        {
+          "name_en": "Crying For Love Series-Straw Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 22,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-for-love-series-straw-cup.webp"
+        },
+        {
+          "name_en": "Crying For Love Series-Vinyl Plush Hanging Card (Love You Cherry Much)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 23,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-for-love-series-vinyl-plush-hanging-card-love-you-cherry-much.webp"
+        },
+        {
+          "name_en": "Sad Club Series - Plush Flower Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 24,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-plush-flower-blind-box.webp"
+        },
+        {
+          "name_en": "SHINY SHINY SERIES-Card Holder Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 25,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-card-holder-blind-box.webp"
+        },
+        {
+          "name_en": "SHINY SHINY Series-Earphone Case",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 26,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-earphone-case.webp"
+        },
+        {
+          "name_en": "SHINY SHINY Series-Luminous Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 27,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-luminous-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "SHINY SHINY Series-Phone Case",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 28,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-phone-case.webp"
+        },
+        {
+          "name_en": "SHINY SHINY SERIES-Plush Doll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 29,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-plush-doll.webp"
+        },
+        {
+          "name_en": "SHINY SHINY SERIES-Plush Pedant Blister Pack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 30,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-shiny-shiny-series-plush-pedant-blister-pack.webp"
+        },
+        {
+          "name_en": "Space Cat Figurine-Orange",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 31,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-space-cat-figurine-orange.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Badge Flag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 32,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-badge-flag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Earphone Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 33,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-earphone-bag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Plush Doll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 34,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-plush-doll.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 35,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Tears Launch Project Series-Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 36,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-tears-launch-project-series-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "THE CRACKED PEANUT FIGURE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 37,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-the-cracked-peanut-figure.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Fridge Magnet Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 38,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-fridge-magnet-blind-box.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Long Lanyard Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 39,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-long-lanyard-blind-box.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-MINI Crossbody Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 40,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-mini-crossbody-bag.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Necklace",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 41,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-necklace.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 42,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Shoulder Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 43,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-shoulder-bag.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Straw Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 44,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-straw-cup.webp"
+        },
+        {
+          "name_en": "Vacation Mode On Series-Vinyl Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 45,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-vacation-mode-on-series-vinyl-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Wild but Cutie Series - Vinyl Plush Pendant Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 46,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-wild-but-cutie-series-vinyl-plush-pendant-blind-box.webp"
+        },
+        {
+          "name_en": "Wild but Cutie Series-Mug Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 47,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-wild-but-cutie-series-mug-cup.webp"
+        },
+        {
+          "name_en": "Wild but Cutie Series-Phone Charm Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 48,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-wild-but-cutie-series-phone-charm-blind-box.webp"
+        },
+        {
+          "name_en": "Wild but Cutie Series-Shoulder Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 49,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-wild-but-cutie-series-shoulder-bag.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Love Cup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 50,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-love-cup.webp"
+        },
+        {
+          "name_en": "MEGA 400% Crying in Pink",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 51,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-mega-400-crying-in-pink.webp"
+        },
+        {
+          "name_en": "MEGA 400% The Sleepy Sunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 52,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-mega-400-the-sleepy-sunny.webp"
+        },
+        {
+          "name_en": "POP BEAN Fluffy & Cozy Series-CRYBABY Multi-functional Blanket",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 53,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-pop-bean-fluffy-cozy-series-crybaby-multi-functional-blanket.webp"
+        },
+        {
+          "name_en": "WHY SO SERIOUS SERIES-CRYBABY Vinyl Plush Blister Pack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 54,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-why-so-serious-series-crybaby-vinyl-plush-blister-pack.webp"
+        },
+        {
+          "name_en": "Crying for Love Series-Plush Gift Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 55,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-for-love-series-plush-gift-box.webp"
+        },
+        {
+          "name_en": "Crying For Love Series-Phone Charm Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 56,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-for-love-series-phone-charm-blind-box.webp"
+        },
+        {
+          "name_en": "MAKE ME FLOAT FIGURE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 57,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-make-me-float-figure.webp"
+        },
+        {
+          "name_en": "Crying Again Series-Storage Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 58,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-crying-again-series-storage-bag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Retro T-shirt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 59,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-retro-t-shirt.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Card Holder Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 60,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-card-holder-blind-box.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Cosmetic Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 61,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-cosmetic-bag.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Shoulder Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 62,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-shoulder-bag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Tumbler",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 63,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-tumbler.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Cotton Filled Shoulder Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 64,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-cotton-filled-shoulder-bag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Shoulder Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 65,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-shoulder-bag.webp"
+        },
+        {
+          "name_en": "Sunset Concert Series-Badge Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 66,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sunset-concert-series-badge-blind-box.webp"
+        },
+        {
+          "name_en": "PRIDE PARADE FIGURE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 67,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-pride-parade-figure.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Lamp",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 68,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-lamp.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Folding Fan",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 69,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-folding-fan.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Stickers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 70,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-stickers.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Alloy Brooch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 71,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-alloy-brooch.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Mobile Phone Bracket",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 72,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-mobile-phone-bracket.webp"
+        },
+        {
+          "name_en": "CHEER UP, BABY! SERIES-Socks Set",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 73,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-cheer-up-baby-series-socks-set.webp"
+        },
+        {
+          "name_en": "Powerpuff Girls Series-Mirror Pendant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 74,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-powerpuff-girls-series-mirror-pendant.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Silicone Plush Earphone Bag",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 75,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-silicone-plush-earphone-bag.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Ceramic Cup (Golden)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 76,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-ceramic-cup-golden.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Fidget Spinner Blind Box",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 77,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-fidget-spinner-blind-box.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Pillow (Pink)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 78,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-pillow-pink.webp"
+        },
+        {
+          "name_en": "Sad Club Series-Pillow (Yellow)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 79,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-pillow-yellow.webp"
+        },
+        {
+          "name_en": "Sad Club Series Scene Sets",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 80,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-official-extras-sad-club-series-scene-sets.webp"
+        }
+      ]
+    },
+    {
+      "slug": "crying-parade",
+      "name_en": "Crying Parade",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "The Letter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-the-letter.webp"
+        },
+        {
+          "name_en": "Peace Please",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-peace-please.webp"
+        },
+        {
+          "name_en": "Long Legged Clown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-long-legged-clown.webp"
+        },
+        {
+          "name_en": "Free Lion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-free-lion.webp"
+        },
+        {
+          "name_en": "The Drummer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-the-drummer.webp"
+        },
+        {
+          "name_en": "Fall",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-fall.webp"
+        },
+        {
+          "name_en": "The Saddest King",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-the-saddest-king.webp"
+        },
+        {
+          "name_en": "Keep Go Go",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-keep-go-go.webp"
+        },
+        {
+          "name_en": "The Trumpet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-the-trumpet.webp"
+        },
+        {
+          "name_en": "Ugly Duckling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-ugly-duckling.webp"
+        },
+        {
+          "name_en": "Yes! Can Can",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-yes-can-can.webp"
+        },
+        {
+          "name_en": "Monkey",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-monkey.webp"
+        },
+        {
+          "name_en": "Good Girl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/crybaby-crying-parade-good-girl.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -59,9 +59,27 @@ export type BugReport = {
   };
 };
 
+export type AdminDayCount = {
+  day: string;
+  count: number;
+};
+
+export type AdminDayAmount = {
+  day: string;
+  amount: number;
+};
+
+export type AdminAdmobRevenue = {
+  currency: string;
+  total: number;
+  days: AdminDayAmount[];
+};
+
 export type AdminStats = {
   accounts: number;
   installs_detected: number;
+  accounts_by_day?: AdminDayCount[];
+  admob?: AdminAdmobRevenue | null;
 };
 
 export type FriendUser = {

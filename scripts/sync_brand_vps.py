@@ -26,11 +26,30 @@ PREFIX = {
     "dimoo": "dimoo",
     "mofusand": "mofusand",
     "animal-bakery": "animalbakery",
+    "molly": "molly",
+    "crybaby": "crybaby",
+    "nyota": "nyota",
+    "peach-riot": "peachriot",
+    "twinkle-twinkle": "twinkle",
+    "pucky": "pucky",
+    "sanrio": "sanrio",
+    "mini-brands": "minibrands",
+    "kubo": "kubo",
+    "baby-three": "babythree",
+    "lulu": "lulu",
+    "sylvanian": "sylvanian",
+    "nanci": "nanci",
+    "hacipupu": "hacipupu",
+    "zsiga": "zsiga",
+    "polar": "polar",
+    "ribodiary": "ribodiary",
+    "sweet-bean": "sweetbean",
+    "duckoo": "duckoo",
+    "azura": "azura",
+    "chaka": "chaka",
 }
 HOST = os.environ.get("VPS_IP", "83.149.90.247")
 PASSWORD = os.environ.get("VPS_PASSWORD")
-if not PASSWORD:
-    raise SystemExit("Set VPS_PASSWORD")
 
 
 def run(client, cmd, timeout=900):
@@ -54,7 +73,21 @@ def main():
         raise SystemExit("brands required")
     client = paramiko.SSHClient()
     client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    client.connect(HOST, username="root", password=PASSWORD, timeout=30)
+    key_path = os.environ.get("VPS_SSH_KEY") or str(Path.home() / ".ssh" / "id_ed25519_vps")
+    kwargs = {
+        "hostname": HOST,
+        "username": "root",
+        "timeout": 30,
+        "allow_agent": False,
+        "look_for_keys": False,
+    }
+    if Path(key_path).is_file():
+        kwargs["key_filename"] = key_path
+    elif PASSWORD:
+        kwargs["password"] = PASSWORD
+    else:
+        raise SystemExit("Set VPS_SSH_KEY or VPS_PASSWORD")
+    client.connect(**kwargs)
     sftp = client.open_sftp()
 
     # 1. media (tar upload, one transfer)

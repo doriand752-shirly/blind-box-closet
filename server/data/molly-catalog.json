@@ -1,0 +1,1500 @@
+{
+  "brand": {
+    "slug": "molly",
+    "name": "Molly",
+    "name_ja": "モリー",
+    "accent_color": "#F8D5E0",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-world-of-blooms.webp"
+  },
+  "series": [
+    {
+      "slug": "scenery-along-the-way-20th-anniversary",
+      "name_en": "Scenery Along the Way 20th Anniversary",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "World of Blooms",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-world-of-blooms.webp"
+        },
+        {
+          "name_en": "Sharing the Thunder",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-sharing-the-thunder.webp"
+        },
+        {
+          "name_en": "Within My Realm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-within-my-realm.webp"
+        },
+        {
+          "name_en": "Gazing at You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-gazing-at-you.webp"
+        },
+        {
+          "name_en": "Childhood Forest",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-childhood-forest.webp"
+        },
+        {
+          "name_en": "Red Roofed Cottage",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-red-roofed-cottage.webp"
+        },
+        {
+          "name_en": "I Am a Wild Bee",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-i-am-a-wild-bee.webp"
+        },
+        {
+          "name_en": "Cuddle You to Sleep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-cuddle-you-to-sleep.webp"
+        },
+        {
+          "name_en": "Stars Beyond the Castle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-stars-beyond-the-castle.webp"
+        },
+        {
+          "name_en": "The First MOLLY (Green)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-the-first-molly-green.webp"
+        },
+        {
+          "name_en": "The First MOLLY (Brown)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-scenery-along-the-way-20th-anniversary-the-first-molly-brown.webp"
+        }
+      ]
+    },
+    {
+      "slug": "wheel-of-time-20th-anniversary",
+      "name_en": "The Wheel of Time 20th Anniversary",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Within My Realm-Sun and Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-wheel-of-time-20th-anniversary-within-my-realm-sun-and-moon.webp"
+        },
+        {
+          "name_en": "Childhood Forest-Wheel of Seasons",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-wheel-of-time-20th-anniversary-childhood-forest-wheel-of-seasons.webp"
+        },
+        {
+          "name_en": "World of Blooms-Dawn and Dusk",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-wheel-of-time-20th-anniversary-world-of-blooms-dawn-and-dusk.webp"
+        },
+        {
+          "name_en": "Cuddle You to Sleep-Infinite Spacetime",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-wheel-of-time-20th-anniversary-cuddle-you-to-sleep-infinite-spacetime.webp"
+        }
+      ]
+    },
+    {
+      "slug": "carb-lover",
+      "name_en": "MOLLY Carb-Lover",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Sweet ballet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-sweet-ballet.webp"
+        },
+        {
+          "name_en": "Soft punch",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-soft-punch.webp"
+        },
+        {
+          "name_en": "Afternoon tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-afternoon-tea.webp"
+        },
+        {
+          "name_en": "Baker or gardener",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-baker-or-gardener.webp"
+        },
+        {
+          "name_en": "Elegant waffle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-elegant-waffle.webp"
+        },
+        {
+          "name_en": "Taiyaki Princess",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-taiyaki-princess.webp"
+        },
+        {
+          "name_en": "Heart to heart toast",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-heart-to-heart-toast.webp"
+        },
+        {
+          "name_en": "Let's Go Hot Dog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-lets-go-hot-dog.webp"
+        },
+        {
+          "name_en": "Croissant Balaclava",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-croissant-balaclava.webp"
+        },
+        {
+          "name_en": "Yammy bread shoes",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-yammy-bread-shoes.webp"
+        },
+        {
+          "name_en": "Pick-a-Boo Burger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-pick-a-boo-burger.webp"
+        },
+        {
+          "name_en": "Crocodile Bread",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-crocodile-bread.webp"
+        },
+        {
+          "name_en": "Pretend Bear Bread",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-carb-lover-pretend-bear-bread.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-molly-my-huggable-discovery",
+      "name_en": "Baby Molly My Huggable Discovery",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Hug the Nature",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-the-nature.webp"
+        },
+        {
+          "name_en": "Hug the Universe",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-the-universe.webp"
+        },
+        {
+          "name_en": "Hug the Sky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-the-sky.webp"
+        },
+        {
+          "name_en": "Hug the Ocean",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-the-ocean.webp"
+        },
+        {
+          "name_en": "Hug the Hedgehog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-the-hedgehog.webp"
+        },
+        {
+          "name_en": "Just One Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-just-one-hug.webp"
+        },
+        {
+          "name_en": "Hug Stubbornness",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-stubbornness.webp"
+        },
+        {
+          "name_en": "A Free Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-a-free-hug.webp"
+        },
+        {
+          "name_en": "A Little Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-a-little-hug.webp"
+        },
+        {
+          "name_en": "A Forced Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-a-forced-hug.webp"
+        },
+        {
+          "name_en": "Hug My Dream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-my-dream.webp"
+        },
+        {
+          "name_en": "A Bear Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-a-bear-hug.webp"
+        },
+        {
+          "name_en": "Hug Rescue Plan",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-my-huggable-discovery-hug-rescue-plan.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-molly-baby-tabby",
+      "name_en": "Baby Molly & Baby Tabby",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Sneak a Bite",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-sneak-a-bite.webp"
+        },
+        {
+          "name_en": "Wait for Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-wait-for-me.webp"
+        },
+        {
+          "name_en": "Face the Storm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-face-the-storm.webp"
+        },
+        {
+          "name_en": "I Am Your Barber",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-i-am-your-barber.webp"
+        },
+        {
+          "name_en": "Marks of Friendship",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-marks-of-friendship.webp"
+        },
+        {
+          "name_en": "Furry Brush",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-furry-brush.webp"
+        },
+        {
+          "name_en": "Milk Lover",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-milk-lover.webp"
+        },
+        {
+          "name_en": "Best Partner",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-best-partner.webp"
+        },
+        {
+          "name_en": "Together to the Kindergarten",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-together-to-the-kindergarten.webp"
+        },
+        {
+          "name_en": "Paper Bag Obsession",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-paper-bag-obsession.webp"
+        },
+        {
+          "name_en": "The Other Shoe Is for You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-the-other-shoe-is-for-you.webp"
+        },
+        {
+          "name_en": "Come Under the Umbrella",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-come-under-the-umbrella.webp"
+        },
+        {
+          "name_en": "The New King",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-baby-tabby-the-new-king.webp"
+        }
+      ]
+    },
+    {
+      "slug": "baby-molly-when-i-was-three",
+      "name_en": "Baby Molly When I Was Three!",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Share With Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-share-with-me.webp"
+        },
+        {
+          "name_en": "Future Pianist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-future-pianist.webp"
+        },
+        {
+          "name_en": "XXL Crown",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-xxl-crown.webp"
+        },
+        {
+          "name_en": "Morning Call",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-morning-call.webp"
+        },
+        {
+          "name_en": "Being a Lady",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-being-a-lady.webp"
+        },
+        {
+          "name_en": "Sing My Song",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-sing-my-song.webp"
+        },
+        {
+          "name_en": "Big Big World",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-big-big-world.webp"
+        },
+        {
+          "name_en": "How Old Are You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-how-old-are-you.webp"
+        },
+        {
+          "name_en": "Baby Astronaut",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-baby-astronaut.webp"
+        },
+        {
+          "name_en": "I Can Handle It",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-i-can-handle-it.webp"
+        },
+        {
+          "name_en": "Room Exchange",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-room-exchange.webp"
+        },
+        {
+          "name_en": "Cry Me a River",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-cry-me-a-river.webp"
+        },
+        {
+          "name_en": "King of Molly World",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-baby-molly-when-i-was-three-king-of-molly-world.webp"
+        }
+      ]
+    },
+    {
+      "slug": "x-zootopia",
+      "name_en": "MOLLY × Zootopia Co-branded",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Judy in Uniform",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-judy-in-uniform.webp"
+        },
+        {
+          "name_en": "Polar Bear & Mr. Big",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-polar-bear-mr-big.webp"
+        },
+        {
+          "name_en": "Russ",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-russ.webp"
+        },
+        {
+          "name_en": "Nibbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-nibbles.webp"
+        },
+        {
+          "name_en": "Bellwether",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-bellwether.webp"
+        },
+        {
+          "name_en": "Gary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-gary.webp"
+        },
+        {
+          "name_en": "Undercover Nick",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-undercover-nick.webp"
+        },
+        {
+          "name_en": "Undercover Judy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-undercover-judy.webp"
+        },
+        {
+          "name_en": "Flash",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-flash.webp"
+        },
+        {
+          "name_en": "Nick in Uniform",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-nick-in-uniform.webp"
+        },
+        {
+          "name_en": "Gazelle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-gazelle.webp"
+        },
+        {
+          "name_en": "Clawhauser",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-clawhauser.webp"
+        },
+        {
+          "name_en": "Finnick in Stroller",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-x-zootopia-finnick-in-stroller.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anniversary-statues-classical-retro",
+      "name_en": "MOLLY Anniversary Statues Classical Retro",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Dino MOLLY (Green ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-dino-molly-green-ver.webp"
+        },
+        {
+          "name_en": "Dino MOLLY (Red ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-dino-molly-red-ver.webp"
+        },
+        {
+          "name_en": "MOLLY & Unicorn (Original ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-molly-unicorn-original-ver.webp"
+        },
+        {
+          "name_en": "MOLLY & Unicorn (Golden Childhood ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-molly-unicorn-golden-childhood-ver.webp"
+        },
+        {
+          "name_en": "Twinkle Twinkle Little Earth",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-twinkle-twinkle-little-earth.webp"
+        },
+        {
+          "name_en": "Twinkle Twinkle Little Moon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-twinkle-twinkle-little-moon.webp"
+        },
+        {
+          "name_en": "With You for 12 Years (Original ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-with-you-for-12-years-original-ver.webp"
+        },
+        {
+          "name_en": "With You for 12 Years (Special ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-with-you-for-12-years-special-ver.webp"
+        },
+        {
+          "name_en": "Love You 2020",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-love-you-2020.webp"
+        },
+        {
+          "name_en": "Miss You 2020",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-miss-you-2020.webp"
+        },
+        {
+          "name_en": "Dino MOLLY (Wooden ver.)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-dino-molly-wooden-ver.webp"
+        },
+        {
+          "name_en": "MOLLY & Unicorn (Wooden ver.)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-molly-unicorn-wooden-ver.webp"
+        },
+        {
+          "name_en": "Twinkle Twinkle Little Star (Wooden ver.)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-twinkle-twinkle-little-star-wooden-ver.webp"
+        },
+        {
+          "name_en": "With You for 12 Years (Wooden ver.)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-with-you-for-12-years-wooden-ver.webp"
+        },
+        {
+          "name_en": "Adore You (Wooden ver.)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 15,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-adore-you-wooden-ver.webp"
+        },
+        {
+          "name_en": "Burglar MOLLY",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 16,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-burglar-molly.webp"
+        }
+      ]
+    },
+    {
+      "slug": "anniversary-statues-classical-retro-2",
+      "name_en": "MOLLY Anniversary Statues Classical Retro 2",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "You Are Not Alone Rebirth 2006 (Original Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-you-are-not-alone-rebirth-2006-original-ver.webp"
+        },
+        {
+          "name_en": "You Are Not Alone Rebirth 2006 (Special Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-you-are-not-alone-rebirth-2006-special-ver.webp"
+        },
+        {
+          "name_en": "MOLLY M Salute to the Childhood Classic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-molly-m-salute-to-the-childhood-classic.webp"
+        },
+        {
+          "name_en": "MOLLY D Salute to the Childhood Classic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-molly-d-salute-to-the-childhood-classic.webp"
+        },
+        {
+          "name_en": "My Another Half",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-my-another-half.webp"
+        },
+        {
+          "name_en": "MOLLY V Salute to the Great Artists",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-molly-v-salute-to-the-great-artists.webp"
+        },
+        {
+          "name_en": "It’s a Beautiful Day (Original Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-its-a-beautiful-day-original-ver.webp"
+        },
+        {
+          "name_en": "It’s a Beautiful Day (Special Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-its-a-beautiful-day-special-ver.webp"
+        },
+        {
+          "name_en": "Tong Niu Fei Tian (Golden Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-tong-niu-fei-tian-golden-ver.webp"
+        },
+        {
+          "name_en": "Tong Niu Fei Tian (Silver Ver.)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-tong-niu-fei-tian-silver-ver.webp"
+        },
+        {
+          "name_en": "MC MOLLY",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-mc-molly.webp"
+        },
+        {
+          "name_en": "MC MOLLY (Black Stone)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-mc-molly-black-stone.webp"
+        },
+        {
+          "name_en": "MC MOLLY (White Stone)",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-anniversary-statues-classical-retro-2-mc-molly-white-stone.webp"
+        }
+      ]
+    },
+    {
+      "slug": "angry-20th-anniversary-little-painter",
+      "name_en": "Angry Molly 20th Anniversary Edition Little Painter",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Angry Molly 20th Anniversary Edition Little Painter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-angry-20th-anniversary-little-painter-angry-molly-20th-anniversary-edition-little-painter.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mega-royal-molly-100-20th-anniversary",
+      "name_en": "MEGA ROYAL MOLLY 100% 20th Anniversary",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "MEGA ROYAL MOLLY 100% 20th Anniversary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-20th-anniversary-mega-royal-molly-100-20th-anniversary.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mega-royal-molly-400-20th-anniversary",
+      "name_en": "MEGA ROYAL MOLLY 400% 20th Anniversary",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "MEGA ROYAL MOLLY 400% 20th Anniversary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-400-20th-anniversary-mega-royal-molly-400-20th-anniversary.webp"
+        }
+      ]
+    },
+    {
+      "slug": "20th-anniversary-statue-time-will-tell-fortune-ahead",
+      "name_en": "MOLLY 20th Anniversary Statue - Time Will Tell \"Fortune Ahead\"",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 13,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Time Will Tell \"Fortune Ahead\"",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-20th-anniversary-statue-time-will-tell-fortune-ahead-time-will-tell-fortune-ahead.webp"
+        }
+      ]
+    },
+    {
+      "slug": "3rd-anniversary-statue-round-three-ko",
+      "name_en": "MOLLY 3rd Anniversary Statue \"Round Three\" K.O.",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 14,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Round Three K.O.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-3rd-anniversary-statue-round-three-ko-round-three-k-o.webp"
+        }
+      ]
+    },
+    {
+      "slug": "starlight-glow-figurine",
+      "name_en": "MOLLY STARLIGHT GLOW FIGURINE",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 15,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "MOLLY STARLIGHT GLOW FIGURINE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-starlight-glow-figurine-molly-starlight-glow-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "stellar-glow-figurine",
+      "name_en": "MOLLY STELLAR GLOW FIGURINE",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 16,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "MOLLY STELLAR GLOW FIGURINE",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-stellar-glow-figurine-molly-stellar-glow-figurine.webp"
+        }
+      ]
+    },
+    {
+      "slug": "angry-20th-anniversary-k-party-plush",
+      "name_en": "Angry Molly \"20th Anniversary K Party\" Edition | Plush Toy",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 17,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Angry Molly \"20th Anniversary K Party\" Edition | Plush Toy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-angry-20th-anniversary-k-party-plush-angry-molly-20th-anniversary-k-party-edition-plush-toy.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mega-royal-molly-100-series-1",
+      "name_en": "MEGA ROYAL MOLLY 100% Series 1",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 18,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Saône Chang-Dun Huang",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-saone-chang-dun-huang.webp"
+        },
+        {
+          "name_en": "Van Gogh Museum Almond Blossom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-van-gogh-museum-almond-blossom.webp"
+        },
+        {
+          "name_en": "Han Meilin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-han-meilin.webp"
+        },
+        {
+          "name_en": "Huang Yuxing – Bubbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-huang-yuxing-bubbles.webp"
+        },
+        {
+          "name_en": "Childishness 2025",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-childishness-2025.webp"
+        },
+        {
+          "name_en": "DIDI – To Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-didi-to-love.webp"
+        },
+        {
+          "name_en": "20th Anniversary",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-20th-anniversary.webp"
+        },
+        {
+          "name_en": "Watermelon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-watermelon.webp"
+        },
+        {
+          "name_en": "Mika Ninagawa (Special)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-mika-ninagawa-special.webp"
+        },
+        {
+          "name_en": "Monet – Les Nymphéas (Special)",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-monet-les-nympheas-special.webp"
+        },
+        {
+          "name_en": "Special Princess9",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-special-princess9.webp"
+        },
+        {
+          "name_en": "Star Upon the Sea",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/molly-mega-royal-molly-100-series-1-star-upon-the-sea.webp"
+        }
+      ]
+    }
+  ]
+}

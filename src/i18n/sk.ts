@@ -192,6 +192,7 @@ export const sk: Dictionary = {
   rateNow: "Teraz",
   rateLater: "Neskôr",
   rateNever: "Už sa ma nepýtaj",
+  rateTest: "Otestovať hodnotenie",
   newsAcquired: "{name} má nový kúsok {brand} zo série {series}: {figure}",
   newsTrade: "{name} ponúka {figure} ({series}) na výmenu",
   newsAnnouncement: "Oznámenie",
@@ -216,6 +217,10 @@ export const sk: Dictionary = {
   adminInstalls: "Zistené inštalácie",
   adminInstallsHint:
     "Toto nie je počet stiahnutí z App Store ani Play Store. Každá inštalácia odošle identifikátor iba raz.",
+  adminSignups7d: "Vytvorené účty, posledných 7 dní",
+  adminAdmob7d: "Príjmy AdMob, posledných 7 dní",
+  adminAdmobTotal: "Odhadované príjmy AdMob",
+  adminAdmobHint: "Odhadované sumy AdMob, pacifický čas. Skutočná výplata príde neskôr.",
   adminNoReports: "Žiadne hlásenia",
   adminBugNew: "Nové",
   adminBugRead: "Prečítané",

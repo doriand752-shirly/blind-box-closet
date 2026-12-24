@@ -192,6 +192,7 @@ export const fi: Dictionary = {
   rateNow: "Nyt",
   rateLater: "Myöhemmin",
   rateNever: "Älä kysy uudelleen",
+  rateTest: "Testaa arviointi",
   newsAcquired: "{name} sai juuri uuden {brand}-hahmon sarjasta {series}: {figure}",
   newsTrade: "{name} listasi figuurin {figure} ({series}) vaihdettavaksi",
   newsAnnouncement: "Ilmoitus",
@@ -216,6 +217,10 @@ export const fi: Dictionary = {
   adminInstalls: "Havaitut asennukset",
   adminInstallsHint:
     "Tämä ei ole App Storen tai Play Storen latausmäärä. Jokainen asennus lähettää tunnisteen kerran.",
+  adminSignups7d: "Luodut tilit, viimeiset 7 päivää",
+  adminAdmob7d: "AdMob-tuotot, viimeiset 7 päivää",
+  adminAdmobTotal: "Arvioidut AdMob-tuotot",
+  adminAdmobHint: "AdMobin arviot, Tyynenmeren aika. Todellinen maksu tulee myöhemmin.",
   adminNoReports: "Ei ilmoituksia",
   adminBugNew: "Uusi",
   adminBugRead: "Luettu",

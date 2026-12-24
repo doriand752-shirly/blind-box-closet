@@ -1,0 +1,1264 @@
+{
+  "brand": {
+    "slug": "pucky",
+    "name": "Pucky",
+    "name_ja": null,
+    "accent_color": "#EDE3F4",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-freedom-of-feathers.webp"
+  },
+  "series": [
+    {
+      "slug": "dreamy-wishes",
+      "name_en": "Dreamy Wishes",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Freedom of Feathers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-freedom-of-feathers.webp"
+        },
+        {
+          "name_en": "Rebirth of the Lotus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-rebirth-of-the-lotus.webp"
+        },
+        {
+          "name_en": "Wisdom of the Owl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-wisdom-of-the-owl.webp"
+        },
+        {
+          "name_en": "Marine Friendship",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-marine-friendship.webp"
+        },
+        {
+          "name_en": "Strength of the Lion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-strength-of-the-lion.webp"
+        },
+        {
+          "name_en": "Wish Upon a Star",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-wish-upon-a-star.webp"
+        },
+        {
+          "name_en": "Luck of the Ladybug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-luck-of-the-ladybug.webp"
+        },
+        {
+          "name_en": "Vitality of the Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-vitality-of-the-rabbit.webp"
+        },
+        {
+          "name_en": "The Guardian Gargoyle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-the-guardian-gargoyle.webp"
+        },
+        {
+          "name_en": "Arrow of Love",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-arrow-of-love.webp"
+        },
+        {
+          "name_en": "Wings of Beauty",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-wings-of-beauty.webp"
+        },
+        {
+          "name_en": "Innocence of Snowflake",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-innocence-of-snowflake.webp"
+        },
+        {
+          "name_en": "Wish of Fortune",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-dreamy-wishes-wish-of-fortune.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fairies-market",
+      "name_en": "Fairies' Market",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Beekeeper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-beekeeper.webp"
+        },
+        {
+          "name_en": "Florist",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-florist.webp"
+        },
+        {
+          "name_en": "Chocolatier",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-chocolatier.webp"
+        },
+        {
+          "name_en": "Lumberjack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-lumberjack.webp"
+        },
+        {
+          "name_en": "Match Seller",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-match-seller.webp"
+        },
+        {
+          "name_en": "Mushroom Farmer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-mushroom-farmer.webp"
+        },
+        {
+          "name_en": "Creamery Shopkeeper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-creamery-shopkeeper.webp"
+        },
+        {
+          "name_en": "Portrait Painter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-portrait-painter.webp"
+        },
+        {
+          "name_en": "Baker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-baker.webp"
+        },
+        {
+          "name_en": "Egg Farmer Poko",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-egg-farmer-poko.webp"
+        },
+        {
+          "name_en": "Dairy Farmer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-dairy-farmer.webp"
+        },
+        {
+          "name_en": "Doll Maker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-doll-maker.webp"
+        },
+        {
+          "name_en": "Tarot Reader",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-fairies-market-tarot-reader.webp"
+        }
+      ]
+    },
+    {
+      "slug": "roly-poly-kitty",
+      "name_en": "Roly-Poly Kitty",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Siberian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-siberian.webp"
+        },
+        {
+          "name_en": "Black Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-black-cat.webp"
+        },
+        {
+          "name_en": "Bengal",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-bengal.webp"
+        },
+        {
+          "name_en": "Devil",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-devil.webp"
+        },
+        {
+          "name_en": "Noble Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-noble-cat.webp"
+        },
+        {
+          "name_en": "Red Tabby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-red-tabby.webp"
+        },
+        {
+          "name_en": "Circus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-circus.webp"
+        },
+        {
+          "name_en": "Yarn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-yarn.webp"
+        },
+        {
+          "name_en": "Calico",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-calico.webp"
+        },
+        {
+          "name_en": "The Cat King",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-the-cat-king.webp"
+        },
+        {
+          "name_en": "Sphynx",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-sphynx.webp"
+        },
+        {
+          "name_en": "Ceramic",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-ceramic.webp"
+        },
+        {
+          "name_en": "Windup",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-windup.webp"
+        },
+        {
+          "name_en": "Siamese",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 14,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-siamese.webp"
+        },
+        {
+          "name_en": "Panda",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 15,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-panda.webp"
+        },
+        {
+          "name_en": "Scottish Fold",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 16,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-scottish-fold.webp"
+        },
+        {
+          "name_en": "Lucky Cat",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 17,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-lucky-cat.webp"
+        }
+      ]
+    },
+    {
+      "slug": "closed-for-today-pendant",
+      "name_en": "Closed for Today Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 4,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Dreamy Oinks",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-dreamy-oinks.webp"
+        },
+        {
+          "name_en": "Sleep Debt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-sleep-debt.webp"
+        },
+        {
+          "name_en": "Cold Attack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-cold-attack.webp"
+        },
+        {
+          "name_en": "Zoned Out",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-zoned-out.webp"
+        },
+        {
+          "name_en": "Do Not Disturb",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-do-not-disturb.webp"
+        },
+        {
+          "name_en": "Beat Cocoon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-beat-cocoon.webp"
+        },
+        {
+          "name_en": "Low Gear",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-pendant-low-gear.webp"
+        }
+      ]
+    },
+    {
+      "slug": "closed-for-today-vinyl-plush-pendant",
+      "name_en": "Closed for Today Vinyl Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 5,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Dreamy Oinks",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-dreamy-oinks.webp"
+        },
+        {
+          "name_en": "Sleep Debt",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-sleep-debt.webp"
+        },
+        {
+          "name_en": "Beat Cocoon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-beat-cocoon.webp"
+        },
+        {
+          "name_en": "Zoned Out",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-zoned-out.webp"
+        },
+        {
+          "name_en": "Do Not Disturb",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-do-not-disturb.webp"
+        },
+        {
+          "name_en": "Cold Attack",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-cold-attack.webp"
+        },
+        {
+          "name_en": "Low Gear",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-closed-for-today-vinyl-plush-pendant-low-gear.webp"
+        }
+      ]
+    },
+    {
+      "slug": "flying-babies-plush-pendant",
+      "name_en": "Flying Babies Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 6,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Cupid Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-cupid-baby.webp"
+        },
+        {
+          "name_en": "Butterfly Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-butterfly-baby.webp"
+        },
+        {
+          "name_en": "Dragon Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-dragon-baby.webp"
+        },
+        {
+          "name_en": "Bee Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-bee-baby.webp"
+        },
+        {
+          "name_en": "Unicorn Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-unicorn-baby.webp"
+        },
+        {
+          "name_en": "Devil Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-devil-baby.webp"
+        },
+        {
+          "name_en": "Knight Baby",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-flying-babies-plush-pendant-knight-baby.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tap-tap-babies-pendant",
+      "name_en": "Tap Tap Babies Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 7,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Luck +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-luck-1.webp"
+        },
+        {
+          "name_en": "Happiness +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-happiness-1.webp"
+        },
+        {
+          "name_en": "Fate +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-fate-1.webp"
+        },
+        {
+          "name_en": "Cleverness +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-cleverness-1.webp"
+        },
+        {
+          "name_en": "Wisdom +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-wisdom-1.webp"
+        },
+        {
+          "name_en": "Wealth +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-wealth-1.webp"
+        },
+        {
+          "name_en": "Success +1",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-pendant-success-1.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tap-tap-babies-vinyl-plush-pendant",
+      "name_en": "Tap Tap Babies Vinyl Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 8,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Wisdom +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-wisdom-1.webp"
+        },
+        {
+          "name_en": "Fate +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-fate-1.webp"
+        },
+        {
+          "name_en": "Cleverness +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-cleverness-1.webp"
+        },
+        {
+          "name_en": "Luck +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-luck-1.webp"
+        },
+        {
+          "name_en": "Wealth +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-wealth-1.webp"
+        },
+        {
+          "name_en": "Happiness +1",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-happiness-1.webp"
+        },
+        {
+          "name_en": "Success +1",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-tap-tap-babies-vinyl-plush-pendant-success-1.webp"
+        }
+      ]
+    },
+    {
+      "slug": "forest-party-vinyl-plush-pendant",
+      "name_en": "Forest Party Vinyl Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 9,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Birdie Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-birdie-baby.webp"
+        },
+        {
+          "name_en": "Mushroom Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-mushroom-baby.webp"
+        },
+        {
+          "name_en": "Leaf Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-leaf-baby.webp"
+        },
+        {
+          "name_en": "Butterfly Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-butterfly-baby.webp"
+        },
+        {
+          "name_en": "Flower Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-flower-baby.webp"
+        },
+        {
+          "name_en": "Tree Baby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-tree-baby.webp"
+        },
+        {
+          "name_en": "Unicorn Baby",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-forest-party-vinyl-plush-pendant-unicorn-baby.webp"
+        }
+      ]
+    },
+    {
+      "slug": "bubble-up-plush-pendant",
+      "name_en": "Bubble Up Plush Pendant",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 10,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Pretty Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-pretty-bubble.webp"
+        },
+        {
+          "name_en": "Angry Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-angry-bubble.webp"
+        },
+        {
+          "name_en": "Crying Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-crying-bubble.webp"
+        },
+        {
+          "name_en": "Smug Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-smug-bubble.webp"
+        },
+        {
+          "name_en": "Sleepy Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-sleepy-bubble.webp"
+        },
+        {
+          "name_en": "Sweet Bubble",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-sweet-bubble.webp"
+        },
+        {
+          "name_en": "Let's Bubble",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-bubble-up-plush-pendant-lets-bubble.webp"
+        }
+      ]
+    },
+    {
+      "slug": "roly-poly-kitty-vinyl-plush",
+      "name_en": "Roly-Poly Kitty Vinyl Plush",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 11,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Noble Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-noble-cat.webp"
+        },
+        {
+          "name_en": "Black Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-black-cat.webp"
+        },
+        {
+          "name_en": "Pink Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-pink-cat.webp"
+        },
+        {
+          "name_en": "Red Tabby",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-red-tabby.webp"
+        },
+        {
+          "name_en": "American Shorthair",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-american-shorthair.webp"
+        },
+        {
+          "name_en": "Calico",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-calico.webp"
+        },
+        {
+          "name_en": "Lucky Cat",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-roly-poly-kitty-vinyl-plush-lucky-cat.webp"
+        }
+      ]
+    },
+    {
+      "slug": "the-feast-series-figures",
+      "name_en": "The Feast Figures",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": null,
+      "official_url": null,
+      "figures": [
+        {
+          "name_en": "Tea",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-tea.webp"
+        },
+        {
+          "name_en": "Stinky Tofu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-stinky-tofu.webp"
+        },
+        {
+          "name_en": "Hairy Crab",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-hairy-crab.webp"
+        },
+        {
+          "name_en": "Hot Pot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-hot-pot.webp"
+        },
+        {
+          "name_en": "Sweet Dew",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-sweet-dew.webp"
+        },
+        {
+          "name_en": "Roast Duck",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-roast-duck.webp"
+        },
+        {
+          "name_en": "Hand-pulled Noodles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-hand-pulled-noodles.webp"
+        },
+        {
+          "name_en": "Chinese Hamburger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-chinese-hamburger.webp"
+        },
+        {
+          "name_en": "Longevity Peach",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-longevity-peach.webp"
+        },
+        {
+          "name_en": "Steamed Bun",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-steamed-bun.webp"
+        },
+        {
+          "name_en": "Crayfish",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-crayfish.webp"
+        },
+        {
+          "name_en": "Rice Dumpling",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-rice-dumpling.webp"
+        },
+        {
+          "name_en": "Clay Pot Rice",
+          "name_ja": null,
+          "is_secret": true,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/pucky-the-feast-series-figures-clay-pot-rice.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -192,6 +192,7 @@ export const nl: Dictionary = {
   rateNow: "Nu",
   rateLater: "Later",
   rateNever: "Niet meer vragen",
+  rateTest: "Beoordeling testen",
   newsAcquired: "{name} heeft zojuist een nieuwe {brand} uit de serie {series} gekregen: {figure}",
   newsTrade: "{name} heeft {figure} ({series}) te ruil gezet",
   newsAnnouncement: "Aankondiging",
@@ -216,6 +217,10 @@ export const nl: Dictionary = {
   adminInstalls: "Gedetecteerde installaties",
   adminInstallsHint:
     "Dit is niet het aantal downloads in de App Store of Play Store. Elke installatie stuurt één keer een id.",
+  adminSignups7d: "Aangemaakte accounts, laatste 7 dagen",
+  adminAdmob7d: "AdMob-inkomsten, laatste 7 dagen",
+  adminAdmobTotal: "Geschatte AdMob-inkomsten",
+  adminAdmobHint: "Geschatte AdMob-bedragen, Pacific-tijd. De echte uitbetaling komt later.",
   adminNoReports: "Geen meldingen",
   adminBugNew: "Nieuw",
   adminBugRead: "Gelezen",

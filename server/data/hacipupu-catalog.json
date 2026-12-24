@@ -1,0 +1,2278 @@
+{
+  "brand": {
+    "slug": "hacipupu",
+    "name": "Hacipupu",
+    "name_ja": null,
+    "accent_color": "#F3E0C8",
+    "status": "live",
+    "hero_image_url": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-to-save-the-world.jpg"
+  },
+  "series": [
+    {
+      "slug": "hacipupu-crayon-shinchan-one-day-in-kasukabe",
+      "name_en": "Hacipupu × Crayon Shinchan One Day in Kasukabe",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 1,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "To Save the World",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-to-save-the-world.jpg"
+        },
+        {
+          "name_en": "My Favorite Cookie",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-my-favorite-cookie.jpg"
+        },
+        {
+          "name_en": "It's Buriburizaemon Costume",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-its-buriburizaemon-costume.jpg"
+        },
+        {
+          "name_en": "Time for a Break",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-time-for-a-break.jpg"
+        },
+        {
+          "name_en": "Wake Up Refreshed",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-wake-up-refreshed.jpg"
+        },
+        {
+          "name_en": "The Kindergarten Newcomer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-the-kindergarten-newcomer.jpg"
+        },
+        {
+          "name_en": "Good Boy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-good-boy.jpg"
+        },
+        {
+          "name_en": "In Shiro's House",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-in-shiros-house.jpg"
+        },
+        {
+          "name_en": "Where It All Begins",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-where-it-all-begins.jpg"
+        },
+        {
+          "name_en": "The Best Decision",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-the-best-decision.jpg"
+        },
+        {
+          "name_en": "My Mood Is Rainproof",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-my-mood-is-rainproof.jpg"
+        },
+        {
+          "name_en": "An Extraordinary Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-an-extraordinary-day.jpg"
+        },
+        {
+          "name_en": "ACTION! Kiddie Ride",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-crayon-shinchan-one-day-in-kasukabe-action-kiddie-ride.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "take-me-home",
+      "name_en": "Take Me Home",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 2,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "No Thoughts",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-no-thoughts.jpg"
+        },
+        {
+          "name_en": "Spin in Circles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-spin-in-circles.jpg"
+        },
+        {
+          "name_en": "Chomping Away",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-chomping-away.jpg"
+        },
+        {
+          "name_en": "Full of Attitude",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-full-of-attitude.jpg"
+        },
+        {
+          "name_en": "Clingy Whimper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-clingy-whimper.jpg"
+        },
+        {
+          "name_en": "Soft Pouting",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-soft-pouting.jpg"
+        },
+        {
+          "name_en": "Wagging Joy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-take-me-home-wagging-joy.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "enchanted-realm-tales",
+      "name_en": "Enchanted Realm Tales",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 3,
+      "release_year": 2026,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Carrot Guardian",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Cloud Dream Catcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Elf Prince",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Floral Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Magical Seer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Mood Monster",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "Starry Night Keeper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        },
+        {
+          "name_en": "Whimsical Inventor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": null
+        },
+        {
+          "name_en": "Wonderland Guide",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": null
+        },
+        {
+          "name_en": "Time Treehouse",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "whispers-of-my-world",
+      "name_en": "Whispers of My World",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 4,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Mousey Hungry",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-mousey-hungry.png"
+        },
+        {
+          "name_en": "Stay By My Side",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-stay-by-my-side.png"
+        },
+        {
+          "name_en": "Zone Out",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-zone-out.png"
+        },
+        {
+          "name_en": "Toasty Warm",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-toasty-warm.png"
+        },
+        {
+          "name_en": "Drowsy Day",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-drowsy-day.png"
+        },
+        {
+          "name_en": "Fairy Tale Dreams",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-fairy-tale-dreams.png"
+        },
+        {
+          "name_en": "Huffy Puffy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-huffy-puffy.png"
+        },
+        {
+          "name_en": "Snuggle Snuggle",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-snuggle-snuggle.png"
+        },
+        {
+          "name_en": "Peek-a-boo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-peek-a-boo.png"
+        },
+        {
+          "name_en": "Cute Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-cute-bunny.png"
+        },
+        {
+          "name_en": "So Chilly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-so-chilly.png"
+        },
+        {
+          "name_en": "Grow Big Soon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-grow-big-soon.png"
+        },
+        {
+          "name_en": "Little Daydreamer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-whispers-of-my-world-little-daydreamer.png"
+        }
+      ]
+    },
+    {
+      "slug": "gummy-bear-plush",
+      "name_en": "Gummy Bear Plush",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 5,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Peach Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-peach-flavor.png"
+        },
+        {
+          "name_en": "Green Apple Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-green-apple-flavor.png"
+        },
+        {
+          "name_en": "Pineapple Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-pineapple-flavor.png"
+        },
+        {
+          "name_en": "Blueberry Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-blueberry-flavor.png"
+        },
+        {
+          "name_en": "Grape Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-grape-flavor.png"
+        },
+        {
+          "name_en": "Cherry Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-cherry-flavor.png"
+        },
+        {
+          "name_en": "Latte Flavor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-gummy-bear-plush-latte-flavor.png"
+        }
+      ]
+    },
+    {
+      "slug": "snuggle-with-you",
+      "name_en": "Snuggle with You",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 6,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Baa Baa Sheep",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-baa-baa-sheep.png"
+        },
+        {
+          "name_en": "Comfy Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-comfy-bunny.png"
+        },
+        {
+          "name_en": "Charming Fox",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-charming-fox.png"
+        },
+        {
+          "name_en": "Lovely Piggy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-lovely-piggy.png"
+        },
+        {
+          "name_en": "Cute Tiger Cub",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-cute-tiger-cub.png"
+        },
+        {
+          "name_en": "Ding Dong Reindeer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-ding-dong-reindeer.png"
+        },
+        {
+          "name_en": "Grumpy Crocodile",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-grumpy-crocodile.png"
+        },
+        {
+          "name_en": "Quirky Penguin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-quirky-penguin.png"
+        },
+        {
+          "name_en": "Adorkable Koala",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-adorkable-koala.png"
+        },
+        {
+          "name_en": "Cuddly Squirrel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-cuddly-squirrel.png"
+        },
+        {
+          "name_en": "Lucky Puppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-lucky-puppy.png"
+        },
+        {
+          "name_en": "Growling Polar Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-growling-polar-bear.png"
+        },
+        {
+          "name_en": "Kiss Penguin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-snuggle-with-you-kiss-penguin.png"
+        }
+      ]
+    },
+    {
+      "slug": "rolling-time-machine",
+      "name_en": "Rolling Time Machine",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 7,
+      "release_year": 2025,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Toot Toot Call",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-toot-toot-call.png"
+        },
+        {
+          "name_en": "Fantasia Gashapon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-fantasia-gashapon.png"
+        },
+        {
+          "name_en": "Wish Catcher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-wish-catcher.png"
+        },
+        {
+          "name_en": "Dream Delivery",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-dream-delivery.png"
+        },
+        {
+          "name_en": "Haci's 24 HOUR",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-hacis-24-hour.png"
+        },
+        {
+          "name_en": "Hey and See you",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-hey-and-see-you.png"
+        },
+        {
+          "name_en": "Wind up Dog",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-wind-up-dog.png"
+        },
+        {
+          "name_en": "Big Bear Little Bear",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-big-bear-little-bear.png"
+        },
+        {
+          "name_en": "Bunny Snow Cone",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-bunny-snow-cone.png"
+        },
+        {
+          "name_en": "Whack No Mole",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-whack-no-mole.png"
+        },
+        {
+          "name_en": "Piggy Traveller",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-piggy-traveller.png"
+        },
+        {
+          "name_en": "Little Voyager",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-little-voyager.png"
+        },
+        {
+          "name_en": "HappyCarousel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-rolling-time-machine-happycarousel.png"
+        }
+      ]
+    },
+    {
+      "slug": "a-night-of-fantasy",
+      "name_en": "A Night of Fantasy",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 8,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Jokers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-jokers.jpg"
+        },
+        {
+          "name_en": "Imagination",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-imagination.jpg"
+        },
+        {
+          "name_en": "Bad Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-bad-apple.jpg"
+        },
+        {
+          "name_en": "Count Cat",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-count-cat.jpg"
+        },
+        {
+          "name_en": "Midnight Carnival",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-midnight-carnival.jpg"
+        },
+        {
+          "name_en": "Lonely Puppet",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-lonely-puppet.jpg"
+        },
+        {
+          "name_en": "Dream Shaper",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-dream-shaper.jpg"
+        },
+        {
+          "name_en": "Heart Stealer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-heart-stealer.jpg"
+        },
+        {
+          "name_en": "Time Messenger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-time-messenger.jpg"
+        },
+        {
+          "name_en": "Little Wizard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-little-wizard.jpg"
+        },
+        {
+          "name_en": "Blazing Flames",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-blazing-flames.jpg"
+        },
+        {
+          "name_en": "Magical Bunny",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-magical-bunny.jpg"
+        },
+        {
+          "name_en": "Monologue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-a-night-of-fantasy-monologue.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "adventures-in-the-woods",
+      "name_en": "Adventures In The Woods",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 9,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Mushroom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-mushroom.jpg"
+        },
+        {
+          "name_en": "Adventurer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-adventurer.jpg"
+        },
+        {
+          "name_en": "Morning Glory",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-morning-glory.jpg"
+        },
+        {
+          "name_en": "Ladybug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-ladybug.jpg"
+        },
+        {
+          "name_en": "Forest Knight",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-forest-knight.jpg"
+        },
+        {
+          "name_en": "Gremlin",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-gremlin.jpg"
+        },
+        {
+          "name_en": "Little Raccoon",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-little-raccoon.jpg"
+        },
+        {
+          "name_en": "Firefly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-firefly.jpg"
+        },
+        {
+          "name_en": "Little Tree",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-little-tree.jpg"
+        },
+        {
+          "name_en": "Cannibal Flower",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-cannibal-flower.jpg"
+        },
+        {
+          "name_en": "Little Ghost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-little-ghost.jpg"
+        },
+        {
+          "name_en": "Owl",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-owl.png"
+        },
+        {
+          "name_en": "Mr.Fox",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-adventures-in-the-woods-mr-fox.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "the-constellation",
+      "name_en": "The Constellation",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 10,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Scorpio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-scorpio.png"
+        },
+        {
+          "name_en": "Capricorn",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-capricorn.png"
+        },
+        {
+          "name_en": "Libra",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-libra.png"
+        },
+        {
+          "name_en": "Gemini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-gemini.png"
+        },
+        {
+          "name_en": "Pisces",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-pisces.png"
+        },
+        {
+          "name_en": "Sagittarius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-sagittarius.png"
+        },
+        {
+          "name_en": "Leo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-leo.png"
+        },
+        {
+          "name_en": "Aries",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-aries.png"
+        },
+        {
+          "name_en": "Taurus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-taurus.png"
+        },
+        {
+          "name_en": "Cancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-cancer.png"
+        },
+        {
+          "name_en": "Virgo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-virgo.png"
+        },
+        {
+          "name_en": "Aquarius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-aquarius.png"
+        },
+        {
+          "name_en": "Wishing",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-wishing.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "the-constellation-plush-keychains",
+      "name_en": "The Constellation Plush Keychains",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 11,
+      "release_year": 2024,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "Sagittarius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-sagittarius.png"
+        },
+        {
+          "name_en": "Aries",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-aries.png"
+        },
+        {
+          "name_en": "Virgo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-virgo.png"
+        },
+        {
+          "name_en": "Taurus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-taurus.png"
+        },
+        {
+          "name_en": "Leo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-leo.png"
+        },
+        {
+          "name_en": "Capricornus",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-capricornus.png"
+        },
+        {
+          "name_en": "Cancer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-cancer.png"
+        },
+        {
+          "name_en": "Pisces",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-pisces.png"
+        },
+        {
+          "name_en": "Scorpio",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-scorpio.png"
+        },
+        {
+          "name_en": "Gemini",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-gemini.png"
+        },
+        {
+          "name_en": "Aquarius",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-aquarius.png"
+        },
+        {
+          "name_en": "Libra",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-libra.png"
+        },
+        {
+          "name_en": "Astrological Angel",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-constellation-plush-keychains-astrological-angel.png"
+        }
+      ]
+    },
+    {
+      "slug": "in-my-dream",
+      "name_en": "in My Dream",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 12,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Bloom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-bloom.jpg"
+        },
+        {
+          "name_en": "Freedom",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-freedom.jpg"
+        },
+        {
+          "name_en": "High Wind",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-high-wind.jpg"
+        },
+        {
+          "name_en": "Protector",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-protector.jpg"
+        },
+        {
+          "name_en": "Sleepwalking",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-sleepwalking.jpg"
+        },
+        {
+          "name_en": "Sunshine Doll",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-sunshine-doll.jpg"
+        },
+        {
+          "name_en": "Possessive",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-possessive.jpg"
+        },
+        {
+          "name_en": "Monologue",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-monologue.jpg"
+        },
+        {
+          "name_en": "Moving",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-moving.jpg"
+        },
+        {
+          "name_en": "Honey",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-honey.jpg"
+        },
+        {
+          "name_en": "Break Out",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-break-out.jpg"
+        },
+        {
+          "name_en": "Lost",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-lost.jpg"
+        },
+        {
+          "name_en": "Light",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-in-my-dream-light.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "my-little-hero",
+      "name_en": "My Little Hero",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 13,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Little Superman",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-superman.jpg"
+        },
+        {
+          "name_en": "Dr.H",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-dr-h.jpg"
+        },
+        {
+          "name_en": "Little Astronaut",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-astronaut.jpg"
+        },
+        {
+          "name_en": "Little Champion",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-champion.jpg"
+        },
+        {
+          "name_en": "Little Firefighter",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "Little Guard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-guard.jpg"
+        },
+        {
+          "name_en": "Little Sailor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-sailor.jpg"
+        },
+        {
+          "name_en": "Little Courier",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-courier.jpg"
+        },
+        {
+          "name_en": "Little Farmer",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-farmer.jpg"
+        },
+        {
+          "name_en": "Little Commander",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-commander.jpg"
+        },
+        {
+          "name_en": "Little Pilot",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-pilot.jpg"
+        },
+        {
+          "name_en": "Little Teacher",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-teacher.jpg"
+        },
+        {
+          "name_en": "Little Doctor",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-my-little-hero-little-doctor.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "the-growth-diary",
+      "name_en": "The Growth Diary",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 14,
+      "release_year": 2023,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Three Bears",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-three-bears.jpg"
+        },
+        {
+          "name_en": "Best Friend",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-best-friend.jpg"
+        },
+        {
+          "name_en": "MO MO",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-mo-mo.jpg"
+        },
+        {
+          "name_en": "Meow",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-meow.jpg"
+        },
+        {
+          "name_en": "So Many Bubbles",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-so-many-bubbles.jpg"
+        },
+        {
+          "name_en": "Running",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-running.jpg"
+        },
+        {
+          "name_en": "Protect You",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-protect-you.jpg"
+        },
+        {
+          "name_en": "Waiting for Rain",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-waiting-for-rain.jpg"
+        },
+        {
+          "name_en": "Batabata",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-batabata.jpg"
+        },
+        {
+          "name_en": "Cuckoo",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-cuckoo.jpg"
+        },
+        {
+          "name_en": "Grow up Quickly",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-grow-up-quickly.jpg"
+        },
+        {
+          "name_en": "Big Tiger",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-big-tiger.jpg"
+        },
+        {
+          "name_en": "The Lion King",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-growth-diary-the-lion-king.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hacipupu-teletubbies",
+      "name_en": "Hacipupu × Teletubbies",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 15,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Dipsy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": null
+        },
+        {
+          "name_en": "Po",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-hacipupu-teletubbies-po.png"
+        },
+        {
+          "name_en": "Laa-Laa",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Tinky Winky",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        }
+      ]
+    },
+    {
+      "slug": "celebration",
+      "name_en": "Celebration",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 16,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Bubu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-bubu.jpg"
+        },
+        {
+          "name_en": "Sugar Train",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-sugar-train.jpg"
+        },
+        {
+          "name_en": "Jingle Bell",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-jingle-bell.jpg"
+        },
+        {
+          "name_en": "Fly Together",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-fly-together.jpg"
+        },
+        {
+          "name_en": "Give You Flowers",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-give-you-flowers.jpg"
+        },
+        {
+          "name_en": "Buy Something",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-buy-something.jpg"
+        },
+        {
+          "name_en": "Help Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-help-me.jpg"
+        },
+        {
+          "name_en": "Wishing Star",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-wishing-star.jpg"
+        },
+        {
+          "name_en": "Prince Charming",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-prince-charming.jpg"
+        },
+        {
+          "name_en": "Ride on an Elephant",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-ride-on-an-elephant.jpg"
+        },
+        {
+          "name_en": "Beat the Drum",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-beat-the-drum.jpg"
+        },
+        {
+          "name_en": "Sweet Dream",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-sweet-dream.jpg"
+        },
+        {
+          "name_en": "My Name",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-celebration-my-name.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "the-kindergarten-day",
+      "name_en": "The Kindergarten Day",
+      "name_ja": null,
+      "product_form": "blind_box_mini",
+      "sort_order": 17,
+      "release_year": 2022,
+      "official_url": null,
+      "bucket_hint": "main",
+      "figures": [
+        {
+          "name_en": "Turn Into a Rabbit",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-turn-into-a-rabbit.jpg"
+        },
+        {
+          "name_en": "Pick Me Up From School",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-pick-me-up-from-school.jpg"
+        },
+        {
+          "name_en": "Treat You to Apple",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-treat-you-to-apple.jpg"
+        },
+        {
+          "name_en": "Tired of School",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-tired-of-school.jpg"
+        },
+        {
+          "name_en": "Send You Balloons",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-send-you-balloons.jpg"
+        },
+        {
+          "name_en": "Play With Me",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-play-with-me.jpg"
+        },
+        {
+          "name_en": "Little Top Student",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-little-top-student.jpg"
+        },
+        {
+          "name_en": "The Ice Cream Dropped",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 8,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-the-ice-cream-dropped.jpg"
+        },
+        {
+          "name_en": "Fell off My Skateboard",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 9,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-fell-off-my-skateboard.jpg"
+        },
+        {
+          "name_en": "Hug a Friend",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 10,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-hug-a-friend.jpg"
+        },
+        {
+          "name_en": "Little Chef",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 11,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-little-chef.jpg"
+        },
+        {
+          "name_en": "Give Me a Hug",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 12,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-give-me-a-hug.jpg"
+        },
+        {
+          "name_en": "Hold the Little Face",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 13,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-the-kindergarten-day-hold-the-little-face.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "standalone-figures",
+      "name_en": "Standalone Figures",
+      "name_ja": null,
+      "product_form": "other",
+      "sort_order": 18,
+      "release_year": null,
+      "official_url": null,
+      "bucket_hint": "extras",
+      "figures": [
+        {
+          "name_en": "The Sweetheart",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 1,
+          "image_source": "http://83.149.90.247:8787/media/figures/hacipupu-standalone-figures-the-sweetheart.jpg"
+        },
+        {
+          "name_en": "Fluffy Puppy",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 2,
+          "image_source": null
+        },
+        {
+          "name_en": "Back to School",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 3,
+          "image_source": null
+        },
+        {
+          "name_en": "Sled",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 4,
+          "image_source": null
+        },
+        {
+          "name_en": "Sled Special Ver.",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 5,
+          "image_source": null
+        },
+        {
+          "name_en": "The Amazing Joker",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 6,
+          "image_source": null
+        },
+        {
+          "name_en": "The Piggy-Pupu",
+          "name_ja": null,
+          "is_secret": false,
+          "is_limited": false,
+          "is_bonus": false,
+          "is_duo": false,
+          "sort_order": 7,
+          "image_source": null
+        }
+      ]
+    }
+  ],
+  "_import": {
+    "at": "2026-12-14T22:32:55.346Z",
+    "totalFigures": 204,
+    "withImages": 184,
+    "coveragePct": 90,
+    "missingCount": 20,
+    "filledAt": "2026-12-14T23:07:05.423Z",
+    "filled": 0,
+    "stillMissing": 20
+  }
+}

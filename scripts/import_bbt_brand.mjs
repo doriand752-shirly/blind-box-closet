@@ -3,7 +3,7 @@
  * and download every figure image locally (matched by name — images come with the figure card).
  *
  * Usage: node scripts/import_bbt_brand.mjs <brand>
- * Brands: sonny-angel|labubu|hirono|skullpanda|chiikawa|dimoo|mofusand|animal-bakery
+ * Brands: sonny-angel|labubu|molly|crybaby|hirono|skullpanda|chiikawa|dimoo|mofusand|animal-bakery|nyota|peach-riot|twinkle-twinkle|pucky|sanrio|mini-brands|kubo|baby-three|lulu|sylvanian|nanci
  * Requires matching bbt_crawl cache under .cache/bbt/
  */
 import fs from "node:fs";
@@ -31,8 +31,7 @@ const CONFIGS = {
     catalog: "server/data/labubu-catalog.json",
     stripPrefix: "pop-mart-",
     prefix: "labubu",
-    // The Monsters / Labubu line only (first 15 BBT series), not the other Pop Mart IPs.
-    pick: (s, idx) => idx < 15,
+    pick: () => true,
     form: (s) => {
       if (/pin for love|hanging cards|large vinyl plush/i.test(s.title)) return s.title.match(/pin/i) ? "accessory" : "plush";
       return s.bucket === "extras" ? "other" : "blind_box_mini";
@@ -54,6 +53,28 @@ const CONFIGS = {
     catalog: "server/data/skullpanda-catalog.json",
     stripPrefix: "skull-pandas-",
     prefix: "skullpanda",
+    pick: () => true,
+    form: (s) => {
+      if (/plush|pendant/i.test(s.title)) return "other";
+      return s.bucket === "extras" ? "other" : "blind_box_mini";
+    },
+  },
+  molly: {
+    cache: "molly",
+    catalog: "server/data/molly-catalog.json",
+    stripPrefix: "molly-",
+    prefix: "molly",
+    pick: () => true,
+    form: (s) => {
+      if (/plush|pendant|statue/i.test(s.title)) return "other";
+      return s.bucket === "extras" ? "other" : "blind_box_mini";
+    },
+  },
+  crybaby: {
+    cache: "crybaby",
+    catalog: "server/data/crybaby-catalog.json",
+    stripPrefix: "crybaby-",
+    prefix: "crybaby",
     pick: () => true,
     form: (s) => {
       if (/plush|pendant/i.test(s.title)) return "other";
@@ -100,6 +121,38 @@ const CONFIGS = {
   },
 };
 
+function defaultForm(s) {
+  if (/hippers/i.test(s.title)) return "hippers";
+  if (/plush|pendant|mascot|magnet|keyholder|charm|clip|statue|bag|lanyard|bracelet/i.test(s.title)) {
+    return "other";
+  }
+  return s.bucket === "extras" ? "other" : "blind_box_mini";
+}
+
+const EXTRA = [
+  ["nyota", "nyotas", "nyotas-", "nyota", "Nyota", null, "#F8E6DA"],
+  ["peach-riot", "peach_riot", "peach-riot-", "peachriot", "Peach Riot", null, "#F7E8E5"],
+  ["twinkle-twinkle", "twinkle_twinkle", "twinkle-twinkle-", "twinkle", "Twinkle Twinkle", null, "#F9E9C9"],
+  ["pucky", "pucky", "pucky-", "pucky", "Pucky", null, "#EDE3F4"],
+  ["sanrio", "sanrio", "sanrio-", "sanrio", "Sanrio", "サンリオ", "#F8D5E4"],
+  ["mini-brands", "mini_brands", "mini-brands-", "minibrands", "Mini Brands", null, "#F0EAF7"],
+  ["kubo", "kubo", "kubo-", "kubo", "Kubo", null, "#E8E2D6"],
+  ["baby-three", "baby_three", "baby-three-", "babythree", "Baby Three", null, "#F6C2D8"],
+  ["lulu", "lulu_the_piggy", "lulu-the-piggy-", "lulu", "LuLu the Piggy", null, "#F8E9ED"],
+  ["sylvanian", "sylvanian_families", "sylvanian-families-", "sylvanian", "Sylvanian Families", null, "#EEE8F8"],
+  ["nanci", "nanci", "nanci-", "nanci", "Nanci", null, "#FFF0CB"],
+];
+for (const [key, cache, stripPrefix, prefix] of EXTRA) {
+  CONFIGS[key] = {
+    cache,
+    catalog: `server/data/${key}-catalog.json`,
+    stripPrefix,
+    prefix,
+    pick: () => true,
+    form: defaultForm,
+  };
+}
+
 const slugify = (s) =>
   String(s)
     .toLowerCase()
@@ -141,7 +194,9 @@ async function main() {
   const catPath = path.join(ROOT, cfg.catalog);
   const brandMeta = {
     "sonny-angel": { slug: "sonny-angel", name: "Sonny Angel", name_ja: "ソニーエンジェル", accent_color: "#F7E3C8", status: "live" },
-    labubu: { slug: "labubu", name: "Labubu", name_ja: "ラブブ", accent_color: "#E4D8F2", status: "live" },
+    labubu: { slug: "labubu", name: "Labubu", name_ja: "ラブブ", accent_color: "#D7E4C4", status: "live" },
+    molly: { slug: "molly", name: "Molly", name_ja: "モリー", accent_color: "#F8D5E0", status: "live" },
+    crybaby: { slug: "crybaby", name: "Crybaby", name_ja: null, accent_color: "#E4D4F0", status: "live" },
     hirono: { slug: "hirono", name: "Hirono", name_ja: null, accent_color: "#D5EDEB", status: "live" },
     skullpanda: { slug: "skullpanda", name: "Skullpanda", name_ja: null, accent_color: "#E2D8F0", status: "live" },
     chiikawa: { slug: "chiikawa", name: "Chiikawa", name_ja: "ちいかわ", accent_color: "#D5E8F6", status: "live" },
@@ -149,6 +204,9 @@ async function main() {
     mofusand: { slug: "mofusand", name: "Mofusand", name_ja: "もふもふにゃん", accent_color: "#F5E6C8", status: "live" },
     "animal-bakery": { slug: "animal-bakery", name: "Animal Bakery", name_ja: null, accent_color: "#F0D9C8", status: "live" },
   };
+  for (const [key, , , , name, nameJa, color] of EXTRA) {
+    brandMeta[key] = { slug: key, name, name_ja: nameJa, accent_color: color, status: "live" };
+  }
   const old = fs.existsSync(catPath)
     ? JSON.parse(fs.readFileSync(catPath, "utf8"))
     : { brand: brandMeta[key], series: [] };
@@ -162,7 +220,7 @@ async function main() {
   let failed = 0;
 
   for (const [idx, s] of cache.series.entries()) {
-    if (!cfg.pick(s, idx)) continue;
+    if (!cfg.pick(s, idx) || !s.figures?.length) continue;
     const slug = s.slug.startsWith(cfg.stripPrefix) ? s.slug.slice(cfg.stripPrefix.length) : s.slug;
     const usedNames = new Map();
     const figures = [];

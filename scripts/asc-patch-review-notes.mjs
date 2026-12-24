@@ -35,7 +35,7 @@ Audience: hobbyist collectors. Ages 4+. Languages: FR / EN / ES.
 
 ---
 4) EXTERNAL SERVICES
-- Read-only catalogue API: http://85.17.145.134:8787 (brand/series/figure metadata + images)
+- Read-only catalogue API: http://83.149.90.247:8787 (brand/series/figure metadata + images)
 - No authentication, ads, analytics, payments, or AI services
 
 ---
