@@ -23,7 +23,7 @@ import { useAuth } from "../context/AuthContext";
 import { useLocale } from "../i18n/LocaleContext";
 import { useLayout } from "../hooks/useLayout";
 import { useShowAds } from "../hooks/useShowAds";
-import { api } from "../services/api";
+import { api, secureMediaUrl } from "../services/api";
 import { AD_UNITS } from "../services/adUnits";
 import { colors, fonts, radius, space, surface, type } from "../theme";
 import type { ActivityComment, ActivityPost, RankedFigure } from "../types/models";
@@ -467,7 +467,7 @@ export function NewsScreen() {
                 {post.figure_image_url ? (
                   <View style={styles.thumbCol}>
                     <Image
-                      source={{ uri: post.figure_image_url }}
+                      source={{ uri: secureMediaUrl(post.figure_image_url) || undefined }}
                       style={styles.thumb}
                       contentFit="cover"
                       accessibilityLabel={post.figure_name || t("news")}

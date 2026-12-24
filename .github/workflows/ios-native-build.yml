@@ -43,7 +43,7 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       EXPO_NO_DOCTOR: "1"
       CI: "1"
-      EXPO_PUBLIC_API_URL: http://83.149.90.247:8787
+      EXPO_PUBLIC_API_URL: https://83.149.90.247
 
     steps:
       - name: Checkout

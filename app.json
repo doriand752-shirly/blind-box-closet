@@ -2,7 +2,7 @@
   "expo": {
     "name": "Blind Box Closet",
     "slug": "blind-box-closet",
-    "version": "1.1.14",
+    "version": "1.1.15",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "53",
+      "buildNumber": "54",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
@@ -23,17 +23,7 @@
         "NSPhotoLibraryUsageDescription": "Blind Box Closet utilise ta photothèque pour ajouter des images de figurines (admin).",
         "CFBundleDisplayName": "Blind Box Closet",
         "NSAppTransportSecurity": {
-          "NSAllowsArbitraryLoads": true,
-          "NSExceptionDomains": {
-            "83.149.90.247": {
-              "NSExceptionAllowsInsecureHTTPLoads": true,
-              "NSIncludesSubdomains": true
-            },
-            "85.17.145.134": {
-              "NSExceptionAllowsInsecureHTTPLoads": true,
-              "NSIncludesSubdomains": true
-            }
-          }
+          "NSAllowsArbitraryLoads": false
         }
       },
       "config": {
@@ -42,7 +32,7 @@
     },
     "android": {
       "package": "com.blindboxcloset.app",
-      "versionCode": 35,
+      "versionCode": 36,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#F6EFE1"
@@ -68,7 +58,7 @@
             "deploymentTarget": "16.4"
           },
           "android": {
-            "usesCleartextTraffic": true,
+            "usesCleartextTraffic": false,
             "extraProguardRules": "-keep class com.google.android.gms.internal.consent_sdk.** { *; }"
           }
         }
@@ -174,7 +164,7 @@
       ]
     ],
     "extra": {
-      "apiUrl": "http://83.149.90.247:8787",
+      "apiUrl": "https://83.149.90.247",
       "eas": {
         "projectId": "5d07c67d-ecf3-49d1-9081-d91e72c296d0"
       }

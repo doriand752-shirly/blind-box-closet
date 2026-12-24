@@ -14,15 +14,27 @@ SERVER = ROOT / "server"
 HOST = os.environ.get("VPS_IP", "83.149.90.247")
 USER = os.environ.get("VPS_USER", "root")
 PASS = os.environ.get("VPS_PASSWORD")
-if not PASS:
-    raise SystemExit("Set VPS_PASSWORD env var before deploying")
 REMOTE = "/opt/blind-box-closet"
 
 
 def ssh_connect():
     client = paramiko.SSHClient()
     client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    client.connect(HOST, username=USER, password=PASS, timeout=30)
+    key_path = os.environ.get("VPS_SSH_KEY") or str(Path.home() / ".ssh" / "id_ed25519_vps")
+    kwargs = {
+        "hostname": HOST,
+        "username": USER,
+        "timeout": 30,
+        "allow_agent": False,
+        "look_for_keys": False,
+    }
+    if Path(key_path).is_file():
+        kwargs["key_filename"] = key_path
+    elif PASS:
+        kwargs["password"] = PASS
+    else:
+        raise SystemExit("Set VPS_SSH_KEY or VPS_PASSWORD before deploying")
+    client.connect(**kwargs)
     return client
 
 
@@ -60,6 +72,8 @@ def make_archive() -> Path:
         nginx = SERVER / "deploy" / "nginx-bbc.conf"
         tar.add(service, arcname="deploy/blind-box-closet.service")
         tar.add(nginx, arcname="deploy/nginx-bbc.conf")
+        caddy = SERVER / "deploy" / "Caddyfile"
+        tar.add(caddy, arcname="deploy/Caddyfile")
     return tmp
 
 
@@ -77,8 +91,11 @@ def main():
     run(client, f"tar -xzf {remote_tar} -C {REMOTE}")
     run(client, f"cp {REMOTE}/deploy/blind-box-closet.service /etc/systemd/system/")
 
-    # Preserve JWT_SECRET across deploys so existing sessions stay valid.
-    jwt_secret = f"bbc-{os.urandom(16).hex()}"
+    # Preserve secrets across deploys so sessions and DB access stay valid.
+    jwt_secret = f"bbc-{os.urandom(24).hex()}"
+    database_url = "postgres://bbc:bbc@127.0.0.1:5433/blindboxcloset"
+    postgres_password = "bbc"
+    public_base_url = f"https://{HOST}"
     try:
         with sftp.file(f"{REMOTE}/server/.env", "r") as existing:
             for line in existing.read().decode("utf-8", "replace").splitlines():
@@ -86,19 +103,32 @@ def main():
                     value = line.split("=", 1)[1].strip()
                     if value:
                         jwt_secret = value
-                    break
+                elif line.startswith("DATABASE_URL="):
+                    value = line.split("=", 1)[1].strip()
+                    if value:
+                        database_url = value
+                elif line.startswith("POSTGRES_PASSWORD="):
+                    value = line.split("=", 1)[1].strip()
+                    if value:
+                        postgres_password = value
+                elif line.startswith("PUBLIC_BASE_URL="):
+                    value = line.split("=", 1)[1].strip()
+                    if value.startswith("https://"):
+                        public_base_url = value
     except OSError:
         pass
 
     env = f"""PORT=8787
 HOST=0.0.0.0
-DATABASE_URL=postgres://bbc:bbc@127.0.0.1:5433/blindboxcloset
+NODE_ENV=production
+DATABASE_URL={database_url}
 JWT_SECRET={jwt_secret}
 APPLE_CLIENT_ID=com.blindboxcloset.app
 APPLE_AUTH_OPTIONAL=1
 ADMIN_EMAILS=dorian172@outlook.com,doriandood.pro@gmail.com
-PUBLIC_BASE_URL=http://{HOST}:8787
+PUBLIC_BASE_URL={public_base_url}
 MEDIA_ROOT={REMOTE}/media
+POSTGRES_PASSWORD={postgres_password}
 """
     with sftp.file(f"{REMOTE}/server/.env", "w") as f:
         f.write(env)
@@ -116,13 +146,16 @@ MEDIA_ROOT={REMOTE}/media
     )
     run(
         client,
-        f"cd {REMOTE}/server && docker compose up -d",
+        f"cd {REMOTE}/server && POSTGRES_PASSWORD='{postgres_password}' docker compose up -d",
         timeout=300,
     )
     run(client, "sleep 4")
     run(client, f"cd {REMOTE}/server && npm install", timeout=600)
     run(client, f"cd {REMOTE}/server && npx tsx scripts/seed.ts", timeout=300)
     run(client, "ufw allow 8787/tcp || true")
+    run(client, "ufw allow 80/tcp || true")
+    run(client, "ufw allow 443/tcp || true")
+    run(client, "ufw delete allow 5433/tcp || true")
     run(client, "systemctl daemon-reload")
     run(client, "systemctl enable --now blind-box-closet.service")
     run(client, "systemctl restart blind-box-closet.service")

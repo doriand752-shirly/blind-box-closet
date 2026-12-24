@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { StyleSheet, View, type StyleProp, type ImageStyle, type ViewStyle } from "react-native";
 import { Image, type ImageContentFit } from "expo-image";
+import { secureMediaUrl } from "../services/api";
 import { colors, getBrandTheme } from "../theme";
 
 const SMISKI_FALLBACK = require("../../assets/smiski-unknown.jpg");
@@ -23,7 +24,8 @@ export function FigureImage({
   const [failed, setFailed] = useState(false);
   // Smiski "?" only when this figure is explicitly a Smiski and truly has no image.
   const isSmiski = brandSlug === "smiski";
-  const useRemote = !!uri && !failed;
+  const remoteUri = secureMediaUrl(uri) || undefined;
+  const useRemote = !!remoteUri && !failed;
 
   if (!useRemote && !isSmiski) {
     const theme = getBrandTheme(brandSlug || "unknown");
@@ -34,7 +36,7 @@ export function FigureImage({
 
   return (
     <Image
-      source={useRemote ? { uri } : SMISKI_FALLBACK}
+      source={useRemote ? { uri: remoteUri } : SMISKI_FALLBACK}
       style={[styles.image, style]}
       contentFit={contentFit}
       transition={transition}

@@ -1,10 +1,22 @@
-import { createHash, randomBytes, scrypt as scryptCb, timingSafeEqual } from "node:crypto";
-import { promisify } from "node:util";
+import {
+  createHash,
+  randomBytes,
+  scrypt as scryptCb,
+  timingSafeEqual,
+  type ScryptOptions,
+} from "node:crypto";
 import { createRemoteJWKSet, jwtVerify, SignJWT } from "jose";
 import type { FastifyRequest } from "fastify";
 import { query } from "./db";
 
-const scrypt = promisify(scryptCb);
+const SCRYPT_N = 1 << 17;
+const SCRYPT_R = 8;
+const SCRYPT_P = 1;
+const SCRYPT_KEYLEN = 64;
+const SCRYPT_MAXMEM = 256 * 1024 * 1024;
+const PASSWORD_MIN = 8;
+const PASSWORD_MAX = 128;
+const DEV_JWT_SECRET = "dev-blind-box-closet-secret-change-me";
 
 export type AuthUser = {
   id: string;
@@ -23,20 +35,113 @@ function emailAppleSub(email: string) {
   return `email:${email}`;
 }
 
+type ParsedHash = {
+  n: number;
+  r: number;
+  p: number;
+  salt: Buffer;
+  expected: Buffer;
+  legacy: boolean;
+};
+
+function scryptOptions(n: number, r: number, p: number): ScryptOptions {
+  return { N: n, r, p, maxmem: SCRYPT_MAXMEM };
+}
+
+function scrypt(
+  password: string,
+  salt: Buffer,
+  keylen: number,
+  options: ScryptOptions,
+) {
+  return new Promise<Buffer>((resolve, reject) => {
+    scryptCb(password, salt, keylen, options, (err, derived) => {
+      if (err) reject(err);
+      else resolve(derived);
+    });
+  });
+}
+
+function parseStoredHash(stored: string): ParsedHash | null {
+  const parts = stored.split("$");
+  if (parts[0] !== "scrypt") return null;
+  if (parts.length === 3 && parts[1] && parts[2]) {
+    return {
+      n: 16384,
+      r: 8,
+      p: 1,
+      salt: Buffer.from(parts[1], "base64"),
+      expected: Buffer.from(parts[2], "base64"),
+      legacy: true,
+    };
+  }
+  if (parts.length === 6 && parts[1] && parts[2] && parts[3] && parts[4] && parts[5]) {
+    const n = Number(parts[1]);
+    const r = Number(parts[2]);
+    const p = Number(parts[3]);
+    if (!Number.isInteger(n) || !Number.isInteger(r) || !Number.isInteger(p)) return null;
+    if (n < 16384 || r < 1 || p < 1) return null;
+    return {
+      n,
+      r,
+      p,
+      salt: Buffer.from(parts[4], "base64"),
+      expected: Buffer.from(parts[5], "base64"),
+      legacy: n !== SCRYPT_N || r !== SCRYPT_R || p !== SCRYPT_P,
+    };
+  }
+  return null;
+}
+
+export function assertPasswordPolicy(password: string) {
+  if (typeof password !== "string" || password.length < PASSWORD_MIN) {
+    throw Object.assign(new Error("Password must be at least 8 characters"), {
+      statusCode: 400,
+    });
+  }
+  if (password.length > PASSWORD_MAX) {
+    throw Object.assign(new Error("Password must be at most 128 characters"), {
+      statusCode: 400,
+    });
+  }
+}
+
+export function passwordWithinVerifyLimits(password: string) {
+  return typeof password === "string" && password.length > 0 && password.length <= PASSWORD_MAX;
+}
+
 export async function hashPassword(password: string) {
   const salt = randomBytes(16);
-  const derived = (await scrypt(password, salt, 64)) as Buffer;
-  return `scrypt$${salt.toString("base64")}$${derived.toString("base64")}`;
+  const derived = await scrypt(
+    password,
+    salt,
+    SCRYPT_KEYLEN,
+    scryptOptions(SCRYPT_N, SCRYPT_R, SCRYPT_P),
+  );
+  return `scrypt$${SCRYPT_N}$${SCRYPT_R}$${SCRYPT_P}$${salt.toString("base64")}$${derived.toString("base64")}`;
 }
 
 export async function verifyPassword(password: string, stored: string) {
-  const [algo, saltB64, hashB64] = stored.split("$");
-  if (algo !== "scrypt" || !saltB64 || !hashB64) return false;
-  const salt = Buffer.from(saltB64, "base64");
-  const expected = Buffer.from(hashB64, "base64");
-  const actual = (await scrypt(password, salt, expected.length)) as Buffer;
-  if (actual.length !== expected.length) return false;
-  return timingSafeEqual(actual, expected);
+  const parsed = parseStoredHash(stored);
+  if (!parsed || parsed.expected.length === 0) return false;
+  const actual = await scrypt(
+    password,
+    parsed.salt,
+    parsed.expected.length,
+    scryptOptions(parsed.n, parsed.r, parsed.p),
+  );
+  if (actual.length !== parsed.expected.length) return false;
+  return timingSafeEqual(actual, parsed.expected);
+}
+
+export function passwordHashNeedsUpgrade(stored: string) {
+  return parseStoredHash(stored)?.legacy !== false;
+}
+
+let dummyHashPromise: Promise<string> | null = null;
+function getDummyPasswordHash() {
+  if (!dummyHashPromise) dummyHashPromise = hashPassword("dummy-password-not-used");
+  return dummyHashPromise;
 }
 
 export function normalizeEmail(raw: string) {
@@ -60,8 +165,19 @@ const appleJwks = createRemoteJWKSet(
   new URL("https://appleid.apple.com/auth/keys"),
 );
 
+export function assertAuthConfig() {
+  getJwtSecret();
+}
+
 function getJwtSecret() {
-  const secret = process.env.JWT_SECRET || "dev-blind-box-closet-secret-change-me";
+  const secret = process.env.JWT_SECRET || "";
+  const production = process.env.NODE_ENV === "production";
+  if (!secret || secret === DEV_JWT_SECRET || secret.length < 32) {
+    if (production) {
+      throw new Error("JWT_SECRET must be a random string of at least 32 characters");
+    }
+    return new TextEncoder().encode(DEV_JWT_SECRET);
+  }
   return new TextEncoder().encode(secret);
 }
 
@@ -185,11 +301,7 @@ export async function registerEmailUser(input: {
       { statusCode: 400 },
     );
   }
-  if (input.password.length < 8) {
-    throw Object.assign(new Error("Password must be at least 8 characters"), {
-      statusCode: 400,
-    });
-  }
+  assertPasswordPolicy(input.password);
 
   const appleSub = emailAppleSub(email);
   const existing = await query<AuthUserRow>(
@@ -221,7 +333,7 @@ export async function loginEmailUser(input: {
   password: string;
 }): Promise<AuthUser> {
   const email = normalizeEmail(input.email);
-  if (!isValidEmail(email) || !input.password) {
+  if (!isValidEmail(email) || !passwordWithinVerifyLimits(input.password)) {
     throw Object.assign(new Error("Invalid email or password"), {
       statusCode: 401,
     });
@@ -237,17 +349,20 @@ export async function loginEmailUser(input: {
     [appleSub, email],
   );
   const row = found.rows[0];
-  if (!row?.password_hash) {
+  const storedHash = row?.password_hash || (await getDummyPasswordHash());
+  const ok = await verifyPassword(input.password, storedHash);
+  if (!row?.password_hash || !ok) {
     throw Object.assign(new Error("Invalid email or password"), {
       statusCode: 401,
     });
   }
 
-  const ok = await verifyPassword(input.password, row.password_hash);
-  if (!ok) {
-    throw Object.assign(new Error("Invalid email or password"), {
-      statusCode: 401,
-    });
+  if (row.password_hash && passwordHashNeedsUpgrade(row.password_hash)) {
+    const upgraded = await hashPassword(input.password);
+    await query(`UPDATE users SET password_hash = $2, updated_at = now() WHERE id = $1`, [
+      row.id,
+      upgraded,
+    ]);
   }
 
   const shouldAdmin =

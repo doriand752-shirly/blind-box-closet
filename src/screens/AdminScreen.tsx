@@ -21,7 +21,7 @@ import { SoftPressable } from "../components/ui/SoftPressable";
 import { useAuth } from "../context/AuthContext";
 import { useLayout } from "../hooks/useLayout";
 import { useLocale } from "../i18n/LocaleContext";
-import { api } from "../services/api";
+import { api, secureMediaUrl } from "../services/api";
 import { colors, fonts, radius, space, type } from "../theme";
 import type { AdminAccount, AdminStats, Brand, BugReport, Figure, Series } from "../types/models";
 
@@ -583,7 +583,7 @@ export function AdminScreen() {
 
           {seriesFigures.map((f) => (
             <View key={f.id} style={styles.figRow}>
-              <Image source={{ uri: f.image_url || undefined }} style={styles.thumb} contentFit="contain" />
+              <Image source={{ uri: secureMediaUrl(f.image_url) || undefined }} style={styles.thumb} contentFit="contain" />
               <View style={{ flex: 1 }}>
                 <Text style={styles.seriesName}>{f.name_en}</Text>
                 <View style={styles.rowActions}>
@@ -649,7 +649,7 @@ export function AdminScreen() {
                 style={[styles.mediaCell, { width: `${100 / figureColumns}%` }]}
                 onPress={() => applyImage(item.url)}
               >
-                <Image source={{ uri: item.url }} style={styles.mediaImg} contentFit="contain" />
+                <Image source={{ uri: secureMediaUrl(item.url) || undefined }} style={styles.mediaImg} contentFit="contain" />
               </Pressable>
             )}
           />

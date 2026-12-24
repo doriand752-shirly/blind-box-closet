@@ -8,6 +8,7 @@ import path from "node:path";
 import { randomUUID } from "node:crypto";
 import { migrate, query } from "./db";
 import {
+  assertAuthConfig,
   loginEmailUser,
   registerEmailUser,
   requireAdmin,
@@ -34,10 +35,42 @@ fs.mkdirSync(path.join(MEDIA_ROOT, "figures"), { recursive: true });
 fs.mkdirSync(path.join(MEDIA_ROOT, "series"), { recursive: true });
 fs.mkdirSync(path.join(MEDIA_ROOT, "brands"), { recursive: true });
 
-const app = Fastify({ logger: true, bodyLimit: 12 * 1024 * 1024 });
+const app = Fastify({
+  logger: {
+    redact: {
+      paths: [
+        "req.headers.authorization",
+        "req.headers.cookie",
+        "password",
+        "*.password",
+        "body.password",
+      ],
+      censor: "[redacted]",
+    },
+  },
+  trustProxy: ["127.0.0.1", "::1", "::ffff:127.0.0.1"],
+  bodyLimit: 12 * 1024 * 1024,
+});
+
+const LEGACY_PUBLIC_BASES = [
+  "http://83.149.90.247:8787",
+  "http://83.149.90.247",
+  "http://85.17.145.134:8787",
+  "http://85.17.145.134",
+];
 
 function mediaUrl(rel: string) {
   return `${PUBLIC_BASE}/media/${rel.replace(/^\/+/, "")}`;
+}
+
+function rewritePublicUrls(payload: string) {
+  const base = PUBLIC_BASE.replace(/\/$/, "");
+  if (!base.startsWith("https://")) return payload;
+  let next = payload;
+  for (const legacy of LEGACY_PUBLIC_BASES) {
+    if (legacy !== base) next = next.split(legacy).join(base);
+  }
+  return next;
 }
 
 function errorStatus(e: { statusCode?: number; code?: string }) {
@@ -50,6 +83,7 @@ const FIGURE_UUID =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 async function main() {
+  assertAuthConfig();
   await migrate();
   await mergeAccountWishlistLikes();
   await app.register(cors, { origin: true });
@@ -62,25 +96,33 @@ async function main() {
     decorateReply: false,
   });
 
+  app.addHook("onSend", async (_request, reply, payload) => {
+    const contentType = String(reply.getHeader("content-type") || "");
+    if (typeof payload === "string" && contentType.includes("application/json")) {
+      return rewritePublicUrls(payload);
+    }
+    return payload;
+  });
+
   app.get("/health", async () => ({ ok: true, service: "blind-box-closet" }));
 
-  // Light in-memory throttle for auth brute-force (per IP).
   const authHits = new Map<string, { n: number; reset: number }>();
-  function allowAuthAttempt(ip: string, limit = 30, windowMs = 60_000) {
+  function allowAuthAttempt(key: string, limit: number, windowMs: number) {
     const now = Date.now();
-    const row = authHits.get(ip);
+    if (authHits.size > 20_000) {
+      for (const [entryKey, row] of authHits) {
+        if (row.reset < now) authHits.delete(entryKey);
+      }
+    }
+    const row = authHits.get(key);
     if (!row || row.reset < now) {
-      authHits.set(ip, { n: 1, reset: now + windowMs });
+      authHits.set(key, { n: 1, reset: now + windowMs });
       return true;
     }
     row.n += 1;
     return row.n <= limit;
   }
-  function clientIp(request: { ip?: string; headers: Record<string, unknown> }) {
-    const forwarded = request.headers["x-forwarded-for"];
-    if (typeof forwarded === "string" && forwarded.trim()) {
-      return forwarded.split(",")[0].trim();
-    }
+  function clientIp(request: { ip?: string }) {
     return request.ip || "unknown";
   }
 
@@ -98,7 +140,14 @@ async function main() {
     };
   }>("/auth/register", async (request, reply) => {
     try {
-      if (!allowAuthAttempt(clientIp(request))) {
+      const ip = clientIp(request);
+      const emailKey = String(request.body?.email || "")
+        .trim()
+        .toLowerCase();
+      if (
+        !allowAuthAttempt(`register:${ip}`, 5, 60 * 60_000) ||
+        (emailKey && !allowAuthAttempt(`register-email:${emailKey}`, 5, 60 * 60_000))
+      ) {
         return reply.code(429).send({ error: "Too many attempts, try again later" });
       }
       const { email, password, username, displayName, installId } = request.body || {};
@@ -126,7 +175,14 @@ async function main() {
     Body: { email?: string; password?: string; installId?: string };
   }>("/auth/login", async (request, reply) => {
     try {
-      if (!allowAuthAttempt(clientIp(request))) {
+      const ip = clientIp(request);
+      const emailKey = String(request.body?.email || "")
+        .trim()
+        .toLowerCase();
+      if (
+        !allowAuthAttempt(`login:${ip}`, 10, 15 * 60_000) ||
+        (emailKey && !allowAuthAttempt(`login-email:${emailKey}`, 10, 15 * 60_000))
+      ) {
         return reply.code(429).send({ error: "Too many attempts, try again later" });
       }
       const { email, password, installId } = request.body || {};

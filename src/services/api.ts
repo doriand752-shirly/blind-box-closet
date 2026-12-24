@@ -21,7 +21,37 @@ const extra = Constants.expoConfig?.extra as { apiUrl?: string } | undefined;
 export const API_URL =
   process.env.EXPO_PUBLIC_API_URL ||
   extra?.apiUrl ||
-  "http://83.149.90.247:8787";
+  "https://83.149.90.247";
+
+const LEGACY_HTTP_BASES = [
+  "http://83.149.90.247:8787",
+  "http://83.149.90.247",
+  "http://85.17.145.134:8787",
+  "http://85.17.145.134",
+];
+
+export function secureMediaUrl(uri?: string | null) {
+  if (!uri) return uri;
+  for (const base of LEGACY_HTTP_BASES) {
+    if (uri === base || uri.startsWith(`${base}/`)) {
+      return `${API_URL}${uri.slice(base.length)}`;
+    }
+  }
+  return uri;
+}
+
+function rewriteMediaUrls<T>(value: T): T {
+  if (typeof value === "string") return (secureMediaUrl(value) ?? value) as T;
+  if (Array.isArray(value)) return value.map((item) => rewriteMediaUrls(item)) as T;
+  if (value && typeof value === "object") {
+    const next: Record<string, unknown> = {};
+    for (const [key, entry] of Object.entries(value as Record<string, unknown>)) {
+      next[key] = rewriteMediaUrls(entry);
+    }
+    return next as T;
+  }
+  return value;
+}
 
 type RequestOptions = {
   method?: string;
@@ -47,11 +77,13 @@ async function request<T>(path: string, opts: RequestOptions = {}): Promise<T> {
     body,
   });
 
-  const data = await res.json().catch(() => ({}));
+  const data = rewriteMediaUrls(await res.json().catch(() => ({}))) as T & {
+    error?: string;
+  };
   if (!res.ok) {
     throw new Error(data.error || `HTTP ${res.status}`);
   }
-  return data as T;
+  return data;
 }
 
 export const api = {
