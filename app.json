@@ -2,7 +2,7 @@
   "expo": {
     "name": "Blind Box Closet",
     "slug": "blind-box-closet",
-    "version": "1.1.16",
+    "version": "1.1.17",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.blindboxcloset.app",
-      "buildNumber": "55",
+      "buildNumber": "56",
       "appleTeamId": "2QKC854C2J",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "fr",
@@ -32,7 +32,7 @@
     },
     "android": {
       "package": "com.blindboxcloset.app",
-      "versionCode": 36,
+      "versionCode": 40,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#F6EFE1"
@@ -59,7 +59,7 @@
           },
           "android": {
             "usesCleartextTraffic": false,
-            "extraProguardRules": "-keep class com.google.android.gms.internal.consent_sdk.** { *; }"
+            "extraProguardRules": "-keep class com.google.android.gms.internal.consent_sdk.** { *; }\n-keep class * extends androidx.room.RoomDatabase { <init>(); }\n-keep class * extends androidx.work.InputMerger { <init>(); }"
           }
         }
       ],
@@ -68,7 +68,7 @@
       [
         "react-native-google-mobile-ads",
         {
-          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "androidAppId": "ca-app-pub-5892183761290562~8887353616",
           "iosAppId": "ca-app-pub-5892183761290562~1218912891",
           "delayAppMeasurementInit": true,
           "userTrackingUsageDescription": "Cet identifiant sert à te proposer des publicités plus pertinentes dans Communauté.",
