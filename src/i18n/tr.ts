@@ -58,6 +58,7 @@ export const tr: Dictionary = {
   signInApple: "Apple ile giriş yap",
   changeLanguage: "Dil",
   privacyPolicy: "Gizlilik politikası",
+  adPrivacyOptions: "Reklam tercihleri",
   support: "Yardım ve iletişim",
   signOut: "Çıkış yap",
   leaveGuest: "Misafir modundan çık",

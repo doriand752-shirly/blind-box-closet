@@ -21,6 +21,7 @@ import {
   importCollectionFile,
 } from "../services/collectionTransfer";
 import { PRIVACY_URL, SUPPORT_URL } from "../services/links";
+import { adsPrivacyOptionsRequired, showAdsPrivacyOptions } from "../services/mobileAds";
 import { forceStoreReview } from "../services/storeReview";
 import { colors, radius, space, type } from "../theme";
 
@@ -67,10 +68,14 @@ export function SettingsScreen() {
   const { t } = useLocale();
   const { showCommunityTab, setShowCommunityTab } = useCommunityTab();
   const [privacyBusy, setPrivacyBusy] = useState(false);
+  const [adsPrivacy, setAdsPrivacy] = useState(false);
 
   useFocusEffect(
     useCallback(() => {
       if (token) void refreshMe().catch(() => undefined);
+      void adsPrivacyOptionsRequired()
+        .then(setAdsPrivacy)
+        .catch(() => setAdsPrivacy(false));
     }, [token, refreshMe]),
   );
 
@@ -197,6 +202,19 @@ export function SettingsScreen() {
             icon="shield-checkmark-outline"
             onPress={() => Linking.openURL(PRIVACY_URL)}
           />
+
+          {adsPrivacy ? (
+            <SettingsRow
+              label={t("adPrivacyOptions")}
+              icon="options-outline"
+              onPress={() => {
+                void showAdsPrivacyOptions()
+                  .then(() => adsPrivacyOptionsRequired())
+                  .then(setAdsPrivacy)
+                  .catch(() => undefined);
+              }}
+            />
+          ) : null}
 
           <SettingsRow
             label={t("support")}

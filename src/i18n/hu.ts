@@ -58,6 +58,7 @@ export const hu: Dictionary = {
   signInApple: "Bejelentkezés Apple-lel",
   changeLanguage: "Nyelv",
   privacyPolicy: "Adatvédelmi irányelvek",
+  adPrivacyOptions: "Hirdetési beállítások",
   support: "Súgó és kapcsolat",
   signOut: "Kijelentkezés",
   leaveGuest: "Vendégmód elhagyása",

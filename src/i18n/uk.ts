@@ -58,6 +58,7 @@ export const uk: Dictionary = {
   signInApple: "Увійти через Apple",
   changeLanguage: "Мова",
   privacyPolicy: "Політика конфіденційності",
+  adPrivacyOptions: "Налаштування реклами",
   support: "Допомога і контакти",
   signOut: "Вийти",
   leaveGuest: "Вийти з гостьового режиму",

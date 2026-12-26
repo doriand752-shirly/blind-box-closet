@@ -58,6 +58,7 @@ export const sl: Dictionary = {
   signInApple: "Prijava z Apple",
   changeLanguage: "Jezik",
   privacyPolicy: "Politika zasebnosti",
+  adPrivacyOptions: "Nastavitve oglasov",
   support: "Pomoč in stik",
   signOut: "Odjava",
   leaveGuest: "Zapusti način gosta",

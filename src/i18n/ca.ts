@@ -58,6 +58,7 @@ export const ca: Dictionary = {
   signInApple: "Inicia la sessió amb Apple",
   changeLanguage: "Idioma",
   privacyPolicy: "Política de privadesa",
+  adPrivacyOptions: "Opcions d'anuncis",
   support: "Ajuda i contacte",
   signOut: "Tanca la sessió",
   leaveGuest: "Surt del mode convidat",

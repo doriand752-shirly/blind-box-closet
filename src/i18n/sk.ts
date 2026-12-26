@@ -58,6 +58,7 @@ export const sk: Dictionary = {
   signInApple: "Prihlásiť sa cez Apple",
   changeLanguage: "Jazyk",
   privacyPolicy: "Zásady ochrany súkromia",
+  adPrivacyOptions: "Nastavenia reklám",
   support: "Pomoc a kontakt",
   signOut: "Odhlásiť sa",
   leaveGuest: "Opustiť režim hosťa",

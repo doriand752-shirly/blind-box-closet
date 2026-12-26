@@ -58,6 +58,7 @@ export const it: Dictionary = {
   signInApple: "Accedi con Apple",
   changeLanguage: "Lingua",
   privacyPolicy: "Informativa sulla privacy",
+  adPrivacyOptions: "Scelte pubblicitarie",
   support: "Aiuto e contatti",
   signOut: "Esci",
   leaveGuest: "Esci dalla modalità ospite",

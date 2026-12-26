@@ -1,16 +1,29 @@
 import { useEffect, useState } from "react";
 import { requestTrackingPermissionsAsync } from "expo-tracking-transparency";
-import mobileAds, { AdsConsent } from "react-native-google-mobile-ads";
+import mobileAds, {
+  AdsConsent,
+  AdsConsentPrivacyOptionsRequirementStatus,
+} from "react-native-google-mobile-ads";
 
 let sdkStart: Promise<boolean> | null = null;
 let prepareOnce: Promise<boolean> | null = null;
+let adsReady = false;
+const listeners = new Set<(ready: boolean) => void>();
+
+function setAdsReady(ready: boolean) {
+  adsReady = ready;
+  listeners.forEach((listener) => listener(ready));
+}
 
 function startSdk(): Promise<boolean> {
   if (sdkStart) return sdkStart;
   let attempt!: Promise<boolean>;
   attempt = (async () => {
     const { canRequestAds } = await AdsConsent.getConsentInfo();
-    if (!canRequestAds) return false;
+    if (!canRequestAds) {
+      setAdsReady(false);
+      return false;
+    }
 
     const gdprApplies = await AdsConsent.getGdprApplies();
     const purposeConsents = gdprApplies ? await AdsConsent.getPurposeConsents() : "";
@@ -23,6 +36,7 @@ function startSdk(): Promise<boolean> {
     }
 
     await mobileAds().initialize();
+    setAdsReady(true);
     return true;
   })().then(
     (ok) => {
@@ -55,15 +69,52 @@ export function prepareMobileAds(): Promise<boolean> {
 }
 
 export function useAdsReady(): boolean {
-  const [ready, setReady] = useState(false);
+  const [ready, setReady] = useState(adsReady);
   useEffect(() => {
     let live = true;
+    const sync = (value: boolean) => {
+      if (live) setReady(value);
+    };
+    listeners.add(sync);
     prepareMobileAds().then((ok) => {
       if (live) setReady(ok);
     });
     return () => {
       live = false;
+      listeners.delete(sync);
     };
   }, []);
   return ready;
+}
+
+export async function adsPrivacyOptionsRequired(): Promise<boolean> {
+  await prepareMobileAds().catch(() => false);
+  try {
+    const info = await AdsConsent.getConsentInfo();
+    return info.privacyOptionsRequirementStatus === AdsConsentPrivacyOptionsRequirementStatus.REQUIRED;
+  } catch {
+    return false;
+  }
+}
+
+export async function showAdsPrivacyOptions(): Promise<void> {
+  try {
+    await AdsConsent.showPrivacyOptionsForm();
+  } catch {
+    return;
+  }
+  try {
+    const { canRequestAds } = await AdsConsent.getConsentInfo();
+    if (!canRequestAds) {
+      sdkStart = null;
+      setAdsReady(false);
+      return;
+    }
+    if (!adsReady) {
+      sdkStart = null;
+      await startSdk().catch(() => false);
+    }
+  } catch {
+    // Keep the previous ads state if consent info cannot be read.
+  }
 }

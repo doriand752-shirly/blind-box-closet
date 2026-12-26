@@ -58,6 +58,7 @@ export const fi: Dictionary = {
   signInApple: "Kirjaudu Applella",
   changeLanguage: "Kieli",
   privacyPolicy: "Tietosuojakäytäntö",
+  adPrivacyOptions: "Mainosvalinnat",
   support: "Ohje ja yhteystiedot",
   signOut: "Kirjaudu ulos",
   leaveGuest: "Poistu vierastilasta",

@@ -58,6 +58,7 @@ export const ro: Dictionary = {
   signInApple: "Conectează-te cu Apple",
   changeLanguage: "Limbă",
   privacyPolicy: "Politica de confidențialitate",
+  adPrivacyOptions: "Opțiuni pentru reclame",
   support: "Ajutor și contact",
   signOut: "Deconectare",
   leaveGuest: "Ieși din modul invitat",

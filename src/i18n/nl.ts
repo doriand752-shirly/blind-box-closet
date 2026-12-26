@@ -58,6 +58,7 @@ export const nl: Dictionary = {
   signInApple: "Inloggen met Apple",
   changeLanguage: "Taal",
   privacyPolicy: "Privacybeleid",
+  adPrivacyOptions: "Advertentievoorkeuren",
   support: "Help en contact",
   signOut: "Uitloggen",
   leaveGuest: "Gastmodus verlaten",

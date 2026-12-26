@@ -58,6 +58,7 @@ export const cs: Dictionary = {
   signInApple: "Přihlásit se přes Apple",
   changeLanguage: "Jazyk",
   privacyPolicy: "Zásady ochrany soukromí",
+  adPrivacyOptions: "Nastavení reklam",
   support: "Nápověda a kontakt",
   signOut: "Odhlásit se",
   leaveGuest: "Opustit režim hosta",

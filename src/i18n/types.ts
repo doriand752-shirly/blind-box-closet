@@ -78,6 +78,7 @@ export type TranslationKey =
   | "signInApple"
   | "changeLanguage"
   | "privacyPolicy"
+  | "adPrivacyOptions"
   | "support"
   | "signOut"
   | "leaveGuest"

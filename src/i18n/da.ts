@@ -58,6 +58,7 @@ export const da: Dictionary = {
   signInApple: "Log ind med Apple",
   changeLanguage: "Sprog",
   privacyPolicy: "Privatlivspolitik",
+  adPrivacyOptions: "Annoncevalg",
   support: "Hjælp og kontakt",
   signOut: "Log ud",
   leaveGuest: "Forlad gæstetilstand",

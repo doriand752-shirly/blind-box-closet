@@ -58,6 +58,7 @@ export const el: Dictionary = {
   signInApple: "Σύνδεση με Apple",
   changeLanguage: "Γλώσσα",
   privacyPolicy: "Πολιτική απορρήτου",
+  adPrivacyOptions: "Επιλογές διαφημίσεων",
   support: "Βοήθεια και επικοινωνία",
   signOut: "Αποσύνδεση",
   leaveGuest: "Έξοδος από λειτουργία επισκέπτη",

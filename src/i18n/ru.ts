@@ -58,6 +58,7 @@ export const ru: Dictionary = {
   signInApple: "Войти через Apple",
   changeLanguage: "Язык",
   privacyPolicy: "Политика конфиденциальности",
+  adPrivacyOptions: "Настройки рекламы",
   support: "Помощь и связь",
   signOut: "Выйти",
   leaveGuest: "Выйти из гостевого режима",
